@@ -1,40 +1,43 @@
-<div align="center">
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heyaaron-Wu/iseo-ui/main/site/brand/logo-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heyaaron-Wu/iseo-ui/main/site/brand/logo-light.svg">
+    <img src="https://raw.githubusercontent.com/heyaaron-Wu/iseo-ui/main/site/brand/logo-light.svg" width="272" height="77" alt="Iseo UI">
+  </picture>
+</h1>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="site/brand/logo-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="site/brand/logo-light.svg">
-  <img src="site/brand/logo-light.svg" width="272" alt="Iseo UI">
-</picture>
+<p align="center"><strong>Less to work around<br>More room to create</strong></p>
+<p align="center">A framework-independent UI library for building interfaces with a visual language of their own.</p>
+<p align="center"><a href="https://heyaaron-wu.github.io/iseo-ui/">Website</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/docs/index.html">Documentation</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/studio/index.html">Studio</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
-**Less to work around**  
-**More room to create**
+## Design for your product
 
-A design system for building interfaces with a visual language of their own.
+Start with shared foundations and give each interface its own colour, density and rhythm. Compose what you need, from a single native control to a full workspace.
 
-[Website](https://heyaaron-wu.github.io/iseo-ui/) · [Documentation](https://heyaaron-wu.github.io/iseo-ui/docs/index.html) · [Studio](https://heyaaron-wu.github.io/iseo-ui/studio/index.html) · [简体中文](README.zh-CN.md)
-
-</div>
-
-## Make it yours
-
-Start with shared foundations and give each interface its own colour, density and rhythm. Explore light and dark themes, responsive layouts, keyboard interaction and adjustable motion in the live website.
+- **Make the theme yours.** Use CSS variables for colour, type, spacing and geometry, with light and dark theme support.
+- **Make interactions feel familiar.** Responsive navigation, keyboard operation and predictable focus are part of the component design.
+- **Give motion a job.** Use easing, timing and reduced-motion settings to make changes easier to follow.
 
 ## Six modules
 
-| Module | Purpose |
-| --- | --- |
-| Core | Design tokens, themes and interaction primitives |
-| Patterns | Navigation, menus, drawers and workspace patterns |
-| Composition | Layouts, interface composition and icons |
-| Data | Comparisons, charts, grids and forms |
-| Motion Tools | Easing, animation presets and motion settings |
-| Bridge | Shared theme and motion settings across modules |
+- **Core** provides tokens, themes, control styles and interaction primitives.
+- **Patterns** combines navigation, menus, drawers and workspace behaviours.
+- **Composition** builds layouts from data and supplies a small set of accessible SVG icons.
+- **Data** provides comparisons, charts, grids, forms and task lists.
+- **Motion Tools** brings easing, animation presets and shared motion policy into one place.
+- **Bridge** connects optional modules to the same theme and motion settings.
 
-Explore the [component examples](https://heyaaron-wu.github.io/iseo-ui/examples/components.html) or the [data workbench](https://heyaaron-wu.github.io/iseo-ui/data/workbench.html).
+## Inside Studio
+
+Explore the [live Studio](https://heyaaron-wu.github.io/iseo-ui/studio/index.html) and [data workbench](https://heyaaron-wu.github.io/iseo-ui/data/workbench.html) to customise the interface and preview components in context.
+
+## Motion in use
+
+Explore the [motion lab](https://heyaaron-wu.github.io/iseo-ui/motion/index.html), [easing tools](https://heyaaron-wu.github.io/iseo-ui/easing/index.html) and [component examples](https://heyaaron-wu.github.io/iseo-ui/examples/components.html) on the live website.
 
 ## Local preview
 
-Requires Python 3.12 or newer.
+Clone the [public website repository](https://github.com/heyaaron-Wu/iseo-ui) and run these commands from its root with Python 3.12 or newer:
 
 ```sh
 python tools/build_pages.py --out _pages/iseo-ui
@@ -43,8 +46,8 @@ python -m http.server --bind 127.0.0.1 --directory _pages 8000
 
 Open http://127.0.0.1:8000/iseo-ui/.
 
-## Availability
+## Project status
 
-This repository contains the published website and its build configuration. Installable component packages and the project license are not yet released.
+The full bilingual website is live. Installable component packages and the project license are not yet released.
 
-[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+[Changelog](https://github.com/heyaaron-Wu/iseo-ui/blob/main/CHANGELOG.md) · [Contributing](https://github.com/heyaaron-Wu/iseo-ui/blob/main/CONTRIBUTING.md) · [Third-party notices](https://github.com/heyaaron-Wu/iseo-ui/blob/main/THIRD-PARTY-NOTICES.md)
