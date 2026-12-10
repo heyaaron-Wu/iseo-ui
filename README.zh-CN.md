@@ -1,32 +1,50 @@
 <div align="center">
-  <h1>Iseo UI</h1>
-  <p>少一点束缚<br>多一点自己的风格</p>
-  <p>用清晰的组件、交互与动效规则，为你的产品保留自己的风格。</p>
-  <p><a href="README.md">English</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/index.zh-CN.html">完整官网</a> · <a href="CHANGELOG.md">版本记录</a></p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="site/brand/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="site/brand/logo-light.svg">
+  <img src="site/brand/logo-light.svg" width="272" alt="Iseo UI">
+</picture>
+
+**少一点束缚**  
+**多一点自己的风格**
+
+一套面向产品界面的设计系统，让产品保有自己的视觉语言。
+
+[完整官网](https://heyaaron-wu.github.io/iseo-ui/index.zh-CN.html) · [文档](https://heyaaron-wu.github.io/iseo-ui/docs/index.zh-CN.html) · [Studio](https://heyaaron-wu.github.io/iseo-ui/studio/index.zh-CN.html) · [English](README.md)
+
 </div>
 
-Iseo UI 是面向产品界面的设计系统。完整官网包含双语文档、组件示例、Studio 和交互演示，支持明暗主题。
+## 为自己的产品设计界面
 
-Iseo UI 包括六个模块。
+从统一的设计基础出发，为产品决定自己的色彩、密度和节奏。在官网体验明暗主题、响应式布局、键盘交互及可调节动效。
 
-- **Core** 提供界面基础能力。
-- **Patterns** 整理常见、可复用的交互模式。
-- **Composition** 负责布局与界面组合。
-- **Data** 提供组织和展示信息的基础组件。
-- **Motion Tools** 帮助定义和协调过渡动效。
-- **Bridge** 连接设计系统与实际消费应用。
+## 六个模块
 
-## 从源码预览
+| 模块 | 用途 |
+| --- | --- |
+| Core | 设计令牌、主题与基础交互 |
+| Patterns | 导航、菜单、抽屉与工作区模式 |
+| Composition | 布局、界面组合与图标 |
+| Data | 比较、图表、表格与表单 |
+| Motion Tools | 缓动曲线、动效预设及配置 |
+| Bridge | 跨模块共享主题与动效设置 |
 
-在仓库根目录使用 Python 3.12 或更高版本执行以下命令。打开 `http://127.0.0.1:8000/iseo-ui/`，使用页面顶部的语言切换进入简体中文页面。
+浏览[组件示例](https://heyaaron-wu.github.io/iseo-ui/examples/components.zh-CN.html)或[数据工作台](https://heyaaron-wu.github.io/iseo-ui/data/workbench.zh-CN.html)。
+
+## 本地预览
+
+需要 Python 3.12 或更高版本。
 
 ```sh
 python tools/build_pages.py --out _pages/iseo-ui
 python -m http.server --bind 127.0.0.1 --directory _pages 8000
 ```
 
+打开 http://127.0.0.1:8000/iseo-ui/。
+
 ## 当前状态
 
-本仓库包含官网及其部署配置。组件包仍处于私有开发阶段，本仓库暂无组件安装入口。项目许可证及包分发仍待确认。
+本仓库包含已上线的官网及构建配置。可安装组件包和项目许可证尚未正式发行。
 
-[贡献说明](CONTRIBUTING.md) · [发行流程](docs/RELEASE-PROMOTION.md) · [第三方声明](THIRD-PARTY-NOTICES.md)
+[版本记录](CHANGELOG.md) · [贡献说明](CONTRIBUTING.md) · [第三方声明](THIRD-PARTY-NOTICES.md)
