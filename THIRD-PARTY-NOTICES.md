@@ -1,6 +1,6 @@
 # Third-party notices / 第三方声明
 
-The website includes registered Feather 4.29.2 icons. Copyright (c) 2013–2023 Cole Bemis. [Feather MIT license and attribution](site/library/composition/third-party/feather-4.29.2/LICENSE).
+The website includes registered Feather 4.29.2 icons. Copyright (c) 2013–2023 Cole Bemis. [Feather MIT license and attribution](https://github.com/heyaaron-Wu/iseo-ui/blob/main/site/library/composition/third-party/feather-4.29.2/LICENSE).
 
 The Iseo UI wordmark uses outlined glyphs reproducible from Inter Display SemiBold v4.1. Copyright (c) 2016 The Inter Project Authors. [Inter v4.1 SIL Open Font License 1.1](https://github.com/rsms/inter/blob/v4.1/LICENSE.txt).
 

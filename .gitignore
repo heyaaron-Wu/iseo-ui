@@ -1,2 +1,14 @@
-/_pages/
+node_modules/
 __pycache__/
+.cache/
+.playwright/
+test-results/
+dist/
+coverage/
+*.tgz
+*.zip
+*.log
+*.tmp
+.env
+.env.*
+/_pages/
