@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A design system for product interfaces with room for your own style.">
+  <title>Iseo UI — Interfaces with room for your style</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./site.mjs"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" tabindex="0">Skip to content</a>
+  <header class="shell topbar">
+    <a class="wordmark" href="./">Iseo UI</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#preview">Preview</a>
+      <a href="#modules">Modules</a>
+      <a href="./index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">简体中文</a>
+      <button class="button" type="button" data-theme-toggle aria-pressed="false" aria-label="Dark theme">☾</button>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="shell hero">
+      <div>
+        <h1><span>Less constraint.</span> <span>More room for your style.</span></h1>
+        <p class="slogan">Iseo UI is a design system for building distinctive product interfaces with shared foundations for layout, interaction and motion.</p>
+        <a class="button primary" href="#preview">Explore the preview</a>
+      </div>
+      <div class="stage" role="group" aria-label="Illustrative interface">
+        <div class="window">
+          <div class="window-bar" aria-hidden="true"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+          <div class="window-grid">
+            <div class="rail" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="panel">
+              <strong>Interface rhythm</strong>
+              <div class="chart" aria-hidden="true">
+                <i class="bar" style="--height:42%;--delay:.04s"></i><i class="bar" style="--height:68%;--delay:.1s"></i><i class="bar" style="--height:51%;--delay:.16s"></i><i class="bar" style="--height:85%;--delay:.22s"></i><i class="bar" style="--height:62%;--delay:.28s"></i>
+              </div>
+              <p class="hero-note">A layout study built for this introduction.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="preview" class="section alt">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="preview-heading">Explore the design language</h2>
+          <p class="lede">Switch between three small examples of layout, colour and motion.</p>
+        </div>
+        <div class="preview">
+          <div class="tabs" role="tablist" aria-labelledby="preview-heading">
+          <button class="tab" type="button" role="tab" id="tab-overview" aria-controls="panel-overview" aria-selected="true" tabindex="0">Layout</button>
+          <button class="tab" type="button" role="tab" id="tab-tokens" aria-controls="panel-tokens" aria-selected="false" tabindex="-1">Colour</button>
+          <button class="tab" type="button" role="tab" id="tab-motion" aria-controls="panel-motion" aria-selected="false" tabindex="-1">Motion</button>
+          </div>
+          <div>
+          <div class="preview-panel" role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+            <h3>A clear hierarchy</h3>
+            <p class="lede">A stable layout gives navigation, content and supporting details their own space.</p>
+            <div class="token-row"><span class="token">Responsive</span><span class="token">Keyboard-ready</span><span class="token">Theme-aware</span></div>
+          </div>
+          <div class="preview-panel" role="tabpanel" id="panel-tokens" aria-labelledby="tab-tokens" tabindex="0" hidden>
+            <h3>Colour with a purpose</h3>
+            <p class="lede">Blue identifies key actions. Teal highlights a detail without competing with the rest of the interface.</p>
+            <div class="token-row"><span class="token"><i class="swatch" aria-hidden="true" style="--swatch:#3459d4"></i>Blue</span><span class="token"><i class="swatch" aria-hidden="true" style="--swatch:#159d90"></i>Teal</span><span class="token"><i class="swatch" aria-hidden="true" style="--swatch:#101828"></i>Ink</span></div>
+          </div>
+          <div class="preview-panel" role="tabpanel" id="panel-motion" aria-labelledby="tab-motion" tabindex="0" hidden>
+            <h3>Movement that explains a change</h3>
+            <p class="lede">Use the example to toggle a short transition. It respects your browser’s reduced-motion preference.</p>
+            <button class="motion-card" type="button" data-motion-card aria-pressed="false"><span class="motion-track" aria-hidden="true"><i class="motion-orb"></i></span>Toggle movement</button>
+          </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="modules" class="shell section">
+      <h2 class="section-heading">Six areas of the design system</h2>
+      <div class="modules">
+        <article class="module"><h3>Core</h3><p>Shared interface foundations and component behaviour.</p></article>
+        <article class="module"><h3>Patterns</h3><p>Reusable ways to handle common interactions.</p></article>
+        <article class="module"><h3>Composition</h3><p>Layout and composition across viewport sizes.</p></article>
+        <article class="module"><h3>Data</h3><p>Building blocks for making information easy to read.</p></article>
+        <article class="module"><h3>Motion Tools</h3><p>Tools to define, coordinate and tune transitions.</p></article>
+        <article class="module"><h3>Bridge</h3><p>Connections for consuming applications.</p></article>
+      </div>
+    </section>
+    <section id="status" class="section alt">
+      <div class="shell">
+        <h2>Development status</h2>
+        <p class="lede">Component packages are under private development. Installation, project licensing and package distribution are pending.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><p>Iseo UI</p><p><a href="./index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">简体中文</a></p></footer>
+</body>
+</html>
