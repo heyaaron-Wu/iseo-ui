@@ -1,0 +1,1325 @@
+<!DOCTYPE html>
+
+<html data-adaptive53-capable="" data-iseo-ambience="neutral" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-rc1-advanced="" data-site40-legacy="true" data-theme="light" lang="zh-CN"><head><script src="../preferences-init.js"></script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Iseo UI · 按需组合自己的界面</title><style>:root{color-scheme:light;--paper:#f6f7f3;--ink:#1b2d25;--muted:#54665d;--line:#d6ded6;--green:#215a47;--surface:#fff}
+:root[data-theme=dark]{color-scheme:dark;--paper:#151d19;--ink:#e9f0eb;--muted:#a7b9ad;--line:#35453b;--green:#9ad3b4;--surface:#1e2922}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:4px}button:disabled{cursor:not-allowed}.wrap{max-width:1100px;margin:auto;padding-inline:28px}.mast{display:flex;align-items:center;gap:20px;justify-content:space-between;min-height:72px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:21px;font-weight:700;letter-spacing:-.055em;text-decoration:none}.brand svg{width:25px;height:25px;color:var(--green)}.mast nav{display:flex;gap:22px;align-items:center}.mast nav a{font-size:14px;color:var(--ink);text-decoration:none}.mast nav a:hover{text-decoration:underline}.plain{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 12px;border-radius:7px}.hero{padding-block:64px 56px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:48px}.kicker{font-size:11px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:0 0 14px}.hero h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.07em;line-height:1.04;font-weight:650;margin:0 0 20px}.lede{max-width:530px;color:var(--muted);font-size:18px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.primary{display:inline-block;padding:11px 17px;background:var(--green);color:var(--paper);text-decoration:none;border-radius:8px;font-weight:650;font-size:14px}.hero-art{border:1px solid var(--line);background:var(--surface);padding:24px;border-radius:14px}.art-top{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.art-big{font-size:clamp(38px,6vw,62px);line-height:1.2;letter-spacing:-.06em;font-weight:650;margin:20px 0 4px;color:var(--green)}.art-line{height:5px;background:var(--line);border-radius:3px;margin:14px 0}.art-line i{display:block;height:100%;width:66%;background:var(--green);border-radius:3px}.fine{font-size:12px;color:var(--muted)}.section{border-top:1px solid var(--line);padding-block:34px 48px}.section h2{font-size:clamp(26px,4vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;margin:0 0 12px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.section-heading p{margin:0;color:var(--muted)}.filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0}.filter label{font-size:13px}.filter input,.filter select,.field input,.field select{min-height:40px;border:1px solid var(--line);border-radius:7px;padding:8px 10px;background:var(--surface);color:var(--ink);min-width:0}.filter input{flex:1;min-width:150px}.directory{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.directory li{border-bottom:1px solid var(--line);min-width:0}.directory li[hidden]{display:none}.directory a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:var(--ink);padding:13px 0;align-items:center}.directory a:hover .name{text-decoration:underline}.directory .name{font-weight:600;font-size:15px}.directory small{display:block;font-size:12px;color:var(--muted);margin-top:2px}.directory .arrow{color:var(--green)}.foot{padding-block:22px 40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.skip{position:absolute;left:10px;top:-70px;background:var(--surface);padding:10px;z-index:10}.skip:focus{top:10px}.data-head{padding-block:42px 30px}.data-head h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.055em;line-height:1.12;margin:0 0 10px}.data-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding-bottom:48px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0;--iseo-accent:var(--green);--iseo-subtle:var(--paper);--iseo-border:var(--line)}.panel h2{margin:0 0 8px;font-size:24px;letter-spacing:-.035em}.panel p{color:var(--muted)}.field{display:grid;gap:6px;margin:16px 0;font-size:14px}.field input,.field select{width:100%}.result{display:block;border-top:1px solid var(--line);margin:22px 0;padding:18px 0;font-size:18px;overflow-wrap:anywhere}.result strong{display:block;font-size:30px;letter-spacing:-.05em;color:var(--green)}.result span{font-size:13px;color:var(--muted)}.result[data-invalid]{font-size:14px;color:var(--ink)}.back{font-size:14px}.muted{color:var(--muted)}
+@media(max-width:750px){.wrap{padding-inline:18px}.mast{gap:10px;min-height:64px}.mast nav{gap:12px}.mast nav a{font-size:12px}.hero{grid-template-columns:1fr;gap:25px;padding-block:45px 35px}.hero h1{font-size:clamp(44px,10vw,64px)}.data-grid{grid-template-columns:1fr;gap:16px}.section{padding-block:26px 36px}.panel{padding:16px}.directory{grid-template-columns:1fr}.hero-art{padding:20px}}
+@media(max-width:380px){.mast nav{gap:8px}.mast nav a{font-size:11px}.brand{font-size:18px;gap:6px}.brand svg{width:20px;height:20px}.mast .plain{font-size:12px;padding:6px 8px}.panel{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+
+/* Generated from the checked Iseo design data. */
+@layer iseo.tokens {
+  [data-iseo] {
+    color-scheme: light;
+    --iseo-background: #ffffff;
+    --iseo-surface: #ffffff;
+    --iseo-subtle: #f3f4f5;
+    --iseo-border: #e2e4e7;
+    --iseo-control-border: #858b94;
+    --iseo-text: #24272c;
+    --iseo-muted: #626a75;
+    --iseo-accent: #356ce0;
+    --iseo-danger: #b62e3b;
+    --iseo-success: #17744f;
+    --iseo-warning: #92600b;
+    --iseo-focus: #24272c;
+    --iseo-accent-hover: #2859c4;
+    --iseo-disabled: #f3f4f5;
+    --iseo-disabled-text: #626a75;
+    --iseo-on-accent: #ffffff;
+    --iseo-space-0: 0px;
+    --iseo-space-4: 4px;
+    --iseo-space-8: 8px;
+    --iseo-space-12: 12px;
+    --iseo-space-16: 16px;
+    --iseo-space-20: 20px;
+    --iseo-space-24: 24px;
+    --iseo-space-32: 32px;
+    --iseo-space-48: 48px;
+    --iseo-radius-0: 0px;
+    --iseo-radius-4: 4px;
+    --iseo-radius-6: 6px;
+    --iseo-radius-8: 8px;
+    --iseo-radius-12: 12px;
+    --iseo-radius-16: 16px;
+    --iseo-radius-24: 24px;
+    --iseo-radius-32: 32px;
+    --iseo-font-size-12: 12px;
+    --iseo-font-size-13: 13px;
+    --iseo-font-size-14: 14px;
+    --iseo-font-size-16: 16px;
+    --iseo-font-size-18: 18px;
+    --iseo-font-size-20: 20px;
+    --iseo-font-size-24: 24px;
+    --iseo-font-size-32: 32px;
+    --iseo-line-height-tight: 1.25;
+    --iseo-line-height-normal: 1.5;
+    --iseo-line-height-relaxed: 1.65;
+    --iseo-font-weight-normal: 400;
+    --iseo-font-weight-medium: 500;
+    --iseo-font-weight-semibold: 600;
+    --iseo-z-index-base: 0;
+    --iseo-z-index-sticky: 10;
+    --iseo-z-index-popover: 20;
+    --iseo-z-index-modal: 30;
+    --iseo-z-index-toast: 40;
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+    --iseo-base: 150ms;
+    --iseo-press: 150ms;
+    --iseo-indicator: 220ms;
+    --iseo-overlay: 200ms;
+    --iseo-navigation: 280ms;
+    --iseo-reveal: 320ms;
+    --iseo-fade: 180ms;
+    --iseo-scale: 0.98;
+    --iseo-easing: cubic-bezier(.2,0,0,1);
+    --iseo-font-size: 14px;
+    --iseo-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --iseo-touch: 44px;
+  }
+
+  [data-iseo][data-iseo-theme="dark"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+
+  @media (prefers-color-scheme: dark) {
+  [data-iseo][data-iseo-theme="system"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+  }
+
+  [data-iseo][data-iseo-preset="precision"] {
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+  }
+
+  [data-iseo][data-iseo-preset="soft"] {
+    --iseo-radius: 12px;
+    --iseo-panel: 17px;
+    --iseo-height: 42px;
+    --iseo-space: 18px;
+    --iseo-padding: 24px;
+  }
+
+  [data-iseo][data-iseo-preset="compact"] {
+    --iseo-radius: 5px;
+    --iseo-panel: 8px;
+    --iseo-height: 32px;
+    --iseo-space: 8px;
+    --iseo-padding: 14px;
+  }
+}
+/* Opt-in, scoped styles: no global resets or unprefixed class selectors. */
+@layer iseo.base,iseo.components;
+@layer iseo.base{
+[data-iseo]{--iseo-button-transition:initial;--iseo-switch-transition:initial;--iseo-thumb-transition:initial;}
+[data-iseo].iseo-surface,[data-iseo] .iseo-surface{background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-muted{color:var(--iseo-muted)}
+[data-iseo] .iseo-number{font-variant-numeric:tabular-nums}
+[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-check):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+}
+@layer iseo.components{
+[data-iseo] .iseo-button,[data-iseo] .iseo-input,[data-iseo] .iseo-select{box-sizing:border-box;min-block-size:var(--iseo-height);font:var(--iseo-font-size)/1.4 var(--iseo-font);border:1px solid var(--iseo-control-border);border-radius:var(--iseo-radius);color:var(--iseo-text);background:var(--iseo-surface);padding:.45em .8em;max-inline-size:100%;}
+[data-iseo] .iseo-button{cursor:pointer;--_press:var(--iseo-press);--_scale:var(--iseo-scale);transition:var(--iseo-button-transition,transform var(--_press) var(--iseo-easing),background-color var(--iseo-base) var(--iseo-easing));font-weight:550}
+[data-iseo] .iseo-button[data-variant="primary"]{background:var(--iseo-accent);color:var(--iseo-on-accent);border-color:transparent}
+[data-iseo] .iseo-button:active:not(:disabled){transform:scale(var(--_scale))}
+[data-iseo] .iseo-button:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-input,[data-iseo] .iseo-select{inline-size:100%;min-inline-size:0}
+[data-iseo] .iseo-input[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] .iseo-check{accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-group{display:grid;gap:var(--iseo-space);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);min-inline-size:0;overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select){min-block-size:max(var(--iseo-touch),var(--iseo-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-button{transition:none;--_scale:1}}
+@media(forced-colors:active){[data-iseo] .iseo-button[data-variant="primary"]{border-color:ButtonText}[data-iseo] .iseo-button:focus-visible{outline-color:Highlight}}
+}
+
+/* First native component batch. Overrides resolve at the control, not via extra JS. */
+@layer iseo.components{
+[data-iseo]{--iseo-button-radius:var(--iseo-radius);--iseo-button-height:var(--iseo-height);--iseo-input-radius:var(--iseo-radius);--iseo-input-height:var(--iseo-height);--iseo-tabs-radius:var(--iseo-radius);--iseo-switch-width:38px;--iseo-switch-height:22px;}
+[data-iseo] .iseo-button{min-block-size:var(--iseo-button-height);border-radius:var(--iseo-button-radius);display:inline-flex;align-items:center;justify-content:center;gap:6px;vertical-align:middle;line-height:1.4}
+[data-iseo] .iseo-button[data-variant="secondary"]{background:var(--iseo-subtle);border-color:transparent}
+[data-iseo] .iseo-button[data-variant="ghost"]{background:transparent;border-color:transparent}
+[data-iseo] .iseo-button[data-variant="danger"]{color:var(--iseo-danger);border-color:currentColor}
+[data-iseo] .iseo-button[data-icon-only]{padding:.3em;min-inline-size:var(--iseo-button-height)}
+@media(hover:hover){[data-iseo] .iseo-button:not(:disabled):not([data-variant="primary"]):hover{background:var(--iseo-subtle)}}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){border-radius:var(--iseo-input-radius);min-block-size:var(--iseo-input-height)}
+[data-iseo] .iseo-textarea{box-sizing:border-box;width:100%;max-width:100%;resize:vertical;min-height:5em;padding:.6em .8em;font:var(--iseo-font-size)/1.5 var(--iseo-font);color:var(--iseo-text);background:var(--iseo-surface);border:1px solid var(--iseo-control-border)}
+[data-iseo] :is(.iseo-textarea,.iseo-select)[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] :is(.iseo-textarea,.iseo-switch,.iseo-tab,.iseo-range,.iseo-radio):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea):disabled{background:var(--iseo-disabled);color:var(--iseo-disabled-text);cursor:not-allowed}
+[data-iseo] :is(.iseo-radio,.iseo-range,.iseo-progress){accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-range{max-width:100%}
+[data-iseo] .iseo-switch{appearance:none;box-sizing:border-box;position:relative;display:inline-block;vertical-align:middle;margin:0;width:var(--iseo-switch-width);height:var(--iseo-switch-height);border:1px solid var(--iseo-control-border);border-radius:999px;background:var(--iseo-subtle);cursor:pointer;transition:var(--iseo-switch-transition,background-color var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch::before{content:"";position:absolute;inset-block-start:2px;inset-inline-start:2px;width:calc(var(--iseo-switch-height) - 6px);height:calc(var(--iseo-switch-height) - 6px);border-radius:50%;background:var(--iseo-muted);transition:var(--iseo-thumb-transition,inset-inline-start var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch:checked{background:var(--iseo-accent);border-color:var(--iseo-accent)}
+[data-iseo] .iseo-switch:checked::before{inset-inline-start:calc(var(--iseo-switch-width) - var(--iseo-switch-height) + 2px);background:var(--iseo-on-accent)}
+[data-iseo] .iseo-switch:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-field{display:grid;align-content:start;gap:6px;min-inline-size:0}
+[data-iseo] .iseo-choice{display:flex;align-items:center;gap:8px;min-block-size:var(--iseo-height)}
+[data-iseo] .iseo-stack{display:flex;flex-direction:column;gap:var(--iseo-space);min-inline-size:0}
+[data-iseo] .iseo-inline{display:flex;flex-wrap:wrap;align-items:center;gap:var(--iseo-space)}
+[data-iseo] .iseo-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--iseo-space)}
+[data-iseo] .iseo-divider{border:0;border-block-start:1px solid var(--iseo-border);margin:0}
+[data-iseo] .iseo-status{display:inline-flex;align-items:center;gap:6px;font-size:var(--iseo-font-size);color:var(--iseo-muted)}
+[data-iseo] .iseo-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+[data-iseo] .iseo-status[data-state="success"]{color:var(--iseo-success)}
+[data-iseo] .iseo-status[data-state="warning"]{color:var(--iseo-warning)}
+[data-iseo] .iseo-status[data-state="danger"]{color:var(--iseo-danger)}
+[data-iseo] .iseo-table-wrap{max-inline-size:100%;overflow:auto}
+[data-iseo] .iseo-table{border-collapse:collapse;width:100%;text-align:start;font-variant-numeric:tabular-nums}
+[data-iseo] .iseo-table :is(th,td){padding:8px 10px;text-align:start;border-block-end:1px solid var(--iseo-border);white-space:nowrap}
+[data-iseo] .iseo-table th{font-weight:600;color:var(--iseo-muted)}
+[data-iseo] .iseo-tablist{display:flex;gap:4px;flex-wrap:wrap;border-block-end:1px solid var(--iseo-border)}
+[data-iseo] .iseo-tab{font:inherit;min-block-size:var(--iseo-height);border:0;border-block-end:2px solid transparent;border-radius:var(--iseo-tabs-radius) var(--iseo-tabs-radius) 0 0;background:transparent;color:var(--iseo-muted);padding:6px 12px;cursor:pointer}
+[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:var(--iseo-accent);color:var(--iseo-text);font-weight:600}
+[data-iseo] .iseo-tab:disabled{opacity:.5;cursor:not-allowed}
+[data-iseo] [role="tabpanel"][hidden]{display:none!important}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-textarea,.iseo-choice,.iseo-tab){min-block-size:max(var(--iseo-touch),var(--iseo-height))}[data-iseo] .iseo-button{min-block-size:max(var(--iseo-touch),var(--iseo-button-height))}[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){min-block-size:max(var(--iseo-touch),var(--iseo-input-height))}[data-iseo] .iseo-button[data-icon-only]{min-inline-size:max(var(--iseo-touch),var(--iseo-button-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-switch,[data-iseo] .iseo-switch::before{transition:none}}
+@media(forced-colors:active){[data-iseo] .iseo-switch{appearance:auto;width:auto;height:auto}[data-iseo] .iseo-switch::before{display:none}[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:Highlight}}
+}
+@layer iseo.components{
+[data-iseo]{--iseo-dialog-radius:var(--iseo-panel);--iseo-popover-radius:var(--iseo-radius);--iseo-overlay-width:420px;}
+[data-iseo] .iseo-dialog{box-sizing:border-box;width:min(var(--iseo-overlay-width),calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;border:1px solid var(--iseo-border);border-radius:var(--iseo-dialog-radius);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-dialog::backdrop{background:rgb(0 0 0 / .42)}
+[data-iseo] .iseo-sheet{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:var(--iseo-dialog-radius) 0 0 var(--iseo-dialog-radius);}
+@media(max-width:600px){[data-iseo] .iseo-sheet{margin:auto 0 0;width:100%;max-width:100%;height:auto;max-height:85%;border-radius:var(--iseo-dialog-radius) var(--iseo-dialog-radius) 0 0}}
+[data-iseo] .iseo-popover{box-sizing:border-box;position:fixed;inset:auto;margin:0;z-index:var(--iseo-z-index-popover);max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:8px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);box-shadow:0 5px 18px #0002;}
+[data-iseo] .iseo-popover[data-iseo-exiting]{pointer-events:none;}
+[data-iseo] .iseo-popover[hidden],[data-iseo] .iseo-tooltip[hidden]{display:none!important}
+[data-iseo] .iseo-menuitem{display:block;width:100%;text-align:start;border:0;background:transparent;color:inherit;font:inherit;padding:8px 12px;border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-menuitem:is(:hover,:focus-visible){background:var(--iseo-subtle);outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-menuitem:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-tooltip-anchor{position:relative;display:inline-flex}
+[data-iseo] .iseo-tooltip{position:absolute;z-index:var(--iseo-z-index-popover);inset-block-start:100%;inset-inline-start:0;width:max-content;max-width:min(240px,70vw);padding:6px 10px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.4 var(--iseo-font);}
+[data-iseo] .iseo-segmented{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-subtle)}
+[data-iseo] .iseo-segment{position:relative;display:inline-flex;align-items:center;min-height:var(--iseo-height);border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-segment input{position:absolute;opacity:0;width:1px;height:1px;}
+[data-iseo] .iseo-segment span{display:flex;align-items:center;align-self:stretch;padding:0 12px;border-radius:inherit;}
+[data-iseo] .iseo-segment input:checked+span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}
+[data-iseo] .iseo-segment input:focus-visible+span{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-segment input:disabled+span{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-nav{display:flex;gap:4px;flex-wrap:wrap;}
+[data-iseo] .iseo-nav[data-orientation=vertical]{flex-direction:column;align-items:stretch;}
+[data-iseo] .iseo-nav a{display:flex;align-items:center;min-height:var(--iseo-height);padding:0 12px;color:var(--iseo-muted);text-decoration:none;border-radius:var(--iseo-radius);}
+[data-iseo] .iseo-nav a[aria-current=page]{background:var(--iseo-subtle);color:var(--iseo-text);font-weight:600;}
+[data-iseo] .iseo-nav a:focus-visible{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-toast:not(:empty){padding:10px 14px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-surface);color:var(--iseo-text);overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-menuitem,.iseo-segment,.iseo-nav a){min-height:max(var(--iseo-touch),var(--iseo-height))}}
+}
+@layer iseo.components {
+[data-iseo] .iseo-card{box-sizing:border-box;min-inline-size:0;background:var(--iseo-surface);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding)}
+[data-iseo] .iseo-container{box-sizing:border-box;width:100%;max-inline-size:var(--iseo-container-width,72rem);margin-inline:auto;padding-inline:var(--iseo-padding)}
+[data-iseo] .iseo-settings-row{display:flex;align-items:center;justify-content:space-between;gap:var(--iseo-space);padding-block:var(--iseo-space);min-inline-size:0;overflow-wrap:anywhere}
+[data-iseo] .iseo-settings-row+.iseo-settings-row{border-block-start:1px solid var(--iseo-border)}
+[data-iseo] .iseo-empty{text-align:center;padding:var(--iseo-padding);color:var(--iseo-muted);overflow-wrap:anywhere}
+[data-iseo] .iseo-skeleton{display:block;min-block-size:1em;background:var(--iseo-subtle);border-radius:var(--iseo-radius)}
+[data-iseo] .iseo-loading{display:inline-flex;align-items:center;gap:8px;color:var(--iseo-muted)}
+[data-iseo] .iseo-loading::before{content:"";width:.8em;height:.8em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%}
+}
+
+/* Sections, fields and metrics can sit in arbitrary host layouts. */
+.iseo-composition {
+  display: grid;
+  gap: 16px;
+  min-inline-size: 0;
+  min-block-size: 0;
+  color: var(--iseo-text, currentColor);
+  font-size: var(--iseo-font-size, 14px);
+}
+
+.iseo-composition :is(h2, h3, p) { margin: 0; overflow-wrap: anywhere; }
+.iseo-composition h2 { font-size: 1.5em; letter-spacing: -.035em; }
+.iseo-composition h3 { font-size: 1.05em; }
+
+.iseo-composition section {
+  display: grid;
+  gap: 12px;
+  min-inline-size: 0;
+  padding: var(--iseo-padding, 20px);
+  border: 1px solid var(--iseo-border, currentColor);
+  border-radius: var(--iseo-panel, 12px);
+  background-color: var(--iseo-surface, transparent);
+}
+
+.iseo-composition-field, .iseo-composition-metric { display: grid; min-inline-size: 0; }
+.iseo-composition-field { gap: 6px; }
+.iseo-composition-metric { gap: 4px; }
+.iseo-composition-field label { overflow-wrap: anywhere; }
+
+.iseo-composition-field :is(select, input[type="range"]) {
+  inline-size: 100%;
+  min-inline-size: 0;
+  accent-color: var(--iseo-accent, currentColor);
+}
+
+.iseo-composition-field input[type="checkbox"] {
+  inline-size: 20px;
+  block-size: 20px;
+  accent-color: var(--iseo-accent, currentColor);
+}
+
+.iseo-composition-metric span { color: var(--iseo-muted, currentColor); }
+.iseo-composition-metric strong { font-size: 1.65em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.iseo-composition :is(button, input, select):focus-visible {
+  outline: 2px solid var(--iseo-focus, currentColor);
+  outline-offset: 3px;
+}
+
+.studio-shell{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:24px;padding-bottom:36px}.studio-shell>.panel{align-self:start}.studio-shell h2{font-size:21px}.studio-shell textarea{width:100%;min-height:270px;resize:vertical;border:1px solid var(--line);border-radius:8px;padding:12px;background:var(--paper);color:var(--ink);font:12px/1.5 ui-monospace,monospace;tab-size:2}.studio-shell pre{font:12px/1.5 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;padding:12px;background:var(--paper);border-radius:7px}.studio-shell [data-iseo]{background:var(--iseo-background);padding:18px;border-radius:var(--iseo-panel);border:1px solid var(--iseo-border);min-width:0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:10px 16px}.controls .field{margin:0 0 10px}.controls input[type=range]{width:100%}.controls input[type=color]{min-height:40px;width:100%;padding:4px}.icon-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:8px;margin-top:18px}.icon-cell{display:grid;place-items:center;gap:5px;border:1px solid var(--line);border-radius:8px;padding:14px 5px;font-size:11px;min-width:0;overflow-wrap:anywhere}.icon-cell svg{max-width:100%}.status-line{min-height:24px;overflow-wrap:anywhere}.studio-shell label{font-size:13px}.section-note{font-size:13px;color:var(--muted)}@media(max-width:750px){.studio-shell{grid-template-columns:1fr;gap:16px}.studio-shell [data-iseo]{padding:12px}}@media(max-width:380px){.controls{grid-template-columns:1fr}}
+</style><link href="../shell-foundation.css" rel="stylesheet"/><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../adaptive54.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../library/patterns/adaptive-pane.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../delivery-ux.css" rel="stylesheet"/><link href="../rc1-advanced.css" rel="stylesheet"/>
+<link href="../final-ux-rc1.css" rel="stylesheet"/><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">跳到正文</a><div class="site47-shell" data-iseo="" data-iseo-drawer-background=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI 首页" class="brand" data-brand-version="orbit-v0.1" href="../index.zh-CN.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="搜索" class="site53-search" href="../search.zh-CN.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="网站导航与偏好设置" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="主导航" class="site-nav" id="site47-nav"><a href="../index.zh-CN.html">首页</a><a href="../docs/index.zh-CN.html">文档</a><a aria-current="page" href="../playground.zh-CN.html">组件</a><a href="../api-reference.zh-CN.html">API</a><a href="../search.zh-CN.html">站内搜索</a><a href="../release-status.zh-CN.html">版本</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="语言" class="preference-pill language-pill"><a aria-current="page" aria-label="简体中文" data-shared-anchors="accent action adaptive53-drawer adaptive53-title appearance-dark appearance-light appearance-system apply icon-size icon-size-value icon-stroke icon-stroke-value icons icons-grid main preset preview radius radius-value reset result schema scope scope-theme site47-nav site47-preferences state theme theme-config" href="index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-label="English" data-shared-anchors="accent action adaptive53-drawer adaptive53-title appearance-dark appearance-light appearance-system apply icon-size icon-size-value icon-stroke icon-stroke-value icons icons-grid main preset preview radius radius-value reset result schema scope scope-theme site47-nav site47-preferences state theme theme-config" href="index.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="外观" class="preference-pill appearance-pill"><input aria-label="浅色" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="浅色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="深色" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="深色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="跟随系统" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="跟随系统"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame" data-iseo-drawer-background=""><details class="site53-secondary" data-iseo-disclosure-motion="" open=""><summary>关于此演示</summary><p class="site40-demo-note">交互演示 · 可自由调整参数。演示主题与网站主题相互独立。</p><header class="mast wrap site40-old-mast"><nav aria-label="工作台导航"><a href="../studio/index.zh-CN.html">核心工作台</a><a href="../docs/index.zh-CN.html">文档</a></nav><button aria-pressed="false" class="plain" data-site40-redundant="true" id="theme" type="button">深色</button></header><p class="site575-demo-version">Composition · 私有预览</p></details><main class="wrap" id="main" tabindex="-1"><section class="data-head"><p class="kicker">工作台 / 组合界面（预览）</p><h1>把想法变成界面</h1><p class="lede">编辑受约束的布局结构，并试用 Core 的真实主题变量。不调用 AI 服务，也不执行配置中的代码。</p></section><button aria-controls="adaptive53-drawer" aria-expanded="false" class="iseo-adaptive-trigger" data-adaptive53-trigger="" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M3 6h3m4 0h11M3 12h10m4 0h4M3 18h6m4 0h8"></path><circle cx="8" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="11" cy="18" r="2"></circle></svg>调整参数</button><section aria-label="组合工作台" class="studio-shell" data-adaptive53-workspace=""><div class="panel" data-adaptive53-panel=""><h2>01 / 布局源码</h2><p class="section-note">应用 Schema 1 配置以更新预览，无效配置不会覆盖当前布局。</p><label for="schema">布局 JSON</label><textarea data-iseo-boundary-field="" id="schema" spellcheck="false"></textarea><div class="actions"><button class="plain" id="apply" type="button">应用布局</button><button class="plain" id="reset" type="button">重置示例</button></div><p class="status-line" id="result" role="status"></p><h2>02 / 组件外观</h2><p class="section-note">主题与预览中的外观选择同步，仅影响预览区域。</p><div class="controls"><label class="field">主题<select data-iseo-boundary-field="" id="scope-theme"><option value="light">浅色</option><option value="dark">深色</option><option value="system">跟随系统</option></select></label><label class="field">预设<select data-iseo-boundary-field="" id="preset"><option value="precision">标准</option><option value="soft">柔和</option><option value="compact">紧凑</option></select></label><label class="field">强调色<input id="accent" type="color" value="#215a47"/></label><label class="field">圆角 <output id="radius-value">8px</output><input data-iseo-boundary-range="" data-site575-range="" id="radius" max="24" min="0" type="range" value="8"/></label></div><pre aria-label="主题配置" id="theme-config"></pre></div><div class="panel"><h2>实时预览</h2><div data-iseo="" data-composition-preview="" id="scope"><div id="preview"></div></div><p class="section-note">外观与按钮按压时长即时生效，通知仅用于示例。</p><h2>状态快照</h2><pre aria-label="状态快照" id="state"></pre><p class="status-line" id="action" role="status"></p></div></section><section class="section" id="icons"><div class="section-heading"><div><p class="kicker">03 / 图标</p><h2>统一的线框图标</h2><p>18 个本地 SVG 图标，继承文字颜色，支持调整尺寸和线宽。</p></div></div><div class="controls"><label class="field">尺寸 <output id="icon-size-value">24px</output><input data-iseo-boundary-range="" data-site575-range="" id="icon-size" max="48" min="16" type="range" value="24"/></label><label class="field">描边宽度 <output id="icon-stroke-value">1.75</output><input data-iseo-boundary-range="" data-site575-range="" id="icon-stroke" max="3" min="1" step="0.25" type="range" value="1.75"/></label></div><div class="icon-list" id="icons-grid"></div></section></main><footer class="wrap foot site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · 私有预览版<a href="../release-status.zh-CN.html">版本信息</a></footer></div><script src="../ux-rc1-demo.js"></script>
+<script src="../composition-preview.js"></script><script>(()=>{const b=document.querySelector('#theme');b.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';b.setAttribute('aria-pressed',String(dark));b.textContent=dark?'Light':'Dark'})})();
+
+const coreTheme=(()=>{
+// Generated from tokens.json
+const defaults=Object.freeze({"schema":1,"primitive":{"space":[0,4,8,12,16,20,24,32,48],"radius":[0,4,6,8,12,16,24,32],"fontSize":[12,13,14,16,18,20,24,32],"lineHeight":{"tight":1.25,"normal":1.5,"relaxed":1.65},"fontWeight":{"normal":400,"medium":500,"semibold":600},"zIndex":{"base":0,"sticky":10,"popover":20,"modal":30,"toast":40}},"semantic":{"light":{"background":"#ffffff","surface":"#ffffff","subtle":"#f3f4f5","border":"#e2e4e7","control-border":"#858b94","text":"#24272c","muted":"#626a75","accent":"#356ce0","danger":"#b62e3b","success":"#17744f","warning":"#92600b","focus":"#24272c","accent-hover":"#2859c4","disabled":"#f3f4f5","disabled-text":"#626a75"},"dark":{"background":"#17191c","surface":"#1e2126","subtle":"#24272c","border":"#33373d","control-border":"#858b94","text":"#e9ebef","muted":"#a4aab3","accent":"#739bf5","danger":"#eb8690","success":"#6bd5a2","warning":"#e6b66b","focus":"#e9ebef","accent-hover":"#8cabfa","disabled":"#30343b","disabled-text":"#a4aab3"}},"presets":{"precision":{"radius":7,"panel":12,"height":36,"space":12,"padding":20},"soft":{"radius":12,"panel":17,"height":42,"space":18,"padding":24},"compact":{"radius":5,"panel":8,"height":32,"space":8,"padding":14}},"motion":{"base":150,"press":150,"indicator":220,"overlay":200,"navigation":280,"reveal":320,"fade":180,"scale":0.98,"easing":"cubic-bezier(.2,0,0,1)"}});
+
+
+const { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides } = (() => {
+const themeNames = ['light', 'dark', 'system'];
+const presetNames = ['precision', 'soft', 'compact'];
+const themeModes = ['reveal', 'fade', 'instant'];
+const curves = { standard: 'cubic-bezier(.2,0,0,1)', smooth: 'cubic-bezier(.16,1,.3,1)', linear: 'linear' };
+const geometryLimits = { radius: [0, 24], panel: [0, 32], height: [32, 52], space: [4, 36], padding: [8, 36] };
+const fastLimits = { press: [0, 800], indicator: [0, 800], overlay: [0, 800], navigation: [0, 800] };
+const motionLimits = { base: [0, 400], ...fastLimits, reveal: [80, 800], fade: [80, 800] };
+const overrideLimits = {
+  'button-radius': [0, 24], 'button-height': [32, 52], 'input-radius': [0, 24], 'input-height': [32, 52],
+  'tabs-radius': [0, 24], 'switch-width': [32, 64], 'switch-height': [18, 32], 'dialog-radius': [0, 32],
+  'popover-radius': [0, 32], 'overlay-width': [240, 960],
+};
+const ownedTiming = [
+  ...Object.keys(motionLimits), 'scale', 'easing', 'button-transition', 'switch-transition', 'thumb-transition',
+];
+
+function fields(value, allowed) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new Error('Invalid config object');
+  }
+  const entries = [];
+  for (const name of Reflect.ownKeys(value)) {
+    const field = Object.getOwnPropertyDescriptor(value, name);
+    if (!allowed.includes(name) || !field.enumerable || !Object.hasOwn(field, 'value')) {
+      throw new Error('Invalid or unknown config field');
+    }
+    entries.push([name, field.value]);
+  }
+  return Object.fromEntries(entries);
+}
+
+function integer(value, [lower, upper], label) {
+  if (!Number.isInteger(value) || value < lower || value > upper) throw new Error('Invalid ' + label);
+  return value;
+}
+
+function option(value, choices) {
+  if (!choices.includes(value)) throw new Error('Invalid option');
+  return value;
+}
+
+function color(hex) {
+  if (typeof hex !== 'string' || !/^#[0-9a-f]{6}$/iu.test(hex)) throw new Error('Expected hex color');
+  return hex.toLowerCase();
+}
+
+function verifyMotion(input) {
+  const motion = fields(input, [...Object.keys(motionLimits), 'scale', 'curve', 'themeMode']);
+  return Object.fromEntries(Object.entries(motion).map(([key, value]) => {
+    if (key === 'scale') return [key, option(value, [1, 0.98, 0.95])];
+    if (key === 'curve') return [key, option(value, Object.keys(curves))];
+    if (key === 'themeMode') return [key, option(value, themeModes)];
+    return [key, integer(value, motionLimits[key], key)];
+  }));
+}
+
+function checkGeometry(input) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(geometryLimits)))
+    .map(([key, value]) => [key, integer(value, geometryLimits[key], key)]));
+}
+
+function onColor(hex) {
+  const text = color(hex);
+  const weights = [0.2126, 0.7152, 0.0722];
+  const luminance = weights.reduce((total, weight, index) => {
+    const channel = Number.parseInt(text.slice(index * 2 + 1, index * 2 + 3), 16) / 255;
+    return total + weight * (channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+  }, 0);
+  return luminance > 0.179 ? '#000000' : '#ffffff';
+}
+
+function validate(input = { schema: 2 }) {
+  const config = fields(input, ['schema', 'theme', 'preset', 'accent', 'fontSize', 'geometry', 'motion']);
+  if (!Object.hasOwn(config, 'schema') || config.schema !== 2) throw new Error('Unsupported schema');
+  const named = (key, fallback, choices) => Object.hasOwn(config, key) ? option(config[key], choices) : fallback;
+  const result = {
+    schema: 2,
+    theme: named('theme', 'system', themeNames),
+    preset: named('preset', 'precision', presetNames),
+    geometry: Object.hasOwn(config, 'geometry') ? checkGeometry(config.geometry) : {},
+    motion: Object.hasOwn(config, 'motion') ? verifyMotion(config.motion) : {},
+  };
+  if (Object.hasOwn(config, 'accent')) result.accent = color(config.accent);
+  if (Object.hasOwn(config, 'fontSize')) result.fontSize = integer(config.fontSize, [12, 24], 'fontSize');
+  return result;
+}
+
+function migrateGallery(input) {
+  const value = fields(input, ['schema', 'preset', 'accent', 'themeMotion', 'durations', 'tokens', 'curve', 'fontSize', 'motionOverrides']);
+  if (!Object.hasOwn(value, 'schema') || value.schema !== 1) throw new Error('Not a gallery schema 1 configuration');
+  const { motion: base, ...geometry } = fields(value.tokens, [...Object.keys(geometryLimits), 'motion']);
+  const { reveal, fade } = fields(value.durations, ['reveal', 'fade']);
+  const optional = Object.hasOwn(value, 'motionOverrides')
+    ? fields(value.motionOverrides, [...Object.keys(fastLimits), 'scale']) : {};
+  const timings = Object.fromEntries(Object.entries(optional).filter(([, v]) => v !== null));
+  return validate({
+    schema: 2, preset: value.preset, accent: value.accent, fontSize: value.fontSize, geometry,
+    motion: { base, reveal, fade, curve: value.curve, themeMode: value.themeMotion, ...timings },
+  });
+}
+
+function styleEnvironment(scope) {
+  if (!scope?.matches?.('[data-iseo]')) throw new TypeError('Iseo scope required');
+  return scope.style;
+}
+
+function applyTheme(scope, input) {
+  const style = styleEnvironment(scope);
+  const config = validate(input);
+  scope.dataset.iseoTheme = config.theme;
+  scope.dataset.iseoPreset = config.preset;
+  scope.dataset.iseoThemeMotion = config.motion.themeMode ?? 'reveal';
+  const put = (key, value) => style.setProperty('--iseo-' + key, value);
+  for (const key of ['accent', 'on-accent', 'font-size', ...Object.keys(geometryLimits), ...ownedTiming]) {
+    style.removeProperty('--iseo-' + key);
+  }
+  if (config.accent !== undefined) {
+    put('accent', config.accent);
+    put('on-accent', onColor(config.accent));
+  }
+  if (config.fontSize !== undefined) put('font-size', config.fontSize + 'px');
+  for (const [key, value] of Object.entries(config.geometry)) put(key, value + 'px');
+  const { motion } = config;
+  const base = motion.base ?? 150;
+  const effective = {
+    base,
+    press: motion.press ?? base,
+    indicator: motion.indicator ?? Math.round(base * 220 / 150),
+    overlay: motion.overlay ?? Math.round(base * 200 / 150),
+    navigation: motion.navigation ?? 280,
+  };
+  for (const [key, value] of Object.entries(effective)) put(key, (base === 0 ? 0 : value) + 'ms');
+  for (const key of ['reveal', 'fade']) {
+    if (motion[key] !== undefined) put(key, motion[key] + 'ms');
+  }
+  if (base === 0) {
+    put('scale', 1);
+    for (const key of ['button-transition', 'switch-transition', 'thumb-transition']) put(key, 'none');
+  } else if (motion.scale !== undefined) put('scale', motion.scale);
+  if (motion.curve !== undefined) put('easing', curves[motion.curve]);
+  return config;
+}
+
+function validateComponentOverrides(input = {}) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(overrideLimits)))
+    .map(([key, value]) => [key, integer(value, overrideLimits[key], 'component override ' + key)]));
+}
+
+function applyComponentOverrides(scope, input) {
+  const style = styleEnvironment(scope);
+  const override = validateComponentOverrides(input);
+  for (const key of Object.keys(overrideLimits)) style.removeProperty('--iseo-' + key);
+  for (const [key, value] of Object.entries(override)) style.setProperty('--iseo-' + key, value + 'px');
+  return override;
+}
+
+return { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides };
+})();
+
+return {onColor,validate,migrateGallery,applyTheme,validateComponentOverrides,applyComponentOverrides};})();
+const layout=(()=>{
+const { validateLayout, mountLayout } = (() => {
+const liveTargets = new WeakSet();
+const fieldNames = {
+  text: ['text'],
+  metric: ['source', 'label', 'suffix'],
+  range: ['id', 'label', 'min', 'max', 'step', 'value'],
+  select: ['id', 'label', 'options', 'value'],
+  toggle: ['id', 'label', 'value'],
+  action: ['id', 'label'],
+};
+let sequence = 0;
+
+function record(value, keys) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new TypeError('Expected plain object');
+  }
+  const result = Object.create(null);
+  for (const key of Reflect.ownKeys(value)) {
+    const descriptor = Object.getOwnPropertyDescriptor(value, key);
+    if (!keys.includes(key) || !descriptor.enumerable || !Object.hasOwn(descriptor, 'value')) {
+      throw new TypeError('Unknown or unsafe field: ' + String(key));
+    }
+    result[key] = descriptor.value;
+  }
+  return result;
+}
+
+function dense(value, limit) {
+  if (!Array.isArray(value) || value.length < 1 || value.length > limit) throw new TypeError('Invalid array length');
+  if (Object.getPrototypeOf(value) !== Array.prototype || Reflect.ownKeys(value).length !== value.length + 1) {
+    throw new TypeError('Invalid array');
+  }
+  return Array.from({ length: value.length }, (_, index) => {
+    const descriptor = Object.getOwnPropertyDescriptor(value, index);
+    if (!descriptor?.enumerable || !Object.hasOwn(descriptor, 'value')) throw new TypeError('Invalid array');
+    return descriptor.value;
+  });
+}
+
+function text(value, limit = 240, empty = false) {
+  if (typeof value !== 'string' || value.length > limit || (!empty && !value.trim())) throw new TypeError('Invalid text');
+  return value;
+}
+
+function identifier(value) {
+  if (typeof value !== 'string' || !/^[a-z][a-z0-9_-]{0,39}$/u.test(value) ||
+      ['prototype', 'constructor'].includes(value)) throw new TypeError('Invalid ID');
+  return value;
+}
+
+function verifyValue(control, value) {
+  if (control.type === 'range') {
+    if (!Number.isInteger(value) || value < control.min || value > control.max ||
+        (value - control.min) % control.step !== 0) throw new TypeError('Value outside range');
+  } else if (control.type === 'select') {
+    if (!control.options.some(item => item.value === value)) throw new TypeError('Unknown option');
+  } else if (typeof value !== 'boolean') throw new TypeError('Invalid control value');
+  return value;
+}
+
+function blockModel(block, ids) {
+  const descriptor = block && Object.getOwnPropertyDescriptor(block, 'type');
+  const type = descriptor && Object.hasOwn(descriptor, 'value') ? descriptor.value : undefined;
+  if (!Object.hasOwn(fieldNames, type)) throw new TypeError('Unknown block type');
+  const input = record(block, ['type', ...fieldNames[type]]);
+  if (type === 'text') return { type, text: text(input.text, 1600) };
+  const label = text(input.label);
+  if (type === 'metric') return { type, label, source: identifier(input.source), suffix: text(input.suffix ?? '', 32, true) };
+  const id = identifier(input.id);
+  if (ids.has(id)) throw new TypeError('Duplicate ID');
+  ids.set(id, type);
+  if (type === 'action') return { type, id, label };
+  let control = { type, id, label };
+  if (type === 'range') {
+    const { min, max, step } = input;
+    if (![min, max, step].every(item => Number.isInteger(item) && Math.abs(item) <= 1000000) ||
+        min >= max || step <= 0 || (max - min) % step !== 0) throw new TypeError('Invalid range');
+    control = { ...control, min, max, step };
+  }
+  if (type === 'select') {
+    const values = new Set();
+    const options = dense(input.options, 30).map(raw => {
+      const item = record(raw, ['value', 'label']);
+      const value = text(item.value, 80);
+      if (values.has(value)) throw new TypeError('Duplicate option');
+      values.add(value);
+      return Object.freeze({ value, label: text(item.label) });
+    });
+    control.options = Object.freeze(options);
+  }
+  control.value = verifyValue(control, input.value);
+  return control;
+}
+
+function validateLayout(input) {
+  const top = record(input, ['schema', 'title', 'sections']);
+  if (top.schema !== 1) throw new TypeError('Unsupported schema');
+  const title = text(top.title);
+  const ids = new Map();
+  let total = 0;
+  const sections = dense(top.sections, 12).map(item => {
+    const section = record(item, ['title', 'blocks']);
+    const heading = text(section.title);
+    const blocks = dense(section.blocks, 30).map(block => Object.freeze(blockModel(block, ids)));
+    total += blocks.length;
+    if (total > 100) throw new TypeError('Too many blocks');
+    return Object.freeze({ title: heading, blocks: Object.freeze(blocks) });
+  });
+  for (const { blocks } of sections) {
+    for (const block of blocks) {
+      if (block.type === 'metric' && (!ids.has(block.source) || ids.get(block.source) === 'action')) {
+        throw new TypeError('Unknown metric source');
+      }
+    }
+  }
+  return Object.freeze({ schema: 1, title, sections: Object.freeze(sections) });
+}
+
+function element(doc, tag, content, attrs = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, String(value));
+  if (content !== undefined) node.textContent = content;
+  return node;
+}
+
+function controlId(doc) {
+  let value;
+  do value = 'iseo-composition-control-' + (++sequence);
+  while (doc.getElementById(value));
+  return value;
+}
+
+function mountLayout(output, input, { onChange, onAction } = {}) {
+  const doc = output?.ownerDocument;
+  if (!doc?.defaultView || output.nodeType !== 1 || liveTargets.has(output) ||
+      [onChange, onAction].some(cb => cb !== undefined && typeof cb !== 'function')) throw new TypeError('Invalid mount');
+  const data = validateLayout(input);
+  const life = new doc.defaultView.AbortController();
+  const layers = new Map();
+  const values = new Map();
+  const projections = new Map();
+  const box = element(doc, 'div', undefined, { class: 'iseo-composition' });
+  box.append(element(doc, 'h2', data.title));
+  let disposed = false;
+  let notifying = false;
+
+  function snapshot() { return Object.freeze(Object.fromEntries(values)); }
+  function call(fn, ...args) {
+    if (!fn) return;
+    notifying = true;
+    try { fn(...args, snapshot()); } finally { notifying = false; }
+  }
+
+  function sync(key) {
+    const { control, block } = layers.get(key);
+    const value = values.get(key);
+    if (block.type === 'toggle') control.checked = value;
+    else control.value = String(value);
+    for (const { node, suffix } of projections.get(key) ?? []) {
+      const display = typeof value === 'boolean' ? (value ? 'On' : 'Off') : String(value);
+      node.textContent = suffix ? display + ' ' + suffix : display;
+    }
+  }
+
+  function createField(block) {
+    const id = controlId(doc);
+    const container = element(doc, 'div', undefined, { class: 'iseo-composition-field' });
+    const label = element(doc, 'label', block.label, { for: id });
+    let control;
+    if (block.type === 'range') {
+      const { min, max, step } = block;
+      control = element(doc, 'input', undefined, { id, type: 'range', class: 'iseo-range', min, max, step, 'data-control': block.id });
+    } else if (block.type === 'select') {
+      control = element(doc, 'select', undefined, { id, class: 'iseo-select', 'data-control': block.id });
+      for (const item of block.options) control.append(element(doc, 'option', item.label, { value: item.value }));
+    } else {
+      control = element(doc, 'input', undefined, { id, type: 'checkbox', class: 'iseo-check', 'data-control': block.id });
+    }
+    container.append(label, control);
+    values.set(block.id, block.value);
+    layers.set(block.id, { control, block });
+    control.addEventListener(block.type === 'range' ? 'input' : 'change', () => {
+      const value = block.type === 'toggle' ? control.checked : block.type === 'range' ? control.valueAsNumber : control.value;
+      values.set(block.id, verifyValue(block, value));
+      sync(block.id);
+      call(onChange, block.id, value);
+    }, { signal: life.signal });
+    return container;
+  }
+
+  function createBlock(block) {
+    if (block.type === 'text') return element(doc, 'p', block.text);
+    if (block.type === 'metric') {
+      const parent = element(doc, 'div', undefined, { class: 'iseo-composition-metric' });
+      const node = element(doc, 'strong');
+      if (!projections.has(block.source)) projections.set(block.source, []);
+      projections.get(block.source).push({ node, suffix: block.suffix });
+      parent.append(element(doc, 'span', block.label), node);
+      return parent;
+    }
+    if (block.type === 'action') {
+      const button = element(doc, 'button', block.label, { type: 'button', class: 'iseo-button' });
+      button.disabled = !onAction;
+      button.addEventListener('click', () => call(onAction, block.id), { signal: life.signal });
+      return button;
+    }
+    return createField(block);
+  }
+
+  for (const section of data.sections) {
+    const parent = element(doc, 'section');
+    parent.append(element(doc, 'h3', section.title));
+    for (const block of section.blocks) parent.append(createBlock(block));
+    box.append(parent);
+  }
+  for (const key of values.keys()) sync(key);
+  output.append(box);
+  liveTargets.add(output);
+  return Object.freeze({
+    snapshot,
+    setValue(key, value) {
+      if (disposed || notifying) throw new TypeError('Layout unavailable');
+      const entry = layers.get(key);
+      if (!entry) throw new TypeError('Unknown control');
+      values.set(key, verifyValue(entry.block, value));
+      sync(key);
+    },
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      life.abort();
+      box.remove();
+      liveTargets.delete(output);
+    },
+  });
+}
+
+return { validateLayout, mountLayout };
+})();
+
+return {validateLayout,mountLayout};})();
+const icons=(()=>{/* Generated RC1 private adapter; exact package provenance in integration.json. */
+const defs={"src/icons.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.iconNames = void 0;
+exports.createIcon = createIcon;
+// Alternative adapter: exact Feather v4.29.2 shapes, local Iseo API contract.
+// MIT notice for the shapes: ../third-party/feather-4.29.2/LICENSE.
+const feather_geometry_mjs_1 = require("./feather-geometry.mjs");
+const namespace = 'http://www.w3.org/2000/svg';
+exports.iconNames = Object.freeze(Object.keys(feather_geometry_mjs_1.featherGeometry));
+function createIcon(doc, name, options = {}) {
+    if (typeof doc?.createElementNS !== 'function' || typeof name !== 'string' || !exports.iconNames.includes(name))
+        throw new TypeError('Unknown icon');
+    const { size = 24, strokeWidth = 1.75, label } = options;
+    const between = (v, a, b) => Number.isFinite(v) && a <= v && v <= b;
+    if (!between(size, 12, 96) || !between(strokeWidth, 1, 3) || (label !== undefined && (typeof label !== 'string' || !label.trim() || label.length > 160)))
+        throw new RangeError('Invalid icon options');
+    function node(tag, attributes) {
+        const n = doc.createElementNS(namespace, tag);
+        for (const key of Object.keys(attributes))
+            n.setAttribute(key, String(attributes[key]));
+        return n;
+    }
+    const svg = node('svg', { 'viewBox': '0 0 24 24', 'width': size, 'height': size, 'fill': 'none', 'stroke': 'currentColor', 'stroke-width': strokeWidth, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'focusable': 'false' });
+    if (label === undefined)
+        svg.setAttribute('aria-hidden', 'true');
+    else {
+        svg.setAttribute('role', 'img');
+        svg.setAttribute('aria-label', label);
+    }
+    for (const [tag, attrs] of feather_geometry_mjs_1.featherGeometry[name])
+        svg.append(node(tag, attrs));
+    return svg;
+}
+
+},
+"src/feather-geometry.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.featherGeometry = void 0;
+// Geometry derived from Feather v4.29.2 (MIT, Cole Bemis). See third-party/feather-4.29.2/LICENSE.
+exports.featherGeometry = {
+    "search": [
+        [
+            "circle",
+            {
+                "cx": "11",
+                "cy": "11",
+                "r": "8"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "21",
+                "y1": "21",
+                "x2": "16.65",
+                "y2": "16.65"
+            }
+        ]
+    ],
+    "menu": [
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "12",
+                "x2": "21",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "6",
+                "x2": "21",
+                "y2": "6"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "18",
+                "x2": "21",
+                "y2": "18"
+            }
+        ]
+    ],
+    "close": [
+        [
+            "line",
+            {
+                "x1": "18",
+                "y1": "6",
+                "x2": "6",
+                "y2": "18"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "6",
+                "y1": "6",
+                "x2": "18",
+                "y2": "18"
+            }
+        ]
+    ],
+    "check": [
+        [
+            "polyline",
+            {
+                "points": "20 6 9 17 4 12"
+            }
+        ]
+    ],
+    "plus": [
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "5",
+                "x2": "12",
+                "y2": "19"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "5",
+                "y1": "12",
+                "x2": "19",
+                "y2": "12"
+            }
+        ]
+    ],
+    "minus": [
+        [
+            "line",
+            {
+                "x1": "5",
+                "y1": "12",
+                "x2": "19",
+                "y2": "12"
+            }
+        ]
+    ],
+    "chevron": [
+        [
+            "polyline",
+            {
+                "points": "6 9 12 15 18 9"
+            }
+        ]
+    ],
+    "arrow": [
+        [
+            "line",
+            {
+                "x1": "5",
+                "y1": "12",
+                "x2": "19",
+                "y2": "12"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "12 5 19 12 12 19"
+            }
+        ]
+    ],
+    "panel": [
+        [
+            "rect",
+            {
+                "x": "3",
+                "y": "3",
+                "width": "18",
+                "height": "18",
+                "rx": "2",
+                "ry": "2"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "9",
+                "y1": "3",
+                "x2": "9",
+                "y2": "21"
+            }
+        ]
+    ],
+    "grid": [
+        [
+            "rect",
+            {
+                "x": "3",
+                "y": "3",
+                "width": "7",
+                "height": "7"
+            }
+        ],
+        [
+            "rect",
+            {
+                "x": "14",
+                "y": "3",
+                "width": "7",
+                "height": "7"
+            }
+        ],
+        [
+            "rect",
+            {
+                "x": "14",
+                "y": "14",
+                "width": "7",
+                "height": "7"
+            }
+        ],
+        [
+            "rect",
+            {
+                "x": "3",
+                "y": "14",
+                "width": "7",
+                "height": "7"
+            }
+        ]
+    ],
+    "list": [
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "6",
+                "x2": "21",
+                "y2": "6"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "12",
+                "x2": "21",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "18",
+                "x2": "21",
+                "y2": "18"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "6",
+                "x2": "3.01",
+                "y2": "6"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "12",
+                "x2": "3.01",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "18",
+                "x2": "3.01",
+                "y2": "18"
+            }
+        ]
+    ],
+    "chart": [
+        [
+            "polyline",
+            {
+                "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "17 6 23 6 23 12"
+            }
+        ]
+    ],
+    "folder": [
+        [
+            "path",
+            {
+                "d": "M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"
+            }
+        ]
+    ],
+    "document": [
+        [
+            "path",
+            {
+                "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "14 2 14 8 20 8"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "16",
+                "y1": "13",
+                "x2": "8",
+                "y2": "13"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "16",
+                "y1": "17",
+                "x2": "8",
+                "y2": "17"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "10 9 9 9 8 9"
+            }
+        ]
+    ],
+    "settings": [
+        [
+            "line",
+            {
+                "x1": "4",
+                "y1": "21",
+                "x2": "4",
+                "y2": "14"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "4",
+                "y1": "10",
+                "x2": "4",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "21",
+                "x2": "12",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "8",
+                "x2": "12",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "20",
+                "y1": "21",
+                "x2": "20",
+                "y2": "16"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "20",
+                "y1": "12",
+                "x2": "20",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "1",
+                "y1": "14",
+                "x2": "7",
+                "y2": "14"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "9",
+                "y1": "8",
+                "x2": "15",
+                "y2": "8"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "17",
+                "y1": "16",
+                "x2": "23",
+                "y2": "16"
+            }
+        ]
+    ],
+    "info": [
+        [
+            "circle",
+            {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "16",
+                "x2": "12",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "8",
+                "x2": "12.01",
+                "y2": "8"
+            }
+        ]
+    ],
+    "sun": [
+        [
+            "circle",
+            {
+                "cx": "12",
+                "cy": "12",
+                "r": "5"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "1",
+                "x2": "12",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "21",
+                "x2": "12",
+                "y2": "23"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "4.22",
+                "y1": "4.22",
+                "x2": "5.64",
+                "y2": "5.64"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "18.36",
+                "y1": "18.36",
+                "x2": "19.78",
+                "y2": "19.78"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "1",
+                "y1": "12",
+                "x2": "3",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "21",
+                "y1": "12",
+                "x2": "23",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "4.22",
+                "y1": "19.78",
+                "x2": "5.64",
+                "y2": "18.36"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "18.36",
+                "y1": "5.64",
+                "x2": "19.78",
+                "y2": "4.22"
+            }
+        ]
+    ],
+    "monitor": [
+        [
+            "rect",
+            {
+                "x": "2",
+                "y": "3",
+                "width": "20",
+                "height": "14",
+                "rx": "2",
+                "ry": "2"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "21",
+                "x2": "16",
+                "y2": "21"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "17",
+                "x2": "12",
+                "y2": "21"
+            }
+        ]
+    ],
+    "chevronRight": [
+        [
+            "polyline",
+            {
+                "points": "9 18 15 12 9 6"
+            }
+        ]
+    ],
+    "moon": [
+        [
+            "path",
+            {
+                "d": "M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+            }
+        ]
+    ]
+};
+
+}}, maps={"src/icons.mjs":{"./feather-geometry.mjs":"src/feather-geometry.mjs"},"src/feather-geometry.mjs":{}}, externals={}, cache=Object.create(null);
+function load(id){if(Object.hasOwn(cache,id))return cache[id].exports;const module={exports:{}};cache[id]=module;defs[id](module,module.exports,spec=>Object.hasOwn(externals,spec)?externals[spec]:load(maps[id][spec]));return module.exports;}
+const api=load("src/icons.mjs");const names=Object.freeze(["search","menu","close","check","plus","minus","chevron","arrow","panel","grid","list","chart","folder","document","settings","info","sun","moon"]);if(!names.every(n=>api.iconNames.includes(n)))throw Error('Missing RC1 icon');return {iconNames:names,createIcon(doc,name,options){if(!names.includes(name))throw new TypeError('Unknown icon');return api.createIcon(doc,name,options)}};
+})();
+
+
+const q=id=>document.getElementById(id);
+const example={schema:1,title:'工作区偏好设置',sections:[{title:'外观',blocks:[{type:'text',text:'在这里调整外观与按压动效，通知设置仅用于演示。'},{type:'select',id:'appearance',label:'外观',value:'system',options:[{value:'system',label:'跟随系统'},{value:'light',label:'浅色'},{value:'dark',label:'深色'}]},{type:'range',id:'duration',label:'按钮按压过渡时长',min:80,max:800,step:20,value:320},{type:'metric',label:'时长',source:'duration',suffix:'ms'},{type:'toggle',id:'notifications',label:'通知',value:true}]},{title:'检查设置',blocks:[{type:'metric',label:'通知',source:'notifications'},{type:'action',id:'review',label:'查看偏好设置'}]}]};
+const previewDemo=iseoCompositionPreview.mount({q,layout,coreTheme,example,frameJob:iseoRC1Refine.createFrameJob,zh:true});
+const grid=q('icons-grid');let iconNodes=[];function paintIcons(){const size=Number(q('icon-size').value),strokeWidth=Number(q('icon-stroke').value);q('icon-size-value').textContent=size+'px';q('icon-stroke-value').textContent=strokeWidth;if(!iconNodes.length){grid.replaceChildren(...icons.iconNames.map(name=>{const e=document.createElement('div'),t=document.createElement('span'),svg=icons.createIcon(document,name,{size,strokeWidth});e.className='icon-cell';t.textContent=name;iconNodes.push(svg);e.append(svg,t);return e}))}else for(const svg of iconNodes){for(const [key,value] of [['width',size],['height',size],['stroke-width',strokeWidth]])if(svg.getAttribute(key)!==String(value))svg.setAttribute(key,value)}}const iconJob=iseoRC1Refine.createFrameJob(paintIcons);for(const id of ['icon-size','icon-stroke']){q(id).addEventListener('input',iconJob.schedule);q(id).addEventListener('change',iconJob.flush)}paintIcons();window.compositionDemo=previewDemo;
+</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script><div class="adaptive53-layer" data-iseo=""><dialog aria-labelledby="adaptive53-title" class="iseo-dialog iseo-sheet iseo-responsive-drawer" data-iseo-drawer-content-blur="" id="adaptive53-drawer"><div class="iseo-responsive-drawer-head"><h2 id="adaptive53-title">参数设置</h2><button aria-label="关闭设置" autofocus="" class="iseo-adaptive-trigger" data-iseo-close="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="iseo-responsive-drawer-scroll iseo-adaptive-slot"></div></dialog></div><script src="../adaptive53.mjs" type="module"></script><script src="../range574.mjs" type="module"></script></body></html>

@@ -1,0 +1,33 @@
+/* Private delivery: Studio consumer fixes. Frozen Core and installed packages unchanged. */
+html[data-site55-demo="studio-index"] .site40-frame[data-site40-studio]>main{align-items:stretch}
+html[data-site55-demo="studio-index"] .site40-frame[data-site40-studio]>main>section{min-inline-size:0;align-self:stretch}
+/* Keep complete rows without moving the keyboard or reading order. */
+@media(min-width:1024px){
+ html[data-site55-demo="studio-index"] .site40-frame[data-site40-studio]>main>section[data-site40-studio-section="4"]{grid-column:auto}
+ html[data-site55-demo="studio-index"] .site40-frame[data-site40-studio]>main>section[data-site40-studio-section="7"]{grid-column:1/-1}
+ html[data-site55-demo="studio-index"] .navgrid{grid-template-columns:minmax(88px, .6fr) minmax(0,1fr);gap:16px}
+ html[data-site55-demo="studio-index"] .navgrid .iseo-nav{flex-wrap:wrap}
+}
+@media(max-width:1023px){html[data-site55-demo="studio-index"] .site40-frame[data-site40-studio]>main{grid-template-columns:minmax(0,1fr)}}
+html[data-site55-demo="studio-index"] #studio40-section-1>.line{align-items:center;gap:8px}
+html[data-site55-demo="studio-index"] #studio40-section-1>.studio-visual-options,
+html[data-site55-demo="studio-index"] #studio40-section-8>.studio-visual-options{display:flex;align-items:center;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin:12px 0 8px;min-width:0}
+html[data-site55-demo="studio-index"] .studio-visual-options .iseo-choice{min-block-size:var(--iseo-height);cursor:pointer}
+html[data-site55-demo="studio-index"] .studio-effect-status{font-size:12px;font-variant-numeric:tabular-nums;color:var(--iseo-muted);overflow-wrap:anywhere}
+html[data-site55-demo="studio-index"] .studio-effect-status[data-active="true"]{color:var(--iseo-text);font-weight:550}
+html[data-site55-demo="studio-index"] #studio40-section-1[data-studio-overlay="off"]{--iseo-overlay:0ms}
+html[data-site55-demo="studio-index"] #studio40-section-1>.studio-effect-hint{margin:0;color:var(--iseo-muted);font-size:13px;line-height:1.55}
+/* The sample contains actual color/edge detail behind the surface, so blur is visible. */
+html[data-site40-legacy][data-site55-demo="studio-index"] .site40-frame[data-site40-studio] main .mat-bg{
+  position:relative;isolation:isolate;overflow:hidden;min-block-size:220px;display:grid;place-items:center;
+  background:radial-gradient(ellipse at 23% 30%,color-mix(in srgb,var(--iseo-accent) 48%,transparent),transparent 50%),radial-gradient(ellipse at 77% 68%,color-mix(in srgb,var(--iseo-success) 35%,transparent),transparent 48%),repeating-linear-gradient(125deg,transparent 0 23px,var(--iseo-border) 23px 25px),var(--iseo-subtle);
+}
+html[data-site55-demo="studio-index"] .mat-bg::before{content:"";position:absolute;inset:23% 9%;border-radius:24px;transform:rotate(-9deg);background:linear-gradient(90deg,transparent 15%,color-mix(in srgb,var(--iseo-accent) 43%,transparent) 15% 40%,transparent 40% 59%,color-mix(in srgb,var(--iseo-success) 36%,transparent) 59% 85%,transparent 85%);pointer-events:none;z-index:-1}
+html[data-site55-demo="studio-index"] #surface{width:100%;max-inline-size:320px;background:var(--iseo-surface);backdrop-filter:none;-webkit-backdrop-filter:none;position:relative}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) and (background:color-mix(in srgb,white,transparent)){
+ html[data-site55-demo="studio-index"] #surface[data-iseo-material="frosted"]{background:color-mix(in srgb,var(--iseo-surface) 70%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-color:color-mix(in srgb,var(--iseo-text) 17%,transparent)}
+}
+@media(prefers-reduced-transparency:reduce),(forced-colors:active){html[data-site55-demo="studio-index"] #surface[data-iseo-material="frosted"]{background:var(--iseo-surface);backdrop-filter:none;-webkit-backdrop-filter:none;border-color:var(--iseo-border)}}
+@media(forced-colors:active){html[data-site55-demo="studio-index"] #surface[data-iseo-material]{background:Canvas;border-color:CanvasText}html[data-site55-demo="studio-index"] .mat-bg::before{display:none}}
+
+@media(pointer:coarse){html[data-site55-demo="studio-index"] .studio-visual-options .iseo-choice{min-block-size:max(var(--iseo-touch),var(--iseo-height))}}

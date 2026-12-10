@@ -1,0 +1,69 @@
+/* Site consumer presentation only: no changes to Core or demo-selected tokens. */
+.rc1-workspace-nav{display:flex;align-items:stretch;flex-wrap:wrap;gap:6px;margin:12px 0 20px;padding:4px;border:1px solid var(--orbit-line);border-radius:10px;background:var(--orbit-surface);width:fit-content;max-width:100%;box-sizing:border-box}
+.rc1-workspace-nav a{display:flex;align-items:center;justify-content:center;min-height:36px;padding:7px 13px;border-radius:7px;color:var(--orbit-muted);font-size:13px;line-height:1.45;text-decoration:none!important;text-align:center;transition:background-color 140ms,color 140ms;min-width:0}
+.rc1-workspace-nav a[aria-current=page]{background:var(--orbit-hover);color:var(--orbit-ink);font-weight:600}
+.rc1-workspace-nav a:hover{color:var(--orbit-ink);background:var(--orbit-hover)}
+.rc1-workspace-nav a:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+html:lang(zh-CN) :is(.site47-shell,.rc1-workspace-nav,footer[data-site575-footer]){letter-spacing:normal}
+@media(max-width:600px){.rc1-workspace-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:4px}.rc1-workspace-nav a{min-height:44px;padding:6px;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.rc1-workspace-nav a{transition:none}}
+@media(forced-colors:active){.rc1-workspace-nav a[aria-current=page]{outline:1px solid Highlight;color:Highlight}}
+.rc1-workspace-entry{display:inline-flex;align-items:center;min-height:36px;padding:7px 12px;margin-block:8px 0;border:1px solid var(--orbit-line);border-radius:8px;color:var(--orbit-ink);text-decoration:none!important;font-size:14px;line-height:1.45}
+.rc1-workspace-entry:hover{background:var(--orbit-hover)}
+.rc1-workspace-entry:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+@media(pointer:coarse){.rc1-workspace-entry{min-height:44px}}
+/* Workspace consumer polish: use the local demo scope, not global Core tokens. */
+.rc1-demo-feedback,.rc1-config-scope{font-size:13px;line-height:1.55;overflow-wrap:anywhere;color:var(--iseo-muted,var(--orbit-muted));letter-spacing:normal}
+.rc1-demo-feedback{margin:8px 0 0;min-block-size:1.55em}
+.rc1-config-scope{display:block;flex-basis:100%;margin-block:4px}
+#rc1-name-error:empty{display:none}
+#workspace[aria-invalid=true]{border-color:var(--iseo-danger)}
+#rc1-reset-demo,#rc1-toggle-loading{margin-block-start:10px}
+#studio40-section-7 :is(#rc1-empty,#rc1-loading,#rc1-skeleton)[hidden],#rc1-material-description[hidden]{display:none!important}
+html:lang(zh-CN) :is(.docs46-heading h1,.site40-frame .intro h1,.site40-frame .data-head h1,.site40-frame main>section>h2){letter-spacing:normal;line-height:1.35}
+html:lang(zh-CN) .site40-frame main>section>h2{font-weight:600}
+@media(max-width:1023px){
+ .adaptive53-layer .iseo-responsive-drawer-scroll{overscroll-behavior-y:contain;min-block-size:0}
+ html[data-site55-demo] #main dialog :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),textarea,select){font-size:16px;max-inline-size:100%}
+ html[data-site55-demo] #main dialog{overscroll-behavior-y:contain;max-inline-size:100%}
+}
+@media(max-width:600px){
+ body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu{max-block-size:min(70dvh,calc(100dvh - var(--site47-bar-height,60px) - env(safe-area-inset-bottom)));overscroll-behavior-y:contain}
+ html[data-site55-demo="studio-index"] #studio40-section-0 .line{flex-wrap:wrap}
+}
+@media(pointer:coarse){#rc1-reset-demo,#rc1-toggle-loading,#rc1-material-details{min-block-size:44px}}
+
+/* Site-only defensive layout. Do not change Core or the scoped demo tokens. */
+html[data-site-layout="39"] main.docs46>.docs46-content{grid-area:content;min-inline-size:0;max-inline-size:100%}
+html[data-site-layout="39"] main.docs46>.docs46-content>.section{min-inline-size:0;max-inline-size:100%}
+.docs46-code,.docs46-code pre{min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
+.docs46-code pre{overflow-x:auto}
+.docs46-rail,.docs46-toc{min-inline-size:0}
+html:lang(zh-CN) :is(.docs46-heading h1,.docs46-content>.section>h2,.docs46-nav,.docs46-toc){letter-spacing:normal}
+.docs46-content>.section>h2{font-weight:650;overflow-wrap:anywhere;line-height:1.35}
+.docs46-heading .lede,.docs46-content>.section>p{line-height:1.65;overflow-wrap:anywhere}
+.docs46-content>.section>.sample{max-inline-size:100%;box-sizing:border-box}
+/* Keep the native navigation rail independent of body scroll. */
+@media(min-width:900px){.docs46-rail{overscroll-behavior-y:contain;scrollbar-gutter:stable}}
+@media(max-width:899px){.docs48-scroll{overscroll-behavior-y:contain;min-block-size:0}.docs48-scroll .docs46-nav a{min-block-size:44px;box-sizing:border-box;display:flex;align-items:center}}
+@media(max-width:600px){.docs46-content>.section>h2{font-size:clamp(20px,5vw,24px)}.docs46-code .code-tools{flex-wrap:wrap}.docs46-code .code-tools button{min-block-size:40px}.site47-shell .rc1-mobile-menu{padding-bottom:max(14px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){:is(.docs46-nav,.docs46-toc,.site-nav)>.iseo-pattern-marker{animation:none!important;transition:none!important}}
+
+/* Pre-paint placeholder shares the old marker rectangle until the live marker owns it.
+   The fallback remains a real aria-current link when there is no fresh seed. */
+@media (min-width:900px) and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+ html[data-route-seed-rail] .docs46-desktop .docs46-nav:not([data-docs571-indicator]){position:relative;isolation:isolate}
+ html[data-route-seed-rail] .docs46-desktop .docs46-nav:not([data-docs571-indicator])::before{content:'';position:absolute;pointer-events:none;z-index:-1;left:var(--route-rail-x);top:calc(var(--route-rail-y) - var(--route-rail-scroll));width:var(--route-rail-width);height:var(--route-rail-height);background:var(--orbit-hover);border-radius:6px;box-shadow:inset 2px 0 var(--orbit-accent)}
+ html[data-route-seed-rail] .docs46-desktop .docs46-nav:not([data-docs571-indicator]) a[aria-current=page]{background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+}
+@media (min-width:1024px) and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+ html[data-route-seed-top] .site47-shell .site-nav:not([data-site573-indicator]){position:relative;isolation:isolate}
+ html[data-route-seed-top] .site47-shell .site-nav:not([data-site573-indicator])::before{content:'';position:absolute;pointer-events:none;z-index:-1;left:var(--route-top-x);top:var(--route-top-y);width:var(--route-top-width);height:var(--route-top-height);background:var(--orbit-hover);border-radius:7px}
+ html[data-route-seed-top] .site47-shell .site-nav:not([data-site573-indicator]) a:is([aria-current=page],[aria-current=location]){background:transparent!important;box-shadow:none!important}
+}
+/* The moving marker is the only selected background; avoid fading a second selected pill. */
+html[data-route-seed-rail] .docs46-desktop .docs46-nav a[aria-current=page],
+html[data-route-seed-top] .site47-shell .site-nav a:is([aria-current=page],[aria-current=location]),
+html :is(.docs46-nav,.docs46-toc)[data-docs571-indicator] a:is([aria-current=page],[aria-current=location]),
+html :is(.site47-shell,.site551-nav-layer) .site-nav[data-site573-indicator] a:is([aria-current=page],[aria-current=location]){transition-property:color!important}
+

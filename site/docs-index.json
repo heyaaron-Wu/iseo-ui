@@ -1,0 +1,860 @@
+{
+  "schema": 1,
+  "status": "Private RC1 current generated index; RC1-sensory-design",
+  "documents": [
+    {
+      "path": "api-reference.html",
+      "lang": "en",
+      "title": "API reference",
+      "summary": "56 exported subpaths from the six private RC1 packages. Type declarations come from the delivered archives. Browse by package.",
+      "headings": [
+        "iseo-ui",
+        "iseo-ui/foundation.css",
+        "iseo-ui/foundation-flat.css",
+        "iseo-ui/tokens.css",
+        "iseo-ui/config",
+        "iseo-ui/tabs",
+        "iseo-ui/token-manifest.json",
+        "iseo-ui/overlays",
+        "iseo-ui/feedback",
+        "iseo-ui/motion",
+        "iseo-ui/motion.css",
+        "iseo-ui/interaction",
+        "iseo-ui/interaction.css",
+        "iseo-ui/api-manifest.json",
+        "iseo-ui/vue",
+        "iseo-ui-bridge",
+        "iseo-ui-bridge/theme",
+        "iseo-ui-bridge/styles.css",
+        "iseo-ui-composition",
+        "iseo-ui-composition/layout",
+        "iseo-ui-composition/icons",
+        "iseo-ui-composition/styles.css",
+        "iseo-ui-composition/workspace.css",
+        "iseo-ui-data",
+        "iseo-ui-data/comparison",
+        "iseo-ui-data/estimate",
+        "iseo-ui-data/styles.css",
+        "iseo-ui-data/series",
+        "iseo-ui-data/grid",
+        "iseo-ui-data/form",
+        "iseo-ui-data/tasks",
+        "iseo-ui-data/interaction.css",
+        "iseo-ui-motion-tools",
+        "iseo-ui-motion-tools/dna",
+        "iseo-ui-motion-tools/easing",
+        "iseo-ui-motion-tools/shared-motion",
+        "iseo-ui-motion-tools/overlay-motion",
+        "iseo-ui-motion-tools/motion-contract",
+        "iseo-ui-patterns",
+        "iseo-ui-patterns/menu-aim",
+        "iseo-ui-patterns/navigation",
+        "iseo-ui-patterns/command",
+        "iseo-ui-patterns/motion",
+        "iseo-ui-patterns/approval",
+        "iseo-ui-patterns/styles.css",
+        "iseo-ui-patterns/context-menu",
+        "iseo-ui-patterns/workspace",
+        "iseo-ui-patterns/surfaces",
+        "iseo-ui-patterns/responsive-drawer",
+        "iseo-ui-patterns/responsive-drawer.css",
+        "iseo-ui-patterns/responsive-disclosure",
+        "iseo-ui-patterns/code-copy",
+        "iseo-ui-patterns/code-copy.css",
+        "iseo-ui-patterns/filter-list",
+        "iseo-ui-patterns/list-expansion",
+        "iseo-ui-patterns/preferences",
+        "iseo-ui-patterns/preferences-init.js",
+        "iseo-ui-patterns/adaptive-pane",
+        "iseo-ui-patterns/adaptive-pane.css",
+        "iseo-ui-patterns/adaptive-header",
+        "iseo-ui-patterns/breadcrumb.css",
+        "iseo-ui-patterns/boundaries.css"
+      ],
+      "symbols": [
+        "allowsAim",
+        "animateNavigation",
+        "applyComponentOverrides",
+        "applyEasingToMotion",
+        "applyTheme",
+        "applyUnifiedTheme",
+        "codeCopyLabels",
+        "containsPoint",
+        "copyTextBySelection",
+        "createApprovalState",
+        "createComparison",
+        "createGrid",
+        "createHeaderState",
+        "createIcon",
+        "createMenuAim",
+        "createMotionController",
+        "createNavigationState",
+        "createOverlayMotionBridge",
+        "createSeries",
+        "createTaskState",
+        "createToast",
+        "createVueBindings",
+        "curveCSS",
+        "defaultMotion",
+        "easingPresets",
+        "effectiveDuration",
+        "estimatePayload",
+        "fromGallery",
+        "iconNames",
+        "migrateGallery",
+        "mountAdaptiveHeader",
+        "mountAdaptiveNavigation",
+        "mountAdaptivePane",
+        "mountBreadcrumb",
+        "mountCodeCopy",
+        "mountCommandPalette",
+        "mountComparison",
+        "mountConditionalForm",
+        "mountContextMenu",
+        "mountDNA",
+        "mountDialog",
+        "mountDisclosure",
+        "mountDock",
+        "mountEasingPreview",
+        "mountFilterList",
+        "mountGrid",
+        "mountIndicator",
+        "mountLayout",
+        "mountLineMorph",
+        "mountListExpansion",
+        "mountMorphSurface",
+        "mountNumberFlow",
+        "mountPayloadEstimator",
+        "mountPopover",
+        "mountPreferences",
+        "mountRangeProgress",
+        "mountRangeProgressGroup",
+        "mountResponsiveDisclosure",
+        "mountResponsiveDrawer",
+        "mountSelectionIndicator",
+        "mountSelectionToolbar",
+        "mountSeriesChart",
+        "mountTabIndicator",
+        "mountTabs",
+        "mountTaskList",
+        "mountTooltip",
+        "mountTooltipPlacement",
+        "mountWorkspaceTabs",
+        "normalizeSearch",
+        "onColor",
+        "overlayTiming",
+        "parseDNA",
+        "parseEasing",
+        "projectDesignMotion",
+        "readUnifiedMotion",
+        "renderDiff",
+        "resolveDNA",
+        "resolveMotion",
+        "safeTriangle",
+        "sampleCurve",
+        "serializeDNA",
+        "springResponse",
+        "springSamples",
+        "transitionTheme",
+        "validate",
+        "validateComponentOverrides",
+        "validateCurve",
+        "validateDNA",
+        "validateEasing",
+        "validateLayout",
+        "validateMotion"
+      ]
+    },
+    {
+      "path": "api-reference.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "API 参考",
+      "summary": "按软件包查阅 56 个导出入口。类型签名来自当前六个私有 RC1 安装包。",
+      "headings": [
+        "iseo-ui",
+        "iseo-ui/foundation.css",
+        "iseo-ui/foundation-flat.css",
+        "iseo-ui/tokens.css",
+        "iseo-ui/config",
+        "iseo-ui/tabs",
+        "iseo-ui/token-manifest.json",
+        "iseo-ui/overlays",
+        "iseo-ui/feedback",
+        "iseo-ui/motion",
+        "iseo-ui/motion.css",
+        "iseo-ui/interaction",
+        "iseo-ui/interaction.css",
+        "iseo-ui/api-manifest.json",
+        "iseo-ui/vue",
+        "iseo-ui-bridge",
+        "iseo-ui-bridge/theme",
+        "iseo-ui-bridge/styles.css",
+        "iseo-ui-composition",
+        "iseo-ui-composition/layout",
+        "iseo-ui-composition/icons",
+        "iseo-ui-composition/styles.css",
+        "iseo-ui-composition/workspace.css",
+        "iseo-ui-data",
+        "iseo-ui-data/comparison",
+        "iseo-ui-data/estimate",
+        "iseo-ui-data/styles.css",
+        "iseo-ui-data/series",
+        "iseo-ui-data/grid",
+        "iseo-ui-data/form",
+        "iseo-ui-data/tasks",
+        "iseo-ui-data/interaction.css",
+        "iseo-ui-motion-tools",
+        "iseo-ui-motion-tools/dna",
+        "iseo-ui-motion-tools/easing",
+        "iseo-ui-motion-tools/shared-motion",
+        "iseo-ui-motion-tools/overlay-motion",
+        "iseo-ui-motion-tools/motion-contract",
+        "iseo-ui-patterns",
+        "iseo-ui-patterns/menu-aim",
+        "iseo-ui-patterns/navigation",
+        "iseo-ui-patterns/command",
+        "iseo-ui-patterns/motion",
+        "iseo-ui-patterns/approval",
+        "iseo-ui-patterns/styles.css",
+        "iseo-ui-patterns/context-menu",
+        "iseo-ui-patterns/workspace",
+        "iseo-ui-patterns/surfaces",
+        "iseo-ui-patterns/responsive-drawer",
+        "iseo-ui-patterns/responsive-drawer.css",
+        "iseo-ui-patterns/responsive-disclosure",
+        "iseo-ui-patterns/code-copy",
+        "iseo-ui-patterns/code-copy.css",
+        "iseo-ui-patterns/filter-list",
+        "iseo-ui-patterns/list-expansion",
+        "iseo-ui-patterns/preferences",
+        "iseo-ui-patterns/preferences-init.js",
+        "iseo-ui-patterns/adaptive-pane",
+        "iseo-ui-patterns/adaptive-pane.css",
+        "iseo-ui-patterns/adaptive-header",
+        "iseo-ui-patterns/breadcrumb.css",
+        "iseo-ui-patterns/boundaries.css"
+      ],
+      "symbols": [
+        "allowsAim",
+        "animateNavigation",
+        "applyComponentOverrides",
+        "applyEasingToMotion",
+        "applyTheme",
+        "applyUnifiedTheme",
+        "codeCopyLabels",
+        "containsPoint",
+        "copyTextBySelection",
+        "createApprovalState",
+        "createComparison",
+        "createGrid",
+        "createHeaderState",
+        "createIcon",
+        "createMenuAim",
+        "createMotionController",
+        "createNavigationState",
+        "createOverlayMotionBridge",
+        "createSeries",
+        "createTaskState",
+        "createToast",
+        "createVueBindings",
+        "curveCSS",
+        "defaultMotion",
+        "easingPresets",
+        "effectiveDuration",
+        "estimatePayload",
+        "fromGallery",
+        "iconNames",
+        "migrateGallery",
+        "mountAdaptiveHeader",
+        "mountAdaptiveNavigation",
+        "mountAdaptivePane",
+        "mountBreadcrumb",
+        "mountCodeCopy",
+        "mountCommandPalette",
+        "mountComparison",
+        "mountConditionalForm",
+        "mountContextMenu",
+        "mountDNA",
+        "mountDialog",
+        "mountDisclosure",
+        "mountDock",
+        "mountEasingPreview",
+        "mountFilterList",
+        "mountGrid",
+        "mountIndicator",
+        "mountLayout",
+        "mountLineMorph",
+        "mountListExpansion",
+        "mountMorphSurface",
+        "mountNumberFlow",
+        "mountPayloadEstimator",
+        "mountPopover",
+        "mountPreferences",
+        "mountRangeProgress",
+        "mountRangeProgressGroup",
+        "mountResponsiveDisclosure",
+        "mountResponsiveDrawer",
+        "mountSelectionIndicator",
+        "mountSelectionToolbar",
+        "mountSeriesChart",
+        "mountTabIndicator",
+        "mountTabs",
+        "mountTaskList",
+        "mountTooltip",
+        "mountTooltipPlacement",
+        "mountWorkspaceTabs",
+        "normalizeSearch",
+        "onColor",
+        "overlayTiming",
+        "parseDNA",
+        "parseEasing",
+        "projectDesignMotion",
+        "readUnifiedMotion",
+        "renderDiff",
+        "resolveDNA",
+        "resolveMotion",
+        "safeTriangle",
+        "sampleCurve",
+        "serializeDNA",
+        "springResponse",
+        "springSamples",
+        "transitionTheme",
+        "validate",
+        "validateComponentOverrides",
+        "validateCurve",
+        "validateDNA",
+        "validateEasing",
+        "validateLayout",
+        "validateMotion"
+      ]
+    },
+    {
+      "path": "docs/button.html",
+      "lang": "en",
+      "title": "Button",
+      "summary": "Use native buttons for actions, with scoped styles and semantic states.",
+      "headings": [
+        "CSS example",
+        "Markup",
+        "Usage and limitations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/button.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "按钮",
+      "summary": "用于提交、确认或触发操作。沿用原生按钮语义，样式仅作用于指定区域。",
+      "headings": [
+        "样式示例",
+        "HTML 示例",
+        "使用说明与限制"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/configuration.html",
+      "lang": "en",
+      "title": "Themes and configuration",
+      "summary": "Apply schema version 2 settings to a scope, then override individual components as needed.",
+      "headings": [
+        "Live example",
+        "Markup and usage",
+        "Usage and limitations"
+      ],
+      "symbols": [
+        "applyComponentOverrides",
+        "applyTheme"
+      ]
+    },
+    {
+      "path": "docs/configuration.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "主题与配置",
+      "summary": "通过第 2 版配置规范统一设置局部主题，也可单独调整某个组件。",
+      "headings": [
+        "交互示例",
+        "HTML 与 JavaScript 用法",
+        "使用说明与限制"
+      ],
+      "symbols": [
+        "applyComponentOverrides",
+        "applyTheme"
+      ]
+    },
+    {
+      "path": "docs/feedback.html",
+      "lang": "en",
+      "title": "Status and feedback",
+      "summary": "Communicate progress, empty states and loading without hiding the meaning of native controls.",
+      "headings": [
+        "Interactive example",
+        "Markup",
+        "Usage and limitations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/feedback.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "状态与反馈",
+      "summary": "用状态提示、进度条、空状态和骨架屏向用户说明当前进展。",
+      "headings": [
+        "交互示例",
+        "HTML 示例",
+        "使用说明与限制"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/forms.html",
+      "lang": "en",
+      "title": "Form controls",
+      "summary": "Build forms with native inputs, selects, checkboxes, switches and sliders.",
+      "headings": [
+        "Interactive example",
+        "Markup",
+        "Usage and limitations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/forms.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "表单控件",
+      "summary": "使用输入框、下拉选择框、复选框、开关和滑块搭建表单。",
+      "headings": [
+        "交互示例",
+        "HTML 示例",
+        "使用说明与限制"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/index.html",
+      "lang": "en",
+      "title": "Developer documentation",
+      "summary": "Find component guides, working examples and versioned APIs. Extensions are optional; packages are not yet publicly available.",
+      "headings": [
+        "Start here",
+        "Quick start",
+        "Button",
+        "Segmented control",
+        "Motion guide",
+        "Tabs",
+        "Overlays",
+        "Form controls",
+        "Status and feedback",
+        "Table",
+        "Layout and containers",
+        "Navigation and sidebar",
+        "Menus, tooltips and notifications",
+        "Themes and configuration",
+        "API reference",
+        "Package guide",
+        "All demonstrations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/index.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "开发文档",
+      "summary": "这里可以查阅组件用法、运行示例和对应版本的 API。扩展模块按需使用，安装包暂未公开发布。",
+      "headings": [
+        "从这里开始",
+        "快速开始",
+        "按钮",
+        "分段控件",
+        "动效指南",
+        "标签页",
+        "浮层组件",
+        "表单控件",
+        "状态与反馈",
+        "表格",
+        "布局与容器",
+        "导航与侧边栏",
+        "菜单、提示与通知",
+        "主题与配置",
+        "API 参考",
+        "软件包指南",
+        "全部演示"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/interactive.html",
+      "lang": "en",
+      "title": "Menus, tooltips and notifications",
+      "summary": "Try the real DropdownMenu, Tooltip, Toast and AlertDialog components.",
+      "headings": [
+        "Live example",
+        "Confirm action?",
+        "Markup and usage",
+        "Usage and limitations"
+      ],
+      "symbols": [
+        "createToast",
+        "mountDialog",
+        "mountPopover",
+        "mountTooltip"
+      ]
+    },
+    {
+      "path": "docs/interactive.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "菜单、提示与通知",
+      "summary": "体验下拉菜单、工具提示、轻提示和确认对话框的实际交互。",
+      "headings": [
+        "交互示例",
+        "确认操作？",
+        "HTML 与 JavaScript 用法",
+        "使用说明与限制"
+      ],
+      "symbols": [
+        "createToast",
+        "mountDialog",
+        "mountPopover",
+        "mountTooltip"
+      ]
+    },
+    {
+      "path": "docs/layout.html",
+      "lang": "en",
+      "title": "Layout and containers",
+      "summary": "Arrange content with Stack, Grid, Container, Card, settings rows and dividers.",
+      "headings": [
+        "Live example",
+        "Workspace",
+        "Settings",
+        "Markup and usage",
+        "Usage and limitations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/layout.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "布局与容器",
+      "summary": "使用堆叠布局、网格、容器、卡片、设置项和分隔线组织页面内容。",
+      "headings": [
+        "交互示例",
+        "工作区",
+        "设置",
+        "HTML 与 JavaScript 用法",
+        "使用说明与限制"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/motion.html",
+      "lang": "en",
+      "title": "Motion guide",
+      "summary": "Use the built-in motion utilities without adding another animation runtime.",
+      "headings": [
+        "Motion settings for the site and components",
+        "Try these motion examples",
+        "Supported behavior",
+        "Related guides"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/motion.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "动效指南",
+      "summary": "使用内置动效工具，无需再引入动画运行库。",
+      "headings": [
+        "网站与组件的动效设置",
+        "试试这些动效",
+        "支持范围",
+        "相关指南"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/navigation.html",
+      "lang": "en",
+      "title": "Navigation and sidebar",
+      "summary": "Use real links, indicate the active destination and opt into entrance motion.",
+      "headings": [
+        "Live example",
+        "Markup and usage",
+        "Usage and limitations"
+      ],
+      "symbols": [
+        "animateNavigation"
+      ]
+    },
+    {
+      "path": "docs/navigation.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "导航与侧边栏",
+      "summary": "使用原生链接导航，明确标记当前位置，并按需启用入场动效。",
+      "headings": [
+        "交互示例",
+        "HTML 与 JavaScript 用法",
+        "使用说明与限制"
+      ],
+      "symbols": [
+        "animateNavigation"
+      ]
+    },
+    {
+      "path": "docs/overlays.html",
+      "lang": "en",
+      "title": "Overlays",
+      "summary": "Open native dialogs, sheets and popovers, with optional motion from Core.",
+      "headings": [
+        "Interactive example",
+        "Preferences",
+        "Appearance",
+        "Initialize and clean up",
+        "Lifecycle and focus",
+        "Related guides"
+      ],
+      "symbols": [
+        "mountDialog",
+        "mountPopover"
+      ]
+    },
+    {
+      "path": "docs/overlays.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "浮层组件",
+      "summary": "使用原生对话框、抽屉和弹出面板，需要时可启用已有动效。",
+      "headings": [
+        "交互示例",
+        "偏好设置",
+        "外观",
+        "初始化与清理",
+        "生命周期与焦点",
+        "相关指南"
+      ],
+      "symbols": [
+        "mountDialog",
+        "mountPopover"
+      ]
+    },
+    {
+      "path": "docs/quick-start.html",
+      "lang": "en",
+      "title": "Quick start",
+      "summary": "Get Iseo UI running locally. No specific frontend framework is required.",
+      "headings": [
+        "1. Install the local package",
+        "2. Scope your styles",
+        "3. Learn how the components work"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/quick-start.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "快速开始",
+      "summary": "在本地开始使用 Iseo UI，无需依赖特定前端框架。",
+      "headings": [
+        "1. 安装本地软件包",
+        "2. 限定样式的生效范围",
+        "3. 了解组件的用法与行为"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/segmented.html",
+      "lang": "en",
+      "title": "Segmented control",
+      "summary": "Choose one option from a small set using native form semantics.",
+      "headings": [
+        "CSS example",
+        "Markup",
+        "Usage and limitations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/segmented.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "分段控件",
+      "summary": "适合在少量互斥选项之间切换，沿用原生表单语义。",
+      "headings": [
+        "样式示例",
+        "HTML 示例",
+        "使用说明与限制"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/table.html",
+      "lang": "en",
+      "title": "Table",
+      "summary": "Keep native table semantics and scroll horizontally when space is limited.",
+      "headings": [
+        "Static example",
+        "Markup",
+        "Usage and limitations"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/table.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "表格",
+      "summary": "保留原生表格语义；屏幕较窄时，可在表格区域内横向滚动。",
+      "headings": [
+        "静态示例",
+        "HTML 示例",
+        "使用说明与限制"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "docs/tabs.html",
+      "lang": "en",
+      "title": "Tabs",
+      "summary": "Activate tabs manually and optionally animate the selection indicator.",
+      "headings": [
+        "Interactive example",
+        "Initialize and clean up",
+        "Keyboard interaction and state",
+        "Related guides"
+      ],
+      "symbols": [
+        "mountTabIndicator",
+        "mountTabs"
+      ]
+    },
+    {
+      "path": "docs/tabs.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "标签页",
+      "summary": "在标签之间切换内容，支持手动激活和可选的滑动指示器。",
+      "headings": [
+        "交互示例",
+        "初始化与清理",
+        "键盘操作与状态管理",
+        "相关指南"
+      ],
+      "symbols": [
+        "mountTabIndicator",
+        "mountTabs"
+      ]
+    },
+    {
+      "path": "index.html",
+      "lang": "en",
+      "title": "Less to work around More room to create",
+      "summary": "From native controls to richer interactions, build the interface your product needs.",
+      "headings": [
+        "Interface settings",
+        "Try it yourself",
+        "Number flow",
+        "State icon",
+        "Shared element",
+        "Building blocks, not boundaries",
+        "From a single control to a complete interface",
+        "Native first",
+        "Add what you need",
+        "Make it yours"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "index.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "少一点束缚 多一点自己的风格",
+      "summary": "从基础控件到复杂交互，按需组合，自由调整。让组件适应你的产品，而不是反过来。",
+      "headings": [
+        "界面设置",
+        "亲手试试看",
+        "数字流",
+        "状态图标",
+        "共享元素过渡",
+        "常用组件，自由组合",
+        "从一个控件，到自己的界面",
+        "原生优先",
+        "按需扩展",
+        "风格由你决定"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "overview/product.html",
+      "lang": "en",
+      "title": "Good components shouldn't limit good design",
+      "summary": "Start with accessible native controls and make the design your own.",
+      "headings": [
+        "Built with intent",
+        "Native first",
+        "Your design language",
+        "Interaction first",
+        "Small by default",
+        "See the real components",
+        "Private preview"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "overview/product.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "好的组件，不该成为设计的边界",
+      "summary": "保留 Web 原生交互，用设计变量和可调动效打造自己的产品风格。",
+      "headings": [
+        "设计原则",
+        "原生优先",
+        "自己的设计语言",
+        "交互优先",
+        "默认轻量",
+        "体验真实组件",
+        "私有预览"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "playground.html",
+      "lang": "en",
+      "title": "Playground",
+      "summary": "Try a component, explore an interaction, then find the implementation details in the API reference.",
+      "headings": [
+        "All demos"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "playground.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "组件演示",
+      "summary": "从基础控件到复杂交互，挑一个试试。实现细节可在 API 参考中查到。",
+      "headings": [
+        "全部演示"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "release-status.html",
+      "lang": "en",
+      "title": "Release status",
+      "summary": "The current private preview packages and verified results from the previous build. The website is public. The component packages remain private.",
+      "headings": [
+        "What has been verified",
+        "Scope and limits",
+        "Current preview packages"
+      ],
+      "symbols": []
+    },
+    {
+      "path": "release-status.zh-CN.html",
+      "lang": "zh-CN",
+      "title": "版本与验收",
+      "summary": "本页列出当前私有预览包和上一构建的已核验结果。官网已公开，组件包仍为私有。",
+      "headings": [
+        "已验证内容",
+        "支持范围与限制",
+        "当前预览包"
+      ],
+      "symbols": []
+    }
+  ],
+  "registry": "registry.rc1.json",
+  "directory": "directory.json"
+}

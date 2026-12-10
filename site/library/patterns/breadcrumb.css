@@ -1,0 +1,47 @@
+/* Keep ancestor disclosure in the normal flow and allow long localized names to wrap. */
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] > ol {
+  align-items: flex-start;
+  min-inline-size: 0;
+}
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] > ol > li {
+  align-items: baseline;
+}
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] :is(details, li, a, span[aria-current]) {
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] li::before { flex-shrink: 0; }
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] details ol {
+  padding: 4px 4px 4px 8px;
+}
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] details li + li { margin-block-start: 4px; }
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] summary {
+  padding-inline: 4px;
+  cursor: pointer;
+  list-style-type: none;
+}
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] summary::-webkit-details-marker { display: none; }
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] a[href] { text-decoration-line: none; }
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] a[href]:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-underline-offset: 3px;
+}
+
+[data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] :is(a, summary):focus-visible {
+  border-radius: 2px;
+  outline: 2px solid var(--iseo-focus, currentColor);
+  outline-offset: 2px;
+}
+
+@media (forced-colors: active) {
+  [data-iseo-patterns] nav[data-pattern-breadcrumb][data-breadcrumb-layout="compact"] a[href] { text-decoration-line: underline; }
+}

@@ -1,0 +1,32 @@
+/* The selection fallback is an in-flow panel. The code itself stays native and scrollable. */
+.copy37-panel {
+  display: grid;
+  row-gap: 8px;
+  column-gap: 8px;
+  min-inline-size: 0;
+  margin-block-end: 14px;
+}
+
+.copy37-panel[hidden] { display: none; }
+
+.copy37-panel textarea {
+  display: block;
+  box-sizing: border-box;
+  inline-size: 100%;
+  min-inline-size: 0;
+  max-inline-size: 100%;
+  padding: 12px;
+  border: 1px solid var(--line, var(--iseo-border, #aab2bf));
+  border-radius: 8px;
+  color: var(--ink, var(--iseo-text, CanvasText));
+  background-color: var(--surface, var(--iseo-surface, Canvas));
+  font-family: ui-monospace, monospace;
+  font-size: 13px;
+  line-height: 1.5;
+  resize: vertical;
+}
+
+.copy37-panel button {
+  justify-self: start;
+  min-block-size: 44px;
+}

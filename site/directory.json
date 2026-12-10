@@ -1,0 +1,212 @@
+[
+  [
+    "Core",
+    "Foundation controls",
+    "Button, input, select, checkbox, switch, radio, slider",
+    "studio/index.html#studio40-section-0"
+  ],
+  [
+    "Core",
+    "Layouts and feedback",
+    "Cards, settings, table, status, loading, empty states",
+    "studio/index.html#studio40-section-6"
+  ],
+  [
+    "Core",
+    "Tabs and overlays",
+    "Native dialogs, sheet, popover, tooltip, menu",
+    "studio/index.html#studio40-section-1"
+  ],
+  [
+    "Patterns",
+    "Safe Triangle",
+    "Pointer intent, submenu aim, left and right",
+    "patterns/menu-aim/index.html"
+  ],
+  [
+    "Patterns",
+    "Disclosure",
+    "Expand and collapse content",
+    "patterns/catalog/index.html#menu-button"
+  ],
+  [
+    "Patterns",
+    "Mega Menu",
+    "Multi-column website navigation",
+    "patterns/advanced/index.html#mega-trigger"
+  ],
+  [
+    "Patterns",
+    "Context Menu",
+    "Right click, keyboard commands",
+    "patterns/advanced/index.html#target"
+  ],
+  [
+    "Patterns",
+    "Command Palette",
+    "Search and execute local commands",
+    "patterns/catalog/index.html#open-command"
+  ],
+  [
+    "Navigation",
+    "Shared Navigation State",
+    "One route state, multiple views",
+    "patterns/catalog/index.html"
+  ],
+  [
+    "Navigation",
+    "Adaptive Sidebar",
+    "Compact desktop rail",
+    "patterns/advanced/index.html#adaptive"
+  ],
+  [
+    "Navigation",
+    "Bottom Navigation",
+    "Responsive mobile destinations",
+    "patterns/advanced/index.html#adaptive"
+  ],
+  [
+    "Navigation",
+    "Sliding Tabs",
+    "Underline, pill and segment",
+    "patterns/catalog/index.html#variant"
+  ],
+  [
+    "Navigation",
+    "Workspace Tabs",
+    "Reorder, close, preserve document state",
+    "patterns/advanced/index.html#work-list"
+  ],
+  [
+    "Navigation",
+    "Breadcrumb",
+    "Fold long ancestor paths",
+    "patterns/advanced/index.html#crumbs"
+  ],
+  [
+    "Patterns",
+    "Dynamic Toolbar",
+    "Selection-driven actions",
+    "patterns/advanced/index.html#rows"
+  ],
+  [
+    "Motion",
+    "Magnetic Dock",
+    "Pointer proximity and stable layout",
+    "patterns/advanced/index.html#dock"
+  ],
+  [
+    "Motion",
+    "Morph Surface",
+    "Finite geometry transitions",
+    "patterns/advanced/index.html#surface"
+  ],
+  [
+    "Motion",
+    "Number Flow",
+    "Formatted numeric transitions",
+    "patterns/catalog/index.html#amount"
+  ],
+  [
+    "Motion",
+    "Animated Icons",
+    "Matched SVG line interpolation",
+    "patterns/catalog/index.html"
+  ],
+  [
+    "Intelligent",
+    "AI Approval",
+    "Local approval state, not execution",
+    "patterns/catalog/index.html"
+  ],
+  [
+    "Intelligent",
+    "AI Diff",
+    "Plain-text change preview",
+    "patterns/advanced/index.html#diff"
+  ],
+  [
+    "Data",
+    "Metric Comparison",
+    "Zero-based chart and native data table",
+    "data/index.html#comparison"
+  ],
+  [
+    "Intelligent",
+    "Payload Calculator",
+    "Interactive ideal transfer estimate",
+    "data/index.html#calculator"
+  ],
+  [
+    "Data",
+    "Series Chart",
+    "Line and signed zero-based bars",
+    "data/workbench.html#series"
+  ],
+  [
+    "Data",
+    "Data Table",
+    "Filter, sort and paginate",
+    "data/workbench.html#grid"
+  ],
+  [
+    "Intelligent",
+    "Conditional Form",
+    "Native validation and conditional groups",
+    "data/workbench.html#conditional"
+  ],
+  [
+    "Intelligent",
+    "Task Status",
+    "Explicit transitions and progress",
+    "data/workbench.html#tasks"
+  ],
+  [
+    "Intelligent",
+    "Declarative Composition",
+    "Bounded JSON layout, native controls and host actions",
+    "composition/index.html"
+  ],
+  [
+    "Icons",
+    "Line Icons",
+    "18 local SVG geometries, size and stroke",
+    "composition/index.html#icons"
+  ],
+  [
+    "Core",
+    "Theme & composition",
+    "Scoped themes and component composition",
+    "studio-unified/index.html"
+  ],
+  [
+    "Core",
+    "Compare Studio",
+    "Independent A/B design configuration",
+    "compare/index.html"
+  ],
+  [
+    "Core",
+    "Design DNA",
+    "Portable configuration and motion presets",
+    "dna/index.html"
+  ],
+  [
+    "Motion",
+    "Easing Studio",
+    "Fine-grained Bézier curve editing and playback",
+    "easing/index.html"
+  ],
+  [
+    "Motion",
+    "Shared Motion",
+    "Shared policy and sampled spring playback",
+    "motion/index.html"
+  ],
+  [
+    "Motion",
+    "Overlay Motion",
+    "Shared policy applied to native Core overlays",
+    "overlay-motion/index.html"
+  ]
+]

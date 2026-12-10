@@ -1,0 +1,33 @@
+/* Consumer-only layout: existing adaptive-pane supplies the lifecycle. */
+.site55-gallery-settings{display:contents}
+@media(max-width:1023px){
+ html:is([data-adaptive53-ready],[data-adaptive53-boot])[data-site55-demo] .site40-frame{min-width:0}
+ html:is([data-adaptive53-ready],[data-adaptive53-boot])[data-site55-demo] .site40-frame .intro,
+ html:is([data-adaptive53-ready],[data-adaptive53-boot])[data-site55-demo] .site40-frame .data-head{padding-block:16px 12px}
+ html:is([data-adaptive53-ready],[data-adaptive53-boot])[data-site55-demo] .site40-frame .intro h1,
+ html:is([data-adaptive53-ready],[data-adaptive53-boot])[data-site55-demo] .site40-frame .data-head h1{font-size:clamp(29px,6vw,42px);letter-spacing:-.035em}
+ html[data-site55-demo] #plot{max-height:min(60dvh,390px);width:100%;touch-action:auto}
+ html[data-site55-demo] #plot .handle{r:18px;stroke-width:2.5px;touch-action:none}
+ html[data-site55-demo] #main :is(select,input[type=number],input[type=range]),.site55-layer :is(select,input[type=number],input[type=range]){min-height:44px;max-width:100%;font-size:16px}
+ html[data-site55-demo] #main :is(.actions,.toolbar,.tool,.line){flex-wrap:wrap;min-width:0}
+ html[data-site55-demo] #main .site40-section-nav{max-width:100%;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding-block:6px;overscroll-behavior-inline:contain}
+ html[data-site55-demo] #main .site40-section-nav a{flex:none;display:flex;align-items:center;min-height:44px}
+ html[data-site55-demo] #main .surface,html[data-site55-demo] #main .panel{padding:16px}
+ html[data-site55-demo] #main .iseo-series svg{width:100%;height:auto;display:block}
+ html[data-site55-demo] #main .iseo-series figcaption{font-size:13px;line-height:1.6;overflow-wrap:anywhere}
+ html[data-site55-demo] #main .iseo-series details,html[data-site55-demo] #main .iseo-grid{max-width:100%;min-width:0;overflow-x:auto}
+ html[data-site55-demo] #main .iseo-series summary{min-height:44px;display:list-item;padding-block:10px;cursor:pointer}
+ .site55-layer .site55-gallery-settings{display:grid;gap:12px}
+ .site55-layer .iseo-adaptive-slot :is(.custom-grid,.toolbar,.controls,.param){min-width:0;max-width:100%}
+ .site55-layer .iseo-adaptive-slot :is(.custom-grid,.controls){grid-template-columns:minmax(0,1fr)}
+ .site55-layer .iseo-adaptive-slot .param{display:grid;grid-template-columns:minmax(45px,auto) minmax(0,1fr) 76px;gap:6px;align-items:center}
+ .site55-layer .iseo-adaptive-slot :is(.surface,.panel,#custom,#customize){padding:0;border:0;box-shadow:none;background:transparent}
+ .site55-layer .iseo-adaptive-slot :is(#custom,#customize)>summary{display:none}
+ .site55-layer .iseo-adaptive-slot :is(.toolbar,.tool,.actions,.line){flex-wrap:wrap;min-width:0}
+ .site55-layer .iseo-adaptive-slot textarea{width:100%;max-width:100%;box-sizing:border-box}
+ .site55-layer .iseo-adaptive-slot :is(.field,.iseo-field){min-width:0;overflow-wrap:anywhere}
+ .site55-layer .iseo-adaptive-slot :is(select,input[type=number],textarea){font-size:16px}
+}
+@media(max-width:479px){html[data-site55-demo] #main .iseo-data-row{grid-template-columns:minmax(66px,1fr) minmax(32px,1fr) minmax(58px,auto);gap:6px;font-size:12px}}
+
+@media(max-width:1023px){html[data-site55-demo="easing-index"] .site55-layer .controls>h2:first-child,html[data-site55-demo="data-index"] .site55-layer #calculator>.kicker{display:none}}

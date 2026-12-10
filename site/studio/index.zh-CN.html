@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+
+<html data-adaptive53-capable="" data-iseo-ambience="neutral" data-iseo="" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-iseo-theme="light" data-site40-legacy="true" data-site42-palette="local" data-site55-demo="studio-index" lang="zh-CN"><head><script src="../preferences-init.js"></script><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Iseo UI · 控件与配置</title><style>/* Generated from the checked Iseo design data. */
+@layer iseo.tokens {
+  [data-iseo] {
+    color-scheme: light;
+    --iseo-background: #ffffff;
+    --iseo-surface: #ffffff;
+    --iseo-subtle: #f3f4f5;
+    --iseo-border: #e2e4e7;
+    --iseo-control-border: #858b94;
+    --iseo-text: #24272c;
+    --iseo-muted: #626a75;
+    --iseo-accent: #356ce0;
+    --iseo-danger: #b62e3b;
+    --iseo-success: #17744f;
+    --iseo-warning: #92600b;
+    --iseo-focus: #24272c;
+    --iseo-accent-hover: #2859c4;
+    --iseo-disabled: #f3f4f5;
+    --iseo-disabled-text: #626a75;
+    --iseo-on-accent: #ffffff;
+    --iseo-space-0: 0px;
+    --iseo-space-4: 4px;
+    --iseo-space-8: 8px;
+    --iseo-space-12: 12px;
+    --iseo-space-16: 16px;
+    --iseo-space-20: 20px;
+    --iseo-space-24: 24px;
+    --iseo-space-32: 32px;
+    --iseo-space-48: 48px;
+    --iseo-radius-0: 0px;
+    --iseo-radius-4: 4px;
+    --iseo-radius-6: 6px;
+    --iseo-radius-8: 8px;
+    --iseo-radius-12: 12px;
+    --iseo-radius-16: 16px;
+    --iseo-radius-24: 24px;
+    --iseo-radius-32: 32px;
+    --iseo-font-size-12: 12px;
+    --iseo-font-size-13: 13px;
+    --iseo-font-size-14: 14px;
+    --iseo-font-size-16: 16px;
+    --iseo-font-size-18: 18px;
+    --iseo-font-size-20: 20px;
+    --iseo-font-size-24: 24px;
+    --iseo-font-size-32: 32px;
+    --iseo-line-height-tight: 1.25;
+    --iseo-line-height-normal: 1.5;
+    --iseo-line-height-relaxed: 1.65;
+    --iseo-font-weight-normal: 400;
+    --iseo-font-weight-medium: 500;
+    --iseo-font-weight-semibold: 600;
+    --iseo-z-index-base: 0;
+    --iseo-z-index-sticky: 10;
+    --iseo-z-index-popover: 20;
+    --iseo-z-index-modal: 30;
+    --iseo-z-index-toast: 40;
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+    --iseo-base: 150ms;
+    --iseo-press: 150ms;
+    --iseo-indicator: 220ms;
+    --iseo-overlay: 200ms;
+    --iseo-navigation: 280ms;
+    --iseo-reveal: 320ms;
+    --iseo-fade: 180ms;
+    --iseo-scale: 0.98;
+    --iseo-easing: cubic-bezier(.2,0,0,1);
+    --iseo-font-size: 14px;
+    --iseo-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --iseo-touch: 44px;
+  }
+
+  [data-iseo][data-iseo-theme="dark"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+
+  @media (prefers-color-scheme: dark) {
+  [data-iseo][data-iseo-theme="system"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+  }
+
+  [data-iseo][data-iseo-preset="precision"] {
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+  }
+
+  [data-iseo][data-iseo-preset="soft"] {
+    --iseo-radius: 12px;
+    --iseo-panel: 17px;
+    --iseo-height: 42px;
+    --iseo-space: 18px;
+    --iseo-padding: 24px;
+  }
+
+  [data-iseo][data-iseo-preset="compact"] {
+    --iseo-radius: 5px;
+    --iseo-panel: 8px;
+    --iseo-height: 32px;
+    --iseo-space: 8px;
+    --iseo-padding: 14px;
+  }
+}
+/* Opt-in, scoped styles: no global resets or unprefixed class selectors. */
+@layer iseo.base,iseo.components;
+@layer iseo.base{
+[data-iseo]{--iseo-button-transition:initial;--iseo-switch-transition:initial;--iseo-thumb-transition:initial;}
+[data-iseo].iseo-surface,[data-iseo] .iseo-surface{background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-muted{color:var(--iseo-muted)}
+[data-iseo] .iseo-number{font-variant-numeric:tabular-nums}
+[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-check):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+}
+@layer iseo.components{
+[data-iseo] .iseo-button,[data-iseo] .iseo-input,[data-iseo] .iseo-select{box-sizing:border-box;min-block-size:var(--iseo-height);font:var(--iseo-font-size)/1.4 var(--iseo-font);border:1px solid var(--iseo-control-border);border-radius:var(--iseo-radius);color:var(--iseo-text);background:var(--iseo-surface);padding:.45em .8em;max-inline-size:100%;}
+[data-iseo] .iseo-button{cursor:pointer;--_press:var(--iseo-press);--_scale:var(--iseo-scale);transition:var(--iseo-button-transition,transform var(--_press) var(--iseo-easing),background-color var(--iseo-base) var(--iseo-easing));font-weight:550}
+[data-iseo] .iseo-button[data-variant="primary"]{background:var(--iseo-accent);color:var(--iseo-on-accent);border-color:transparent}
+[data-iseo] .iseo-button:active:not(:disabled){transform:scale(var(--_scale))}
+[data-iseo] .iseo-button:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-input,[data-iseo] .iseo-select{inline-size:100%;min-inline-size:0}
+[data-iseo] .iseo-input[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] .iseo-check{accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-group{display:grid;gap:var(--iseo-space);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);min-inline-size:0;overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select){min-block-size:max(var(--iseo-touch),var(--iseo-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-button{transition:none;--_scale:1}}
+@media(forced-colors:active){[data-iseo] .iseo-button[data-variant="primary"]{border-color:ButtonText}[data-iseo] .iseo-button:focus-visible{outline-color:Highlight}}
+}
+
+/* First native component batch. Overrides resolve at the control, not via extra JS. */
+@layer iseo.components{
+[data-iseo]{--iseo-button-radius:var(--iseo-radius);--iseo-button-height:var(--iseo-height);--iseo-input-radius:var(--iseo-radius);--iseo-input-height:var(--iseo-height);--iseo-tabs-radius:var(--iseo-radius);--iseo-switch-width:38px;--iseo-switch-height:22px;}
+[data-iseo] .iseo-button{min-block-size:var(--iseo-button-height);border-radius:var(--iseo-button-radius);display:inline-flex;align-items:center;justify-content:center;gap:6px;vertical-align:middle;line-height:1.4}
+[data-iseo] .iseo-button[data-variant="secondary"]{background:var(--iseo-subtle);border-color:transparent}
+[data-iseo] .iseo-button[data-variant="ghost"]{background:transparent;border-color:transparent}
+[data-iseo] .iseo-button[data-variant="danger"]{color:var(--iseo-danger);border-color:currentColor}
+[data-iseo] .iseo-button[data-icon-only]{padding:.3em;min-inline-size:var(--iseo-button-height)}
+@media(hover:hover){[data-iseo] .iseo-button:not(:disabled):not([data-variant="primary"]):hover{background:var(--iseo-subtle)}}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){border-radius:var(--iseo-input-radius);min-block-size:var(--iseo-input-height)}
+[data-iseo] .iseo-textarea{box-sizing:border-box;width:100%;max-width:100%;resize:vertical;min-height:5em;padding:.6em .8em;font:var(--iseo-font-size)/1.5 var(--iseo-font);color:var(--iseo-text);background:var(--iseo-surface);border:1px solid var(--iseo-control-border)}
+[data-iseo] :is(.iseo-textarea,.iseo-select)[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] :is(.iseo-textarea,.iseo-switch,.iseo-tab,.iseo-range,.iseo-radio):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea):disabled{background:var(--iseo-disabled);color:var(--iseo-disabled-text);cursor:not-allowed}
+[data-iseo] :is(.iseo-radio,.iseo-range,.iseo-progress){accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-range{max-width:100%}
+[data-iseo] .iseo-switch{appearance:none;box-sizing:border-box;position:relative;display:inline-block;vertical-align:middle;margin:0;width:var(--iseo-switch-width);height:var(--iseo-switch-height);border:1px solid var(--iseo-control-border);border-radius:999px;background:var(--iseo-subtle);cursor:pointer;transition:var(--iseo-switch-transition,background-color var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch::before{content:"";position:absolute;inset-block-start:2px;inset-inline-start:2px;width:calc(var(--iseo-switch-height) - 6px);height:calc(var(--iseo-switch-height) - 6px);border-radius:50%;background:var(--iseo-muted);transition:var(--iseo-thumb-transition,inset-inline-start var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch:checked{background:var(--iseo-accent);border-color:var(--iseo-accent)}
+[data-iseo] .iseo-switch:checked::before{inset-inline-start:calc(var(--iseo-switch-width) - var(--iseo-switch-height) + 2px);background:var(--iseo-on-accent)}
+[data-iseo] .iseo-switch:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-field{display:grid;align-content:start;gap:6px;min-inline-size:0}
+[data-iseo] .iseo-choice{display:flex;align-items:center;gap:8px;min-block-size:var(--iseo-height)}
+[data-iseo] .iseo-stack{display:flex;flex-direction:column;gap:var(--iseo-space);min-inline-size:0}
+[data-iseo] .iseo-inline{display:flex;flex-wrap:wrap;align-items:center;gap:var(--iseo-space)}
+[data-iseo] .iseo-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--iseo-space)}
+[data-iseo] .iseo-divider{border:0;border-block-start:1px solid var(--iseo-border);margin:0}
+[data-iseo] .iseo-status{display:inline-flex;align-items:center;gap:6px;font-size:var(--iseo-font-size);color:var(--iseo-muted)}
+[data-iseo] .iseo-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+[data-iseo] .iseo-status[data-state="success"]{color:var(--iseo-success)}
+[data-iseo] .iseo-status[data-state="warning"]{color:var(--iseo-warning)}
+[data-iseo] .iseo-status[data-state="danger"]{color:var(--iseo-danger)}
+[data-iseo] .iseo-table-wrap{max-inline-size:100%;overflow:auto}
+[data-iseo] .iseo-table{border-collapse:collapse;width:100%;text-align:start;font-variant-numeric:tabular-nums}
+[data-iseo] .iseo-table :is(th,td){padding:8px 10px;text-align:start;border-block-end:1px solid var(--iseo-border);white-space:nowrap}
+[data-iseo] .iseo-table th{font-weight:600;color:var(--iseo-muted)}
+[data-iseo] .iseo-tablist{display:flex;gap:4px;flex-wrap:wrap;border-block-end:1px solid var(--iseo-border)}
+[data-iseo] .iseo-tab{font:inherit;min-block-size:var(--iseo-height);border:0;border-block-end:2px solid transparent;border-radius:var(--iseo-tabs-radius) var(--iseo-tabs-radius) 0 0;background:transparent;color:var(--iseo-muted);padding:6px 12px;cursor:pointer}
+[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:var(--iseo-accent);color:var(--iseo-text);font-weight:600}
+[data-iseo] .iseo-tab:disabled{opacity:.5;cursor:not-allowed}
+[data-iseo] [role="tabpanel"][hidden]{display:none!important}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-textarea,.iseo-choice,.iseo-tab){min-block-size:max(var(--iseo-touch),var(--iseo-height))}[data-iseo] .iseo-button{min-block-size:max(var(--iseo-touch),var(--iseo-button-height))}[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){min-block-size:max(var(--iseo-touch),var(--iseo-input-height))}[data-iseo] .iseo-button[data-icon-only]{min-inline-size:max(var(--iseo-touch),var(--iseo-button-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-switch,[data-iseo] .iseo-switch::before{transition:none}}
+@media(forced-colors:active){[data-iseo] .iseo-switch{appearance:auto;width:auto;height:auto}[data-iseo] .iseo-switch::before{display:none}[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:Highlight}}
+}
+@layer iseo.components{
+[data-iseo]{--iseo-dialog-radius:var(--iseo-panel);--iseo-popover-radius:var(--iseo-radius);--iseo-overlay-width:420px;}
+[data-iseo] .iseo-dialog{box-sizing:border-box;width:min(var(--iseo-overlay-width),calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;border:1px solid var(--iseo-border);border-radius:var(--iseo-dialog-radius);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-dialog::backdrop{background:rgb(0 0 0 / .42)}
+[data-iseo] .iseo-sheet{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:var(--iseo-dialog-radius) 0 0 var(--iseo-dialog-radius);}
+@media(max-width:600px){[data-iseo] .iseo-sheet{margin:auto 0 0;width:100%;max-width:100%;height:auto;max-height:85%;border-radius:var(--iseo-dialog-radius) var(--iseo-dialog-radius) 0 0}}
+[data-iseo] .iseo-popover{box-sizing:border-box;position:fixed;inset:auto;margin:0;z-index:var(--iseo-z-index-popover);max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:8px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);box-shadow:0 5px 18px #0002;}
+[data-iseo] .iseo-popover[data-iseo-exiting]{pointer-events:none;}
+[data-iseo] .iseo-popover[hidden],[data-iseo] .iseo-tooltip[hidden]{display:none!important}
+[data-iseo] .iseo-menuitem{display:block;width:100%;text-align:start;border:0;background:transparent;color:inherit;font:inherit;padding:8px 12px;border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-menuitem:is(:hover,:focus-visible){background:var(--iseo-subtle);outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-menuitem:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-tooltip-anchor{position:relative;display:inline-flex}
+[data-iseo] .iseo-tooltip{position:absolute;z-index:var(--iseo-z-index-popover);inset-block-start:100%;inset-inline-start:0;width:max-content;max-width:min(240px,70vw);padding:6px 10px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.4 var(--iseo-font);}
+[data-iseo] .iseo-segmented{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-subtle)}
+[data-iseo] .iseo-segment{position:relative;display:inline-flex;align-items:center;min-height:var(--iseo-height);border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-segment input{position:absolute;opacity:0;width:1px;height:1px;}
+[data-iseo] .iseo-segment span{display:flex;align-items:center;align-self:stretch;padding:0 12px;border-radius:inherit;}
+[data-iseo] .iseo-segment input:checked+span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}
+[data-iseo] .iseo-segment input:focus-visible+span{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-segment input:disabled+span{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-nav{display:flex;gap:4px;flex-wrap:wrap;}
+[data-iseo] .iseo-nav[data-orientation=vertical]{flex-direction:column;align-items:stretch;}
+[data-iseo] .iseo-nav a{display:flex;align-items:center;min-height:var(--iseo-height);padding:0 12px;color:var(--iseo-muted);text-decoration:none;border-radius:var(--iseo-radius);}
+[data-iseo] .iseo-nav a[aria-current=page]{background:var(--iseo-subtle);color:var(--iseo-text);font-weight:600;}
+[data-iseo] .iseo-nav a:focus-visible{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-toast:not(:empty){padding:10px 14px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-surface);color:var(--iseo-text);overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-menuitem,.iseo-segment,.iseo-nav a){min-height:max(var(--iseo-touch),var(--iseo-height))}}
+}
+@layer iseo.components {
+[data-iseo] .iseo-card{box-sizing:border-box;min-inline-size:0;background:var(--iseo-surface);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding)}
+[data-iseo] .iseo-container{box-sizing:border-box;width:100%;max-inline-size:var(--iseo-container-width,72rem);margin-inline:auto;padding-inline:var(--iseo-padding)}
+[data-iseo] .iseo-settings-row{display:flex;align-items:center;justify-content:space-between;gap:var(--iseo-space);padding-block:var(--iseo-space);min-inline-size:0;overflow-wrap:anywhere}
+[data-iseo] .iseo-settings-row+.iseo-settings-row{border-block-start:1px solid var(--iseo-border)}
+[data-iseo] .iseo-empty{text-align:center;padding:var(--iseo-padding);color:var(--iseo-muted);overflow-wrap:anywhere}
+[data-iseo] .iseo-skeleton{display:block;min-block-size:1em;background:var(--iseo-subtle);border-radius:var(--iseo-radius)}
+[data-iseo] .iseo-loading{display:inline-flex;align-items:center;gap:8px;color:var(--iseo-muted)}
+[data-iseo] .iseo-loading::before{content:"";width:.8em;height:.8em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%}
+}
+
+/* The runtime animates the transition. Avoid a second fade from the user agent. */
+:root[data-iseo][data-iseo-transition]::view-transition-group(root),
+:root[data-iseo][data-iseo-transition]::view-transition-old(root),
+:root[data-iseo][data-iseo-transition]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+:root[data-iseo][data-iseo-transition]::view-transition-new(root) { z-index: 1; }
+
+/* Optional enhanced segmented indicator and material. No global registration. */
+[data-iseo] .iseo-segmented[data-iseo-indicator]{position:relative;isolation:isolate}
+[data-iseo] .iseo-indicator{position:absolute;transform-origin:top left;pointer-events:none;border-radius:var(--iseo-radius);background:var(--iseo-surface);box-shadow:0 1px 3px #0002;z-index:0}
+[data-iseo] .iseo-indicator[hidden]{display:none}
+[data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment{z-index:1}
+[data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment input:checked+span{background:transparent;box-shadow:none}
+@media(forced-colors:active){[data-iseo] .iseo-indicator{display:none}[data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment input:checked+span{outline:2px solid Highlight;outline-offset:-2px}}
+[data-iseo] .iseo-material{background:var(--iseo-surface)}
+@supports (backdrop-filter:blur(1px)) and (background:color-mix(in srgb, white, transparent)){[data-iseo] .iseo-material[data-iseo-material="frosted"]{background:color-mix(in srgb,var(--iseo-surface) 92%,transparent);backdrop-filter:blur(var(--iseo-material-blur,12px))}}
+@media(prefers-reduced-transparency:reduce){[data-iseo] .iseo-material[data-iseo-material="frosted"]{background:var(--iseo-surface);backdrop-filter:none}}
+@media(forced-colors:active){[data-iseo] .iseo-material[data-iseo-material="frosted"]{background:Canvas;backdrop-filter:none}}
+
+[data-iseo] .iseo-tablist[data-iseo-tab-indicator]{position:relative}
+[data-iseo] .iseo-tab-indicator{position:absolute;height:2px;background:var(--iseo-accent);pointer-events:none;transform-origin:left center;border-radius:1px}
+[data-iseo] .iseo-tab-indicator[hidden]{display:none}
+[data-iseo] .iseo-tablist[data-iseo-tab-indicator] .iseo-tab[aria-selected=true]{border-block-end-color:transparent}
+@media(forced-colors:active){[data-iseo] .iseo-tab-indicator{display:none}[data-iseo] .iseo-tablist[data-iseo-tab-indicator] .iseo-tab[aria-selected=true]{border-block-end-color:Highlight}}
+
+body{margin:0;background:var(--iseo-background);color:var(--iseo-text);font:14px/1.5 var(--iseo-font)}header{border-bottom:1px solid var(--iseo-border);padding:16px max(20px,calc((100% - 900px)/2));display:flex;justify-content:space-between;align-items:center;gap:8px}main{max-width:900px;margin:auto;padding:32px 20px}h1{font-size:28px;letter-spacing:-.035em;margin:0}h2{font-size:15px;margin:0 0 12px}section{padding:24px 0;border-bottom:1px solid var(--iseo-border)}.line{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.muted{color:var(--iseo-muted)}.navgrid{display:grid;grid-template-columns:160px 1fr;gap:24px}@media(max-width:540px){.navgrid{grid-template-columns:1fr}main{padding:20px 16px}}dialog h2{font-size:18px}.iseo-dialog p{margin:0 0 20px}.end{justify-content:flex-end}.iseo-toast{margin-top:12px}footer{padding:24px 0;color:var(--iseo-muted)}
+details{margin:20px 0}summary{cursor:pointer;font-weight:600}.custom-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px;margin:16px 0}.custom-grid input,.custom-grid select{width:100%;min-width:0;box-sizing:border-box}.custom-grid input[type=color]{height:32px;background:transparent;border:1px solid var(--iseo-control-border)}.mat-bg{padding:24px;background:repeating-linear-gradient(115deg,var(--iseo-subtle) 0 22px,var(--iseo-border) 22px 23px);border-radius:var(--iseo-panel)}.mat-bg>div{max-width:320px;margin:auto}body{font-size:var(--iseo-font-size)}</style><link href="../shell-foundation.css" rel="stylesheet"/><link href="../polish42.css" rel="stylesheet"/><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../core/candidate/foundation.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../library/patterns/adaptive-pane.css" rel="stylesheet"/><link href="../adaptive54.css" rel="stylesheet"/><link href="../adaptive55.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><link href="../studio-polish-rc1.css" rel="stylesheet"/>
+<meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../shell-delivery.css" rel="stylesheet"/><script defer="" src="../workspace-polish.js"></script><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">跳到正文</a><div class="site47-shell" data-iseo="" data-iseo-drawer-background=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI 首页" class="brand" data-brand-version="orbit-v0.1" href="../index.zh-CN.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="搜索" class="site53-search" href="../search.zh-CN.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="网站导航与偏好设置" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="主导航" class="site-nav" id="site47-nav"><a href="../index.zh-CN.html">首页</a><a href="../docs/index.zh-CN.html">文档</a><a aria-current="page" href="../playground.zh-CN.html">组件</a><a href="../api-reference.zh-CN.html">API</a><a href="../search.zh-CN.html">站内搜索</a><a href="../release-status.zh-CN.html">版本</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="语言" class="preference-pill language-pill"><a aria-current="page" aria-label="简体中文" data-shared-anchors="accent adaptive53-drawer adaptive53-title appearance appearance-dark appearance-light appearance-system baseSpeed baseSpeedOut clearBtn configStatus configText curve custom dialogBtn dlg dlgTitle exportConfig fade fadeOut fontSize fontSizeOut frosted general height heightOut importConfig indicator indicatorOut main menu menuBtn mode motionOff navAction navSpeed navSpeedOut navView overlaySpeed overlaySpeedOut padding paddingOut panelRadius panelRadiusOut period pop popBtn popoverMotion preset pressScale pressSpeed pressSpeedOut primaryDemo radius radiusOut resetConfig reveal revealOut security segments sheet sheetBtn sheetTitle site47-nav site47-preferences spacing spacingOut studio40-section-0 studio40-section-1 studio40-section-3 studio40-section-4 studio40-section-5 studio40-section-6 studio40-section-7 studio40-section-8 studioMaterialStatus studioOverlayHint studioOverlayStatus studioPanel1 studioPanel2 studioPanel3 studioTab1 studioTab2 studioTab3 studioTabs surface sync themeBtn tip tipBtn toast toastBtn viewDesc viewTitle workspace workspaceDemo" href="index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-label="English" data-shared-anchors="accent adaptive53-drawer adaptive53-title appearance appearance-dark appearance-light appearance-system baseSpeed baseSpeedOut clearBtn configStatus configText curve custom dialogBtn dlg dlgTitle exportConfig fade fadeOut fontSize fontSizeOut frosted general height heightOut importConfig indicator indicatorOut main menu menuBtn mode motionOff navAction navSpeed navSpeedOut navView overlaySpeed overlaySpeedOut padding paddingOut panelRadius panelRadiusOut period pop popBtn popoverMotion preset pressScale pressSpeed pressSpeedOut primaryDemo radius radiusOut resetConfig reveal revealOut security segments sheet sheetBtn sheetTitle site47-nav site47-preferences spacing spacingOut studio40-section-0 studio40-section-1 studio40-section-3 studio40-section-4 studio40-section-5 studio40-section-6 studio40-section-7 studio40-section-8 studioMaterialStatus studioOverlayHint studioOverlayStatus studioPanel1 studioPanel2 studioPanel3 studioTab1 studioTab2 studioTab3 studioTabs surface sync themeBtn tip tipBtn toast toastBtn viewDesc viewTitle workspace workspaceDemo" href="index.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="外观" class="preference-pill appearance-pill"><input aria-label="浅色" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="浅色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="深色" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="深色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="跟随系统" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="跟随系统"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame" data-iseo-drawer-background="" data-site40-studio="true"><details class="site53-secondary" data-iseo-disclosure-motion="" open=""><summary>关于此演示</summary><p class="site40-demo-note">交互演示 · 可自由调整参数。演示主题与网站主题相互独立。</p><p class="site575-demo-version">Iseo UI · 私有预览</p></details><header hidden=""><strong>Iseo UI <span class="muted">/ 组件工作台</span></strong></header><main id="main" tabindex="-1"><h1>控件与配置</h1><nav aria-label="工作台视图" class="rc1-workspace-nav"><a aria-current="page" href="index.zh-CN.html">控件与配置</a><a href="gallery.zh-CN.html">组件综合演示</a><a href="../studio-unified/index.zh-CN.html">主题与组合</a></nav><nav aria-label="本页组件" class="site40-section-nav"><a href="#studio40-section-0">基础控件</a><a href="#studio40-section-1">浮层</a><a href="#studioTabs">标签页</a><a href="#studio40-section-3">分段控件</a><a href="#studio40-section-4">导航</a><a href="#studio40-section-5">层级导航</a><a href="#studio40-section-6">反馈</a><a href="#studio40-section-7">空状态与加载</a><a href="#studio40-section-8">材质</a></nav><p class="muted">大胆试，随时改。用同一套设计变量调整组件外观，找到合适的动效节奏。</p><button aria-controls="adaptive53-drawer" aria-expanded="false" class="iseo-adaptive-trigger" data-adaptive53-trigger="" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M3 6h3m4 0h11M3 12h10m4 0h4M3 18h6m4 0h8"></path><circle cx="8" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="11" cy="18" r="2"></circle></svg>自定义外观</button><details class="iseo-card" data-adaptive53-panel="" data-iseo-disclosure-motion="" id="custom"><summary>自定义外观</summary><div class="site40-local-theme"><button class="iseo-button" id="themeBtn">主题</button></div><div class="custom-grid"><label class="iseo-field">预设<select class="iseo-select" id="preset"><option value="precision">标准</option><option value="soft">柔和</option><option value="compact">紧凑</option></select></label><label class="iseo-field">强调色<input id="accent" type="color" value="#356ce0"/></label><label class="iseo-field">圆角 <output id="radiusOut">7px</output><input class="iseo-range" data-site575-range="" id="radius" max="24" min="0" type="range" value="7"/></label><label class="iseo-field">主题过渡<select class="iseo-select" id="mode"><option value="reveal">扩散</option><option value="fade">淡入淡出</option><option value="instant">即时</option></select></label><label class="iseo-field">扩散 <output id="revealOut">320ms</output><input class="iseo-range" data-site575-range="" id="reveal" max="800" min="80" step="1" type="range" value="320"/></label><label class="iseo-field">淡入淡出 <output id="fadeOut">180ms</output><input class="iseo-range" data-site575-range="" id="fade" max="800" min="80" step="1" type="range" value="180"/></label><label class="iseo-field">选中指示器 <output id="indicatorOut">220ms</output><input class="iseo-range" data-site575-range="" id="indicator" max="800" min="0" step="1" type="range" value="220"/></label><label class="iseo-field">导航 <output id="navSpeedOut">280ms</output><input class="iseo-range" data-site575-range="" id="navSpeed" max="800" min="0" step="1" type="range" value="280"/></label><label class="iseo-field">面板圆角 <output id="panelRadiusOut">12px</output><input class="iseo-range" data-site575-range="" id="panelRadius" max="32" min="0" type="range" value="12"/></label><label class="iseo-field">控件高度 <output id="heightOut">36px</output><input class="iseo-range" data-site575-range="" id="height" max="52" min="32" type="range" value="36"/></label><label class="iseo-field">间距 <output id="spacingOut">12px</output><input class="iseo-range" data-site575-range="" id="spacing" max="36" min="4" type="range" value="12"/></label><label class="iseo-field">内边距 <output id="paddingOut">20px</output><input class="iseo-range" data-site575-range="" id="padding" max="36" min="8" type="range" value="20"/></label><label class="iseo-field">字号 <output id="fontSizeOut">14px</output><input class="iseo-range" data-site575-range="" id="fontSize" max="18" min="13" type="range" value="14"/></label><label class="iseo-field">基础动效 <output id="baseSpeedOut">150ms</output><input class="iseo-range" data-site575-range="" id="baseSpeed" max="400" min="0" type="range" value="150"/></label><label class="iseo-field">按钮反馈 <output id="pressSpeedOut">150ms</output><input class="iseo-range" data-site575-range="" id="pressSpeed" max="800" min="0" type="range" value="150"/></label><label class="iseo-field">浮层 <output id="overlaySpeedOut">200ms</output><input class="iseo-range" data-site575-range="" id="overlaySpeed" max="800" min="0" type="range" value="200"/></label><label class="iseo-field">缓动曲线<select class="iseo-select" id="curve"><option value="standard">标准</option><option value="smooth">平滑</option><option value="linear">线性</option></select></label><label class="iseo-field">按压缩放<select class="iseo-select" id="pressScale"><option value="1">无</option><option value="0.98">轻微</option><option value="0.95">明显</option></select></label><label class="iseo-choice"><input data-iseo-boundary-choice="" id="motionOff" type="checkbox"/> 关闭动效</label></div><label class="iseo-field">配置 JSON（Schema 2）<textarea class="iseo-textarea" id="configText" rows="5" spellcheck="false"></textarea></label><div class="line" style="margin-top:12px"><button class="iseo-button" id="exportConfig">导出到编辑区</button><button class="iseo-button" data-variant="primary" id="importConfig">应用配置</button><button aria-describedby="rc1-config-scope" class="iseo-button" data-variant="ghost" id="resetConfig">重置外观配置</button><span class="rc1-config-scope" id="rc1-config-scope">仅恢复外观配置；演示状态可单独重置。</span></div><p class="muted" id="configStatus" role="status"></p></details><section data-site40-studio-section="0" id="studio40-section-0"><h2>基础控件</h2><div class="line"><button class="iseo-button" data-rc1-control="primary" data-variant="primary" id="primaryDemo" type="button">主要按钮</button><button class="iseo-button" data-rc1-control="secondary" data-variant="secondary" type="button">次要按钮</button><button class="iseo-button" data-rc1-control="outline" type="button">描边按钮</button><button class="iseo-button" disabled="">禁用</button></div><div class="custom-grid"><label class="iseo-field">工作区<input aria-describedby="rc1-control-state" class="iseo-input" id="workspaceDemo" value="个人工作区"/></label><label class="iseo-field">地区<select aria-describedby="rc1-control-state" class="iseo-select" id="rc1-region"><option value="Automatic">自动</option><option value="Europe">欧洲</option></select></label></div><div class="iseo-settings-row"><label for="sync">自动刷新</label><input aria-describedby="rc1-control-state" checked="" class="iseo-switch" id="sync" role="switch" type="checkbox"/></div><p aria-live="polite" class="rc1-demo-feedback" id="rc1-control-state" role="status">试用控件，操作仅影响当前演示。</p><button class="iseo-button" data-variant="ghost" id="rc1-reset-demo" type="button">重置演示状态</button></section><section data-site40-studio-section="1" id="studio40-section-1"><h2>浮层</h2><div class="line"><button class="iseo-button" data-variant="primary" id="dialogBtn">对话框</button><button class="iseo-button" id="sheetBtn">抽屉</button><button class="iseo-button" id="popBtn">弹出面板</button><button class="iseo-button" id="menuBtn">操作</button><span class="iseo-tooltip-anchor"><button aria-label="更多信息" class="iseo-button" id="tipBtn">提示</button><span class="iseo-tooltip" data-iseo-tooltip-motion="" hidden="" id="tip" role="tooltip">更改仅在当前工作区生效。</span></span></div><div class="studio-visual-options"><label class="iseo-choice"><input aria-describedby="studioOverlayStatus studioOverlayHint" checked="" data-iseo-boundary-choice="" id="popoverMotion" type="checkbox"/> 浮层与菜单动效</label><output aria-live="polite" class="studio-effect-status" id="studioOverlayStatus">已开启</output></div><p class="studio-effect-hint" id="studioOverlayHint">点击对话框、抽屉、弹出面板或操作菜单，观察出现与关闭的差异。</p>
+<dialog aria-labelledby="dlgTitle" class="iseo-dialog" id="dlg"><h2 id="dlgTitle">编辑工作区</h2><p class="muted">为工作区设置名称。</p><label for="workspace">名称</label><input aria-describedby="rc1-name-error" autofocus="" class="iseo-input" id="workspace" maxlength="80" required="" value="Personal"/><div class="line end" style="margin-top:16px"><button class="iseo-button" data-rc1-dialog="cancel" type="button">取消</button><button class="iseo-button" data-rc1-dialog="save" data-variant="primary" type="button">完成</button></div><p class="rc1-demo-feedback" id="rc1-name-error" role="status"></p></dialog>
+<dialog aria-labelledby="sheetTitle" class="iseo-dialog iseo-sheet" id="sheet"><h2 id="sheetTitle">偏好设置</h2><p>管理显示和通知选项。</p><button class="iseo-button" data-iseo-close="">关闭</button></dialog>
+<div class="iseo-popover" hidden="" id="pop"><strong>快捷设置</strong><p><label><input class="iseo-check" id="rc1-notify" type="checkbox"/> 通知</label></p></div><div aria-label="操作" class="iseo-popover" hidden="" id="menu" role="menu"><button class="iseo-menuitem" data-rc1-menu="rename" role="menuitem">重命名</button><button class="iseo-menuitem" disabled="" role="menuitem">创建副本</button><button class="iseo-menuitem" data-rc1-menu="export" role="menuitem">导出</button></div><p aria-live="polite" class="rc1-demo-feedback" id="rc1-overlay-feedback" role="status">打开浮层，体验其中的操作。</p></section>
+<section data-iseo-tabs="" data-site40-studio-section="2" id="studioTabs"><h2>标签页</h2><div aria-label="工作区视图" class="iseo-tablist" role="tablist"><button aria-controls="studioPanel1" aria-selected="true" class="iseo-tab" id="studioTab1" role="tab" type="button">通用</button><button aria-controls="studioPanel2" aria-selected="false" class="iseo-tab" id="studioTab2" role="tab" type="button">外观</button><button aria-controls="studioPanel3" aria-selected="false" class="iseo-tab" disabled="" id="studioTab3" role="tab" type="button">高级</button></div><p aria-labelledby="studioTab1" id="studioPanel1" role="tabpanel" tabindex="0">工作区偏好设置。</p><p aria-labelledby="studioTab2" hidden="" id="studioPanel2" role="tabpanel" tabindex="0">主题和显示设置。</p><p aria-labelledby="studioTab3" hidden="" id="studioPanel3" role="tabpanel">高级选项。</p></section><section data-site40-studio-section="3" id="studio40-section-3"><h2>分段控件</h2><form id="segments"><div aria-label="时间范围" class="iseo-segmented" id="period" role="group"><label class="iseo-segment"><input checked="" name="period" type="radio" value="day"/><span>日</span></label><label class="iseo-segment"><input name="period" type="radio" value="week"/><span>周</span></label><label class="iseo-segment"><input name="period" type="radio" value="month"/><span>月</span></label></div></form><p aria-live="polite" class="rc1-demo-feedback" id="rc1-period-feedback" role="status">当前选择：日</p></section>
+<section data-rc1-nav-demo="" data-site40-studio-section="4" id="studio40-section-4"><h2>导航</h2><div class="navgrid"><nav aria-label="设置" class="iseo-nav" data-orientation="vertical"><a aria-current="page" href="#general">通用</a><a href="#appearance">外观</a><a href="#security">安全</a></nav><div><nav aria-label="主导航" class="iseo-nav"><a aria-current="page" href="#general">概览</a><a href="#appearance">活动</a><a href="#security">设置</a></nav><p class="rc1-demo-feedback" id="general" role="status">通用 · 工作区偏好</p><span id="appearance"></span><span id="security"></span></div></div></section>
+<section data-site40-studio-section="5" id="studio40-section-5"><h2>层级导航</h2><div class="iseo-card" style="overflow:hidden"><div id="navView"><strong id="viewTitle">偏好设置</strong><p class="muted" id="viewDesc">管理工作区。</p><button class="iseo-button" id="navAction">外观设置</button></div></div></section><section data-site40-studio-section="6" id="studio40-section-6"><h2>反馈</h2><div class="line"><button class="iseo-button" id="toastBtn">显示通知</button><button class="iseo-button" data-variant="ghost" id="clearBtn">清除</button></div><div aria-live="polite" class="iseo-toast" id="toast" role="status"></div></section><section data-site40-studio-section="7" id="studio40-section-7"><h2>空状态与加载</h2><div class="iseo-empty" id="rc1-empty"><strong>暂无结果</strong><p>可以换一组筛选条件再试。</p></div><span class="iseo-loading" hidden="" id="rc1-loading" role="status">加载中</span><div aria-hidden="true" class="iseo-skeleton" hidden="" id="rc1-skeleton" style="width:60%;margin-top:8px"></div><button class="iseo-button" data-variant="ghost" id="rc1-toggle-loading" type="button">模拟加载</button><p aria-live="polite" class="rc1-demo-feedback" id="rc1-loading-state" role="status">空状态</p></section><section data-site40-studio-section="8" id="studio40-section-8"><h2>材质</h2><div class="studio-visual-options"><label class="iseo-choice"><input aria-describedby="studioMaterialStatus" data-iseo-boundary-choice="" id="frosted" type="checkbox"/> 磨砂效果</label><output aria-live="polite" class="studio-effect-status" id="studioMaterialStatus">纯色 · 已关闭</output></div><div class="mat-bg"><div class="iseo-card iseo-material" id="surface"><strong>面板材质</strong><p class="muted">可按需开启磨砂效果；不支持时使用纯色背景。</p><button aria-controls="rc1-material-description" aria-expanded="false" class="iseo-button" id="rc1-material-details" type="button">详情</button><p class="rc1-demo-feedback" hidden="" id="rc1-material-description">材质设置只影响当前示例，不会修改网站偏好。</p></div></div></section><footer class="site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · 私有预览版<a href="../release-status.zh-CN.html">版本信息</a><a href="../examples/components.zh-CN.html">核心控件</a><a href="../examples/alert-dialog.zh-CN.html">AlertDialog</a></footer></main></div><script>
+// Generated from tokens.json
+const defaults=Object.freeze({"schema":1,"primitive":{"space":[0,4,8,12,16,20,24,32,48],"radius":[0,4,6,8,12,16,24,32],"fontSize":[12,13,14,16,18,20,24,32],"lineHeight":{"tight":1.25,"normal":1.5,"relaxed":1.65},"fontWeight":{"normal":400,"medium":500,"semibold":600},"zIndex":{"base":0,"sticky":10,"popover":20,"modal":30,"toast":40}},"semantic":{"light":{"background":"#ffffff","surface":"#ffffff","subtle":"#f3f4f5","border":"#e2e4e7","control-border":"#858b94","text":"#24272c","muted":"#626a75","accent":"#356ce0","danger":"#b62e3b","success":"#17744f","warning":"#92600b","focus":"#24272c","accent-hover":"#2859c4","disabled":"#f3f4f5","disabled-text":"#626a75"},"dark":{"background":"#17191c","surface":"#1e2126","subtle":"#24272c","border":"#33373d","control-border":"#858b94","text":"#e9ebef","muted":"#a4aab3","accent":"#739bf5","danger":"#eb8690","success":"#6bd5a2","warning":"#e6b66b","focus":"#e9ebef","accent-hover":"#8cabfa","disabled":"#30343b","disabled-text":"#a4aab3"}},"presets":{"precision":{"radius":7,"panel":12,"height":36,"space":12,"padding":20},"soft":{"radius":12,"panel":17,"height":42,"space":18,"padding":24},"compact":{"radius":5,"panel":8,"height":32,"space":8,"padding":14}},"motion":{"base":150,"press":150,"indicator":220,"overlay":200,"navigation":280,"reveal":320,"fade":180,"scale":0.98,"easing":"cubic-bezier(.2,0,0,1)"}});
+
+const { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides } = (() => {
+const themeNames = ['light', 'dark', 'system'];
+const presetNames = ['precision', 'soft', 'compact'];
+const themeModes = ['reveal', 'fade', 'instant'];
+const curves = { standard: 'cubic-bezier(.2,0,0,1)', smooth: 'cubic-bezier(.16,1,.3,1)', linear: 'linear' };
+const geometryLimits = { radius: [0, 24], panel: [0, 32], height: [32, 52], space: [4, 36], padding: [8, 36] };
+const fastLimits = { press: [0, 800], indicator: [0, 800], overlay: [0, 800], navigation: [0, 800] };
+const motionLimits = { base: [0, 400], ...fastLimits, reveal: [80, 800], fade: [80, 800] };
+const overrideLimits = {
+  'button-radius': [0, 24], 'button-height': [32, 52], 'input-radius': [0, 24], 'input-height': [32, 52],
+  'tabs-radius': [0, 24], 'switch-width': [32, 64], 'switch-height': [18, 32], 'dialog-radius': [0, 32],
+  'popover-radius': [0, 32], 'overlay-width': [240, 960],
+};
+const ownedTiming = [
+  ...Object.keys(motionLimits), 'scale', 'easing', 'button-transition', 'switch-transition', 'thumb-transition',
+];
+
+function fields(value, allowed) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new Error('Invalid config object');
+  }
+  const entries = [];
+  for (const name of Reflect.ownKeys(value)) {
+    const field = Object.getOwnPropertyDescriptor(value, name);
+    if (!allowed.includes(name) || !field.enumerable || !Object.hasOwn(field, 'value')) {
+      throw new Error('Invalid or unknown config field');
+    }
+    entries.push([name, field.value]);
+  }
+  return Object.fromEntries(entries);
+}
+
+function integer(value, [lower, upper], label) {
+  if (!Number.isInteger(value) || value < lower || value > upper) throw new Error('Invalid ' + label);
+  return value;
+}
+
+function option(value, choices) {
+  if (!choices.includes(value)) throw new Error('Invalid option');
+  return value;
+}
+
+function color(hex) {
+  if (typeof hex !== 'string' || !/^#[0-9a-f]{6}$/iu.test(hex)) throw new Error('Expected hex color');
+  return hex.toLowerCase();
+}
+
+function verifyMotion(input) {
+  const motion = fields(input, [...Object.keys(motionLimits), 'scale', 'curve', 'themeMode']);
+  return Object.fromEntries(Object.entries(motion).map(([key, value]) => {
+    if (key === 'scale') return [key, option(value, [1, 0.98, 0.95])];
+    if (key === 'curve') return [key, option(value, Object.keys(curves))];
+    if (key === 'themeMode') return [key, option(value, themeModes)];
+    return [key, integer(value, motionLimits[key], key)];
+  }));
+}
+
+function checkGeometry(input) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(geometryLimits)))
+    .map(([key, value]) => [key, integer(value, geometryLimits[key], key)]));
+}
+
+function onColor(hex) {
+  const text = color(hex);
+  const weights = [0.2126, 0.7152, 0.0722];
+  const luminance = weights.reduce((total, weight, index) => {
+    const channel = Number.parseInt(text.slice(index * 2 + 1, index * 2 + 3), 16) / 255;
+    return total + weight * (channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+  }, 0);
+  return luminance > 0.179 ? '#000000' : '#ffffff';
+}
+
+function validate(input = { schema: 2 }) {
+  const config = fields(input, ['schema', 'theme', 'preset', 'accent', 'fontSize', 'geometry', 'motion']);
+  if (!Object.hasOwn(config, 'schema') || config.schema !== 2) throw new Error('Unsupported schema');
+  const named = (key, fallback, choices) => Object.hasOwn(config, key) ? option(config[key], choices) : fallback;
+  const result = {
+    schema: 2,
+    theme: named('theme', 'system', themeNames),
+    preset: named('preset', 'precision', presetNames),
+    geometry: Object.hasOwn(config, 'geometry') ? checkGeometry(config.geometry) : {},
+    motion: Object.hasOwn(config, 'motion') ? verifyMotion(config.motion) : {},
+  };
+  if (Object.hasOwn(config, 'accent')) result.accent = color(config.accent);
+  if (Object.hasOwn(config, 'fontSize')) result.fontSize = integer(config.fontSize, [12, 24], 'fontSize');
+  return result;
+}
+
+function migrateGallery(input) {
+  const value = fields(input, ['schema', 'preset', 'accent', 'themeMotion', 'durations', 'tokens', 'curve', 'fontSize', 'motionOverrides']);
+  if (!Object.hasOwn(value, 'schema') || value.schema !== 1) throw new Error('Not a gallery schema 1 configuration');
+  const { motion: base, ...geometry } = fields(value.tokens, [...Object.keys(geometryLimits), 'motion']);
+  const { reveal, fade } = fields(value.durations, ['reveal', 'fade']);
+  const optional = Object.hasOwn(value, 'motionOverrides')
+    ? fields(value.motionOverrides, [...Object.keys(fastLimits), 'scale']) : {};
+  const timings = Object.fromEntries(Object.entries(optional).filter(([, v]) => v !== null));
+  return validate({
+    schema: 2, preset: value.preset, accent: value.accent, fontSize: value.fontSize, geometry,
+    motion: { base, reveal, fade, curve: value.curve, themeMode: value.themeMotion, ...timings },
+  });
+}
+
+function styleEnvironment(scope) {
+  if (!scope?.matches?.('[data-iseo]')) throw new TypeError('Iseo scope required');
+  return scope.style;
+}
+
+function applyTheme(scope, input) {
+  const style = styleEnvironment(scope);
+  const config = validate(input);
+  scope.dataset.iseoTheme = config.theme;
+  scope.dataset.iseoPreset = config.preset;
+  scope.dataset.iseoThemeMotion = config.motion.themeMode ?? 'reveal';
+  const put = (key, value) => style.setProperty('--iseo-' + key, value);
+  for (const key of ['accent', 'on-accent', 'font-size', ...Object.keys(geometryLimits), ...ownedTiming]) {
+    style.removeProperty('--iseo-' + key);
+  }
+  if (config.accent !== undefined) {
+    put('accent', config.accent);
+    put('on-accent', onColor(config.accent));
+  }
+  if (config.fontSize !== undefined) put('font-size', config.fontSize + 'px');
+  for (const [key, value] of Object.entries(config.geometry)) put(key, value + 'px');
+  const { motion } = config;
+  const base = motion.base ?? 150;
+  const effective = {
+    base,
+    press: motion.press ?? base,
+    indicator: motion.indicator ?? Math.round(base * 220 / 150),
+    overlay: motion.overlay ?? Math.round(base * 200 / 150),
+    navigation: motion.navigation ?? 280,
+  };
+  for (const [key, value] of Object.entries(effective)) put(key, (base === 0 ? 0 : value) + 'ms');
+  for (const key of ['reveal', 'fade']) {
+    if (motion[key] !== undefined) put(key, motion[key] + 'ms');
+  }
+  if (base === 0) {
+    put('scale', 1);
+    for (const key of ['button-transition', 'switch-transition', 'thumb-transition']) put(key, 'none');
+  } else if (motion.scale !== undefined) put('scale', motion.scale);
+  if (motion.curve !== undefined) put('easing', curves[motion.curve]);
+  return config;
+}
+
+function validateComponentOverrides(input = {}) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(overrideLimits)))
+    .map(([key, value]) => [key, integer(value, overrideLimits[key], 'component override ' + key)]));
+}
+
+function applyComponentOverrides(scope, input) {
+  const style = styleEnvironment(scope);
+  const override = validateComponentOverrides(input);
+  for (const key of Object.keys(overrideLimits)) style.removeProperty('--iseo-' + key);
+  for (const [key, value] of Object.entries(override)) style.setProperty('--iseo-' + key, value + 'px');
+  return override;
+}
+
+return { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides };
+})();
+
+const { mountTabs } = (() => {
+const tabListOwners = new WeakSet();
+function mountTabs(root) {
+  if (!root?.matches?.('[data-iseo-tabs]') || tabListOwners.has(root)) throw new Error('Expected an unmounted Iseo tabs root');
+  const list = root.querySelector('[role="tablist"]');
+  const tabs = list ? [...list.querySelectorAll('[role="tab"]')].filter(tab => tab.closest('[role="tablist"]') === list) : [];
+  if (!list || !tabs.length) throw new Error('Expected a tablist');
+  const panels = new Map();
+  for (const tab of tabs) {
+    const id = tab.getAttribute('aria-controls');
+    const panel = id ? root.ownerDocument.getElementById(id) : null;
+    if (!id || !panel || panel.getAttribute('role') !== 'tabpanel' || panel.getAttribute('aria-labelledby') !== tab.id) throw new Error('Invalid tab relationship');
+    panels.set(tab, panel);
+  }
+  let disposed = false;
+  const selected = () => tabs.find(tab => tab.getAttribute('aria-selected') === 'true' && !tab.disabled) || tabs[0];
+  function select(id) {
+    if (disposed) return false;
+    const target = tabs.find(tab => tab.id === id);
+    if (!target || target.disabled) return false;
+    for (const tab of tabs) {
+      const active = tab === target;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels.get(tab).hidden = !active;
+    }
+    return true;
+  }
+  function onClick(event) {
+    const tab = event.target.closest?.('[role="tab"]');
+    if (tab && tabs.includes(tab) && select(tab.id)) tab.focus();
+  }
+  function onKey(event) {
+    const tab = event.target.closest?.('[role="tab"]');
+    if (!tab || !tabs.includes(tab)) return;
+    const vertical = list.getAttribute('aria-orientation') === 'vertical';
+    const rtl = root.dir === 'rtl' || root.closest('[dir="rtl"]');
+    const enabled = tabs.filter(item => !item.disabled);
+    const index = enabled.indexOf(tab);
+    if (index < 0) return;
+    let next = index;
+    if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = enabled.length - 1;
+    else if ((vertical && event.key === 'ArrowDown') || (!vertical && ((event.key === 'ArrowRight' && !rtl) || (event.key === 'ArrowLeft' && rtl)))) next = (index + 1) % enabled.length;
+    else if ((vertical && event.key === 'ArrowUp') || (!vertical && ((event.key === 'ArrowLeft' && !rtl) || (event.key === 'ArrowRight' && rtl)))) next = (index - 1 + enabled.length) % enabled.length;
+    else return;
+    event.preventDefault();
+    for (const item of tabs) item.tabIndex = item === enabled[next] ? 0 : -1;
+    enabled[next].focus();
+  }
+  tabs.forEach(tab => tab.addEventListener('click', onClick));
+  list.addEventListener('keydown', onKey);
+  tabListOwners.add(root);
+  select(selected().id);
+  return {
+    select,
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      tabs.forEach(tab => tab.removeEventListener('click', onClick));
+      list.removeEventListener('keydown', onKey);
+      tabListOwners.delete(root);
+    },
+  };
+}
+
+return { mountTabs };
+})();
+
+// Explicit mounts; no document listeners while closed. Native dialog is required for modality.
+const mounts=new WeakSet();
+const popoverTriggers=new WeakSet();
+// The most recently opened owner handles focusless Escape (e.g. WebKit pointer input).
+// Keep only open owners, scoped by document; no permanent document listeners.
+const openPopoverOwners=new WeakMap();
+function addPopoverOwner(doc,panel){let owners=openPopoverOwners.get(doc);if(!owners){owners=new Set();openPopoverOwners.set(doc,owners)}owners.add(panel);}
+function removePopoverOwner(doc,panel){const owners=openPopoverOwners.get(doc);if(!owners)return;owners.delete(panel);if(!owners.size)openPopoverOwners.delete(doc);}
+function ownsFocuslessEscape(doc,panel,trigger){const focused=doc.activeElement;if(focused!==doc.body&&focused!==doc.documentElement&&focused!==null)return false;const owners=openPopoverOwners.get(doc);if(!owners||[...owners].pop()!==panel)return false;
+ // Do not steal Escape from an unrelated open dialog, even when focus is BODY.
+ // Conservative on engines without :modal: treat open dialogs as potential modals.
+ let dialogs;try{dialogs=doc.querySelectorAll('dialog:modal')}catch{dialogs=doc.querySelectorAll('dialog[open]')}
+ return [...dialogs].every(d=>d.contains(panel)&&d.contains(trigger));
+}
+function own(el,fn){if(!el?.closest?.('[data-iseo]')||mounts.has(el))throw Error('Invalid or mounted overlay');mounts.add(el);return ()=>{mounts.delete(el);fn()};}
+// Motion is opt-in to preserve the synchronous default close contract.
+function mountDialog(dialog,{motion=false}={}){
+ if(dialog?.tagName!=='DIALOG'||typeof dialog.showModal!=='function')throw Error('Native modal dialog unavailable');
+ if(!dialog.hasAttribute('aria-label')&&!dialog.hasAttribute('aria-labelledby'))throw Error('Dialog needs an accessible name');
+ if(dialog.open)throw Error('Mount a closed dialog');
+ const life=new AbortController(),win=dialog.ownerDocument.defaultView,media=win.matchMedia('(prefers-reduced-motion: reduce)');let disposed=false,returnTo=null,animation=null,closing=false,pendingValue='';
+ const release=own(dialog,()=>life.abort());
+ function restore(){const t=returnTo;returnTo=null;if(t?.isConnected)t.focus({preventScroll:true});}
+ function cancel(){const a=animation;animation=null;a?.cancel();}
+ function finishClose(value){cancel();closing=false;if(dialog.open)dialog.close(String(value));restore();}
+ function timing(){const c=win.getComputedStyle(dialog),v=c.getPropertyValue('--iseo-overlay').trim();return {duration:motion&&!media.matches&&parseFloat(c.getPropertyValue('--iseo-base'))!==0&&/^\d+(\.\d+)?ms$/.test(v)&&typeof dialog.animate==='function'?Math.min(800,parseFloat(v)):0,easing:c.getPropertyValue('--iseo-easing').trim()||'ease'};}
+ function hiddenFrame(){const sheet=dialog.classList.contains('iseo-sheet');return {opacity:0,transform:sheet?(win.innerWidth<=600?'translateY(24px)':'translateX(24px)'):'translateY(6px) scale(.98)'};}
+ function run(exit,from){const t=timing();cancel();if(!t.duration){if(exit)finishClose(pendingValue);return;}let a;try{a=dialog.animate([from,exit?hiddenFrame():{opacity:1,transform:'none'}],{...t,fill:'both'})}catch{if(exit)finishClose(pendingValue);return;}animation=a;a.finished.then(()=>{if(animation!==a)return;if(exit)finishClose(pendingValue);else cancel()}).catch(()=>{});}
+ function current(){const c=win.getComputedStyle(dialog);return {opacity:c.opacity,transform:c.transform};}
+ function close(value=''){if(disposed||!dialog.open||closing)return false;pendingValue=value;closing=true;run(true,current());return true;}
+ function onReduced(){if(media.matches)settleMotion();}
+ function settleMotion(){if(closing)finishClose(pendingValue);else cancel();}
+ if(motion){media.addEventListener?.('change',onReduced);dialog.addEventListener('cancel',e=>{e.preventDefault();close()},{signal:life.signal});}
+ dialog.addEventListener('close',()=>{if(!dialog.open){closing=false;cancel();restore()}},{signal:life.signal});
+ dialog.addEventListener('click',e=>{if(e.target.closest('[data-iseo-close]')?.closest('dialog')===dialog)close()},{signal:life.signal});
+ return {open(trigger=dialog.ownerDocument.activeElement){if(disposed)return false;if(dialog.open){if(!closing)return false;const from=current();closing=false;run(false,from);return true;}returnTo=trigger;dialog.returnValue='';try{dialog.showModal()}catch(e){returnTo=null;throw e}if(motion)run(false,hiddenFrame());return true;},close,settleMotion,dispose(){if(disposed)return;disposed=true;finishClose(closing?pendingValue:'');media.removeEventListener?.('change',onReduced);release()}};
+}
+// Popover and menu share positioning; top layer when available, fixed fallback otherwise.
+// Consumer must avoid transformed/clipping ancestors on fallback.
+function mountPopover(trigger,panel,{menu=false,forceFallback=false,motion=false}={}){
+ if(!trigger?.matches('button')||popoverTriggers.has(trigger)||!panel?.id||trigger.ownerDocument.getElementById(panel.id)!==panel||trigger.closest('[data-iseo]')!==panel.closest('[data-iseo]')||panel.contains(trigger))throw Error('Invalid popover relationship');
+ if(menu&&panel.getAttribute('role')!=='menu')throw Error('Menu requires role=menu');
+ const doc=panel.ownerDocument,win=doc.defaultView,life=new AbortController(),media=win.matchMedia('(prefers-reduced-motion: reduce)');let active=null,raf=0,disposed=false,opened=false,closing=false,animation=null,search='',searchAt=0;
+ const release=own(panel,()=>{life.abort();popoverTriggers.delete(trigger)});popoverTriggers.add(trigger);const native=!forceFallback&&typeof panel.showPopover==='function';
+ if(native)panel.setAttribute('popover','manual');else panel.removeAttribute('popover');panel.hidden=true;
+ trigger.setAttribute('aria-controls',panel.id);trigger.setAttribute('aria-expanded','false');if(menu)trigger.setAttribute('aria-haspopup','menu');
+ const items=()=>[...panel.querySelectorAll('[role=menuitem]')].filter(x=>!x.disabled&&x.getAttribute('aria-disabled')!=='true'&&!x.closest('[hidden]'));
+ if(menu)panel.querySelectorAll('[role=menuitem]').forEach(x=>x.tabIndex=-1);
+ function position(){raf=0;if(!opened)return;const a=trigger.getBoundingClientRect(),width=panel.offsetWidth,height=panel.offsetHeight,pad=8,gap=6,w=win.innerWidth,h=win.innerHeight;const rtl=win.getComputedStyle(trigger).direction==='rtl';const below=a.bottom+gap+height<=h-pad||a.top-gap-height<pad;panel.style.left=Math.max(pad,Math.min(rtl?a.right-width:a.left,w-pad-width))+'px';panel.style.top=Math.max(pad,Math.min(below?a.bottom+gap:a.top-gap-height,h-pad-height))+'px';panel.dataset.iseoSide=below?'bottom':'top';}
+ function schedule(){if(opened&&!raf)raf=win.requestAnimationFrame(position)}
+ function stopActive(){active?.abort();active=null;if(raf){win.cancelAnimationFrame(raf);raf=0;}}
+ function cancel(){const a=animation;animation=null;a?.cancel();}
+ function finishClose(){cancel();closing=false;if(native&&panel.matches(':popover-open'))panel.hidePopover();panel.hidden=true;if(motion&&'inert' in panel)panel.inert=false;panel.removeAttribute('data-iseo-exiting');}
+ function timing(){const c=win.getComputedStyle(panel),v=c.getPropertyValue('--iseo-overlay').trim();return {duration:motion&&!media.matches&&'inert' in panel&&parseFloat(c.getPropertyValue('--iseo-base'))!==0&&/^\d+(\.\d+)?ms$/.test(v)&&typeof panel.animate==='function'?Math.min(800,parseFloat(v)):0,easing:c.getPropertyValue('--iseo-easing').trim()||'ease'};}
+ function hiddenFrame(){return {opacity:0,transform:panel.dataset.iseoSide==='top'?'translateY(4px)':'translateY(-4px)'};}
+ function current(){const c=win.getComputedStyle(panel);return {opacity:c.opacity,transform:c.transform};}
+ function run(exit,from){const t=timing();cancel();if(!t.duration){if(exit)finishClose();return;}let a;try{a=panel.animate([from,exit?hiddenFrame():{opacity:1,transform:'none'}],{...t,fill:'both'})}catch{if(exit)finishClose();return;}animation=a;a.finished.then(()=>{if(animation!==a)return;if(exit)finishClose();else cancel()}).catch(()=>{});}
+ function settleMotion(){if(closing)finishClose();else cancel();}
+ function onReduced(){if(media.matches)settleMotion();}
+ if(motion)media.addEventListener?.('change',onReduced);
+ function close({restore=false}={}){if(!opened)return false;const from=motion?current():null;opened=false;removePopoverOwner(doc,panel);stopActive();trigger.setAttribute('aria-expanded','false');if((restore||(motion&&panel.contains(doc.activeElement)))&&trigger.isConnected)trigger.focus({preventScroll:true});closing=true;if(motion&&'inert' in panel){panel.inert=true;panel.setAttribute('data-iseo-exiting','');}run(true,from);return true;}
+ function open(last=false){if(disposed||opened||trigger.disabled)return false;const reversing=closing,from=reversing?current():null;closing=false;opened=true;search='';searchAt=0;panel.hidden=false;if(motion&&'inert' in panel)panel.inert=false;panel.removeAttribute('data-iseo-exiting');if(native&&!panel.matches(':popover-open')){try{panel.showPopover()}catch(e){opened=false;finishClose();throw e}}trigger.setAttribute('aria-expanded','true');addPopoverOwner(doc,panel);position();active=new AbortController();const opt={signal:active.signal};doc.addEventListener('pointerdown',e=>{if(!panel.contains(e.target)&&!trigger.contains(e.target))close()},{...opt,capture:true});doc.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&!e.isComposing&&(panel.contains(doc.activeElement)||doc.activeElement===trigger||ownsFocuslessEscape(doc,panel,trigger))){e.preventDefault();close({restore:true})}},opt);doc.addEventListener('focusin',e=>{if(!panel.contains(e.target)&&!trigger.contains(e.target))close()},opt);win.addEventListener('resize',schedule,opt);doc.addEventListener('scroll',schedule,{...opt,capture:true,passive:true});if(motion)run(false,from||hiddenFrame());if(menu){const list=items();(last?list[list.length-1]:list[0])?.focus({preventScroll:true})}return true;}
+ trigger.addEventListener('click',()=>opened?close({restore:true}):open(),{signal:life.signal});
+ if(menu){trigger.addEventListener('keydown',e=>{if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();open(e.key==='ArrowUp')}},{signal:life.signal});panel.addEventListener('keydown',e=>{if(!opened)return;const list=items(),i=list.indexOf(doc.activeElement);if(e.key==='Tab'){close({restore:true});return}if(!list.length)return;let n;if(e.key==='Home')n=0;else if(e.key==='End')n=list.length-1;else if(e.key==='ArrowDown')n=(i+1)%list.length;else if(e.key==='ArrowUp')n=i<0?list.length-1:(i-1+list.length)%list.length;else if(e.key.length===1&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.isComposing&&e.key!==' '){const now=win.performance.now(),key=e.key.toLocaleLowerCase();search=now-searchAt>500?key:search+key;searchAt=now;const q=[...search].every(c=>c===key)?key:search;const ordered=list.slice(i+1).concat(list.slice(0,i+1));const match=ordered.find(x=>(x.getAttribute('aria-label')||x.textContent||'').trim().toLocaleLowerCase().startsWith(q));if(match){e.preventDefault();match.focus({preventScroll:true})}return}else return;e.preventDefault();list[n]?.focus({preventScroll:true})},{signal:life.signal});panel.addEventListener('click',e=>{const item=e.target.closest('[role=menuitem]');if(item&&items().includes(item))close({restore:true})},{signal:life.signal});}
+ if(native)panel.addEventListener('toggle',()=>{if(!panel.matches(':popover-open')){if(opened)close();if(closing)finishClose()}},{signal:life.signal});
+ return {open,close,settleMotion,dispose(){if(disposed)return;disposed=true;close({restore:panel.contains(doc.activeElement)});finishClose();stopActive();media.removeEventListener?.('change',onReduced);release()}};
+}
+// Non-interactive tooltip. Description is author-supplied and must not contain controls.
+function mountTooltip(trigger,tip){
+ if(!tip?.id||tip.ownerDocument.getElementById(tip.id)!==tip||trigger?.ownerDocument!==tip.ownerDocument||tip.getAttribute('role')!=='tooltip'||!trigger?.closest('[data-iseo]')||trigger.closest('[data-iseo]')!==tip.closest('[data-iseo]')||tip.querySelector('button,a,input,select,textarea,[tabindex]'))throw Error('Invalid tooltip');
+ const life=new AbortController();const release=own(tip,()=>life.abort());let hovered=false,focused=false,tipHover=false,dismissed=false,timer=0,active=null,disposed=false;
+ const doc=tip.ownerDocument,win=doc.defaultView;const old=trigger.getAttribute('aria-describedby'),originalIds=(old||'').split(/\s+/).filter(Boolean),ownedId=tip.id,added=!originalIds.includes(ownedId);trigger.setAttribute('aria-describedby',[...new Set(originalIds.concat(ownedId))].join(' '));tip.hidden=true;
+ function hide(){clearTimeout(timer);timer=0;tip.hidden=true;active?.abort();active=null;}
+ function show(){clearTimeout(timer);if(dismissed||!tip.hidden)return;tip.hidden=false;active=new AbortController();doc.addEventListener('keydown',e=>{if(e.key==='Escape'){dismissed=true;hide()}},{signal:active.signal});}
+ function update(){if(hovered||focused||tipHover){if(!dismissed)show()}else{dismissed=false;clearTimeout(timer);timer=setTimeout(hide,100)}}
+ const on=(el,type,fn)=>el.addEventListener(type,fn,{signal:life.signal});on(trigger,'pointerenter',()=>{hovered=true;update()});on(trigger,'pointerleave',()=>{hovered=false;update()});on(trigger,'focus',()=>{focused=true;update()});on(trigger,'blur',()=>{focused=false;update()});on(tip,'pointerenter',()=>{tipHover=true;update()});on(tip,'pointerleave',()=>{tipHover=false;update()});
+ return {dispose(){if(disposed)return;disposed=true;hide();release();if(added){const ids=(trigger.getAttribute('aria-describedby')||'').split(/\s+/).filter(x=>x&&x!==ownedId);if(ids.length)trigger.setAttribute('aria-describedby',ids.join(' '));else trigger.removeAttribute('aria-describedby')}}};
+}
+
+const { createToast } = (() => {
+const regions = new WeakSet();
+function createToast(region) {
+  if (!region?.closest?.('[data-iseo]') || region.getAttribute?.('role') !== 'status' || regions.has(region)) throw new Error('Expected an Iseo status region');
+  regions.add(region);
+  let disposed = false;
+  return {
+    show(message) {
+      if (disposed) return false;
+      region.textContent = String(message);
+      return true;
+    },
+    clear() {
+      if (!disposed) region.textContent = '';
+    },
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      region.textContent = '';
+      regions.delete(region);
+    },
+  };
+}
+
+return { createToast };
+})();
+
+const { transitionTheme } = (() => {
+const running = new WeakMap();
+const themes = new Set(['light', 'dark', 'system']);
+const modes = new Set(['reveal', 'fade', 'instant']);
+function duration(value, fallback) { const s = String(value || '').trim(); const n = s.endsWith('ms') ? Number.parseFloat(s) : 0; return Number.isFinite(n) ? Math.min(800, Math.max(0, n)) : fallback; }
+function transitionTheme(scope, theme, { mode = scope?.dataset.iseoThemeMotion || 'reveal', origin } = {}) {
+  if (!scope?.hasAttribute?.('data-iseo') || !themes.has(theme) || !modes.has(mode)) throw Error('Invalid theme transition');
+  const doc = scope.ownerDocument, win = doc.defaultView;
+  if (scope !== doc.documentElement) { scope.dataset.iseoTheme = theme; return Promise.resolve(); }
+  const old = running.get(doc);
+  if (old) { old.skipTransition(); running.delete(doc); scope.removeAttribute('data-iseo-transition'); }
+  const apply = () => { scope.dataset.iseoTheme = theme; };
+  const style = win.getComputedStyle(scope), raw = style.getPropertyValue(`--iseo-${mode === 'fade' ? 'fade' : 'reveal'}`);
+  const ms = duration(raw, mode === 'fade' ? 180 : 320);
+  if (mode === 'instant' || !ms || Number.parseFloat(style.getPropertyValue('--iseo-base')) === 0 || win.matchMedia?.('(prefers-reduced-motion: reduce)').matches || typeof doc.startViewTransition !== 'function') { apply(); return Promise.resolve(); }
+  const box = origin?.getBoundingClientRect?.();
+  const x = box ? box.left + box.width / 2 : win.innerWidth / 2, y = box ? box.top + box.height / 2 : win.innerHeight / 2;
+  const radius = Math.hypot(Math.max(x, win.innerWidth - x), Math.max(y, win.innerHeight - y));
+  let transition;
+  scope.setAttribute('data-iseo-transition', '');
+  try {
+    transition = doc.startViewTransition(() => { if (running.get(doc) === transition) apply(); });
+    running.set(doc, transition);
+  } catch { scope.removeAttribute('data-iseo-transition'); apply(); return Promise.resolve(); }
+  const media = win.matchMedia?.('(prefers-reduced-motion: reduce)');
+  const onReduced = () => { if (media?.matches && running.get(doc) === transition) transition.skipTransition(); };
+  media?.addEventListener?.('change', onReduced);
+  Promise.resolve(transition.ready).then(() => {
+    if (running.get(doc) !== transition) return;
+    try {
+      const frames = mode === 'fade' ? [{ opacity: 0 }, { opacity: 1 }] : [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(${radius}px at ${x}px ${y}px)` }];
+      scope.animate(frames, { duration: ms, easing: style.getPropertyValue('--iseo-easing').trim() || 'ease', pseudoElement: '::view-transition-new(root)' });
+    } catch { transition.skipTransition(); }
+  }).catch(() => {});
+  return Promise.resolve(transition.finished).catch(() => {}).then(() => { media?.removeEventListener?.('change', onReduced); if (running.get(doc) === transition) { running.delete(doc); scope.removeAttribute('data-iseo-transition'); } });
+}
+
+return { transitionTheme };
+})();
+
+const { animateNavigation, mountIndicator, mountTabIndicator } = (() => {
+const active = new WeakMap();
+function milliseconds(value) {
+  const text = String(value || '').trim();
+  if (text.endsWith('ms')) return Number.parseFloat(text);
+  if (text.endsWith('s')) return Number.parseFloat(text) * 1000;
+  return Number.parseFloat(text) || 0;
+}
+function animateNavigation(view, direction = 'forward') {
+  if (!view?.closest?.('[data-iseo]') || !['forward', 'back'].includes(direction)) throw Error('Invalid navigation view');
+  active.get(view)?.cancel();
+  const reduced = view.ownerDocument?.defaultView?.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const style = view.ownerDocument.defaultView.getComputedStyle(view);
+  const duration = reduced ? 0 : milliseconds(style.getPropertyValue('--iseo-navigation') || style.getPropertyValue('--iseo-base'));
+  const easing = style.getPropertyValue('--iseo-easing').trim() || 'linear';
+  const rtl = view.closest('[dir="rtl"]') || view.ownerDocument.documentElement.dir === 'rtl';
+  const forwardSign = rtl ? -1 : 1;
+  const sign = direction === 'forward' ? forwardSign : -forwardSign;
+  let animation;
+  let resolve;
+  const finished = new Promise(done => { resolve = done; });
+  const handle = {
+    finished,
+    cancel() {
+      animation?.cancel();
+      if (active.get(view) === handle) active.delete(view);
+      resolve();
+    },
+  };
+  active.set(view, handle);
+  if (!duration || typeof view.animate !== 'function') {
+    resolve();
+    active.delete(view);
+    return handle;
+  }
+  try {
+    animation = view.animate(
+      [{ transform: 'translateX(' + (16 * sign) + 'px)', opacity: 0.45 }, { transform: 'none', opacity: 1 }],
+      { duration, easing },
+    );
+    animation.finished.then(() => { if (active.get(view) === handle) active.delete(view); animation = null; resolve(); }, () => resolve());
+  } catch {
+    resolve();
+    active.delete(view);
+  }
+  return handle;
+}
+
+const indicators = new WeakSet();
+function motionTiming(el) {
+  const w = el.ownerDocument.defaultView;
+  const style = w.getComputedStyle(el);
+  if (w.matchMedia?.('(prefers-reduced-motion: reduce)').matches || milliseconds(style.getPropertyValue('--iseo-base')) === 0) return { duration: 0, easing: 'linear' };
+  const raw = style.getPropertyValue('--iseo-indicator').trim();
+  return { duration: Math.min(800, Math.max(0, milliseconds(raw))), easing: style.getPropertyValue('--iseo-easing').trim() || 'ease' };
+}
+function mountIndicator(root) {
+  if (!root?.matches?.('.iseo-segmented') || !root.closest('[data-iseo]') || indicators.has(root)) throw Error('Expected an unmounted Iseo segmented control');
+  const doc = root.ownerDocument, w = doc.defaultView, life = new AbortController();
+  const labels = [...root.querySelectorAll(':scope > .iseo-segment')];
+  const inputs = labels.map(label => label.querySelector('input[type=radio]'));
+  if (!inputs.length || inputs.some(input => !input?.name || input.name !== inputs[0].name || input.form !== inputs[0].form)) throw Error('Expected same-name native radios');
+  const indicator = doc.createElement('span');
+  indicator.className = 'iseo-indicator'; indicator.setAttribute('aria-hidden', 'true'); root.prepend(indicator);
+  root.dataset.iseoIndicator = ''; indicators.add(root);
+  let disposed = false, raf = 0, animation = null;
+  const refreshInternal = (animate = false) => {
+    if (disposed) return false;
+    const target = labels[inputs.findIndex(input => input.checked)];
+    if (!target || !root.getClientRects().length) { animation?.cancel(); indicator.hidden = true; return false; }
+    const previous = indicator.hidden ? null : indicator.getBoundingClientRect();
+    animation?.cancel(); indicator.hidden = false;
+    const a = root.getBoundingClientRect(), b = target.getBoundingClientRect();
+    Object.assign(indicator.style, { left: `${b.left - a.left - root.clientLeft}px`, top: `${b.top - a.top - root.clientTop}px`, width: `${b.width}px`, height: `${b.height}px` });
+    const timing = motionTiming(root);
+    if (animate && previous && timing.duration && typeof indicator.animate === 'function') {
+      try { const dx = previous.left - b.left, dy = previous.top - b.top; animation = indicator.animate([{ transform: `translate(${dx}px,${dy}px) scale(${previous.width / b.width || 1},${previous.height / b.height || 1})` }, { transform: 'none' }], timing); } catch { animation = null; }
+    }
+    return true;
+  };
+  const schedule = () => { if (!raf) raf = w.requestAnimationFrame(() => { raf = 0; refreshInternal(false); }); };
+  const media = w.matchMedia?.('(prefers-reduced-motion: reduce)');
+  const reduced = () => { if (media?.matches) animation?.cancel(); };
+  media?.addEventListener?.('change', reduced);
+  root.addEventListener('change', () => refreshInternal(true), { signal: life.signal });
+  inputs[0].form?.addEventListener('reset', schedule, { signal: life.signal });
+  w.addEventListener('resize', schedule, { signal: life.signal });
+  const resize = typeof w.ResizeObserver === 'function' ? new w.ResizeObserver(schedule) : null;
+  resize?.observe(root); labels.forEach(label => resize?.observe(label)); refreshInternal();
+  return { refresh() { return refreshInternal(false); }, dispose() { if (disposed) return; disposed = true; life.abort(); media?.removeEventListener?.('change', reduced); resize?.disconnect(); if (raf) w.cancelAnimationFrame(raf); animation?.cancel(); indicator.remove(); delete root.dataset.iseoIndicator; indicators.delete(root); } };
+}
+
+const tabIndicators = new WeakSet();
+function mountTabIndicator(root) {
+  if (!root?.matches?.('[data-iseo-tabs]') || !root.closest('[data-iseo]') || tabIndicators.has(root)) throw Error('Expected an unmounted tabs indicator root');
+  const list = root.querySelector('[role=tablist]');
+  if (!list || list.closest('[data-iseo-tabs]') !== root || !list.classList.contains('iseo-tablist')) throw Error('Expected iseo-tablist');
+  const tabs = [...list.querySelectorAll('button[role=tab]')].filter(tab => tab.closest('[role=tablist]') === list);
+  if (!tabs.length || tabs.some(tab => !tab.classList.contains('iseo-tab'))) throw Error('Expected static iseo-tab buttons');
+  const doc = root.ownerDocument, w = doc.defaultView, life = new AbortController(), line = doc.createElement('span');
+  line.className = 'iseo-tab-indicator'; line.setAttribute('aria-hidden', 'true'); line.hidden = true; list.append(line); tabIndicators.add(root);
+  let disposed = false, raf = 0, animation = null, lastGeometry = '';
+  const refreshInternal = (animate = false, force = false) => {
+    if (disposed) return false;
+    const target = tabs.find(tab => tab.getAttribute('aria-selected') === 'true');
+    if (!target || !target.getClientRects().length) { animation?.cancel(); line.hidden = true; lastGeometry = ''; delete list.dataset.iseoTabIndicator; return false; }
+    const a = list.getBoundingClientRect(), b = target.getBoundingClientRect(), x = b.left - a.left - list.clientLeft + list.scrollLeft, y = b.bottom - a.top - list.clientTop + list.scrollTop - 2, geometry = [x, y, b.width].join(',');
+    if (!force && geometry === lastGeometry) return true;
+    lastGeometry = geometry; const previous = line.hidden ? null : line.getBoundingClientRect(); animation?.cancel(); line.hidden = false; list.dataset.iseoTabIndicator = '';
+    Object.assign(line.style, { left: `${x}px`, top: `${y}px`, width: `${b.width}px` });
+    const timing = motionTiming(root);
+    if (animate && previous && b.width && timing.duration && typeof line.animate === 'function') { try { const next = line.getBoundingClientRect(); animation = line.animate([{ transform: `translate(${previous.left - next.left}px,${previous.top - next.top}px) scaleX(${previous.width / next.width})` }, { transform: 'none' }], timing); } catch { animation = null; } }
+    return true;
+  };
+  const schedule = () => { if (!raf) raf = w.requestAnimationFrame(() => { raf = 0; refreshInternal(false); }); };
+  const observer = new w.MutationObserver(() => refreshInternal(true)); tabs.forEach(tab => observer.observe(tab, { attributes: true, attributeFilter: ['aria-selected'] }));
+  const resize = typeof w.ResizeObserver === 'function' ? new w.ResizeObserver(schedule) : null; resize?.observe(list); tabs.forEach(tab => resize?.observe(tab)); w.addEventListener('resize', schedule, { signal: life.signal });
+  const media = w.matchMedia?.('(prefers-reduced-motion: reduce)'); const reduced = () => { if (media?.matches) animation?.cancel(); }; media?.addEventListener?.('change', reduced); refreshInternal();
+  return { refresh() { return refreshInternal(false, true); }, dispose() { if (disposed) return; disposed = true; life.abort(); observer.disconnect(); resize?.disconnect(); media?.removeEventListener?.('change', reduced); if (raf) w.cancelAnimationFrame(raf); animation?.cancel(); line.remove(); delete list.dataset.iseoTabIndicator; tabIndicators.delete(root); } };
+}
+
+return { animateNavigation, mountIndicator, mountTabIndicator };
+})();
+
+const $=id=>document.getElementById(id);window.dialogApi=mountDialog($('dlg'),{motion:true});window.sheetApi=mountDialog($('sheet'),{motion:true});$('popBtn').addEventListener('click',()=>{if($('popBtn').getAttribute('aria-expanded')!=='true')$('popBtn').focus({preventScroll:true})},{capture:true});window.popApi=mountPopover($('popBtn'),$('pop'),{motion:true});window.menuApi=mountPopover($('menuBtn'),$('menu'),{menu:true,motion:true});window.tipApi=mountTooltip($('tipBtn'),$('tip'));window.toastApi=createToast($('toast'));$('popoverMotion').onchange=()=>{flush();updateOverlay(true)};$('dialogBtn').onclick=()=>dialogApi.open($('dialogBtn'));$('sheetBtn').onclick=()=>sheetApi.open($('sheetBtn'));$('toastBtn').onclick=()=>toastApi.show('Preferences saved.');$('clearBtn').onclick=()=>toastApi.clear();
+
+const scope=document.documentElement;let cfg=validate({schema:2,theme:document.documentElement.dataset.theme==='dark'?'dark':'light',accent:document.documentElement.dataset.theme==='dark'?'#7492ff':'#3459d4'}),detail=false,navAnim,lastBase=150;const indicatorApi=mountIndicator($('period')),tabsApi=mountTabs($('studioTabs')),tabIndicatorApi=mountTabIndicator($('studioTabs'));
+const writeValue=(el,value)=>{const next=String(value);if(el.value!==next)el.value=next};
+const writeText=(el,value)=>{if(el.textContent===value)return;const node=el.firstChild;if(node?.nodeType===3&&el.childNodes.length===1)node.data=value;else el.textContent=value};
+const writeChecked=(el,value)=>{if(el.checked!==value)el.checked=value};
+const reduceMedia=matchMedia('(prefers-reduced-motion: reduce)'),forcedMedia=matchMedia('(forced-colors: active)'),transparencyMedia=matchMedia('(prefers-reduced-transparency: reduce)');
+function updateOverlay(settle=false){const enabled=$('popoverMotion').checked,ms=cfg.motion.base===0?0:cfg.motion.overlay??Math.round((cfg.motion.base??150)*200/150),active=enabled&&!reduceMedia.matches&&ms>0;
+ const section=$('studio40-section-1'),status=$('studioOverlayStatus');const state=active?'on':'off';if(section.dataset.studioOverlay!==state)section.dataset.studioOverlay=state;
+ if(!active&&settle)for(const handle of [dialogApi,sheetApi,popApi,menuApi])handle.settleMotion();
+ if(status.dataset.active!==String(active))status.dataset.active=String(active);writeText(status,!enabled?"已关闭 · 即时":reduceMedia.matches?"系统减少动效 · 即时":!ms?"时长为 0 · 即时":"已开启 · "+ms+' ms');}
+function updateMaterial(){const enabled=$('frosted').checked,supported=(CSS.supports('backdrop-filter','blur(1px)')||CSS.supports('-webkit-backdrop-filter','blur(1px)'))&&CSS.supports('background','color-mix(in srgb,white,transparent)'),active=enabled&&supported&&!forcedMedia.matches&&!transparencyMedia.matches;
+ const surface=$('surface'),status=$('studioMaterialStatus');const state=active?'frosted':'solid';if(surface.dataset.iseoMaterial!==state)surface.dataset.iseoMaterial=state;
+ if(status.dataset.active!==String(active))status.dataset.active=String(active);writeText(status,!enabled?"纯色 · 已关闭":active?"磨砂 · 已开启":"纯色 · 系统或浏览器降级");}
+reduceMedia.addEventListener?.('change',()=>updateOverlay(true));forcedMedia.addEventListener?.('change',updateMaterial);transparencyMedia.addEventListener?.('change',updateMaterial);
+function syncControls(){const m=cfg.motion,g=cfg.geometry,p=defaults.presets[cfg.preset];writeValue($('preset'),cfg.preset);writeValue($('accent'),cfg.accent||defaults.semantic[(cfg.theme==='dark'||cfg.theme==='system'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'].accent);writeValue($('radius'),g.radius??p.radius);writeValue($('mode'),m.themeMode??'reveal');writeValue($('reveal'),m.reveal??320);writeValue($('fade'),m.fade??180);writeValue($('indicator'),m.indicator??Math.round((m.base??150)*220/150));writeValue($('navSpeed'),m.navigation??280);writeChecked($('motionOff'),m.base===0);for(const [id,k] of [['panelRadius','panel'],['height','height'],['spacing','space'],['padding','padding']])writeValue($(id),g[k]??p[k]);writeValue($('fontSize'),cfg.fontSize??14);writeValue($('baseSpeed'),m.base??150);writeValue($('pressSpeed'),m.press??m.base??150);writeValue($('overlaySpeed'),m.overlay??Math.round((m.base??150)*200/150));writeValue($('curve'),m.curve??'standard');writeValue($('pressScale'),String(m.scale??.98));for(const [id,unit] of [['panelRadius','px'],['height','px'],['spacing','px'],['padding','px'],['fontSize','px'],['baseSpeed','ms'],['pressSpeed','ms'],['overlaySpeed','ms']])writeText($(id+'Out'),$(id).value+unit);for(const id of ['radius','reveal','fade','indicator','navSpeed'])writeText($(id+'Out'),$(id).value+(id==='radius'?'px':'ms'));writeText($('themeBtn'),cfg.theme==='dark'?'浅色预览':'深色预览');}
+let renderFrame=0,geometryFrame=0;
+function refreshGeometry(){if(!geometryFrame)geometryFrame=requestAnimationFrame(()=>{geometryFrame=0;indicatorApi.refresh();tabIndicatorApi.refresh()})}
+function render(){renderFrame=0;const checked=cfg;if(scope.hasAttribute('data-iseo-transition'))transitionTheme(scope,checked.theme,{mode:'instant'});cfg=applyTheme(scope,checked);if(cfg.motion.base===0){navAnim?.cancel();}else lastBase=cfg.motion.base??150;syncControls();updateOverlay(true);refreshGeometry();}
+function flush(){if(renderFrame){cancelAnimationFrame(renderFrame);render();}}
+function apply(next){if(renderFrame){cancelAnimationFrame(renderFrame);renderFrame=0;}cfg=validate(next);render();}
+function set(path,value,defer=false){const next=JSON.parse(JSON.stringify(cfg));if(path.length===2)next[path[0]][path[1]]=value;else next[path[0]]=value;if(!defer){apply(next);return;}cfg=validate(next);if(cfg.motion.base>0)lastBase=cfg.motion.base??150;if(!renderFrame)renderFrame=requestAnimationFrame(render);}
+$('preset').onchange=()=>{const next=JSON.parse(JSON.stringify(cfg));next.preset=$('preset').value;next.geometry={};apply(next)};$('accent').oninput=()=>set(['accent'],$('accent').value,true);$('radius').oninput=()=>set(['geometry','radius'],+$('radius').value,true);$('mode').onchange=()=>set(['motion','themeMode'],$('mode').value);for(const [id,k] of [['reveal','reveal'],['fade','fade'],['indicator','indicator'],['navSpeed','navigation']])$(id).oninput=()=>set(['motion',k],+$(id).value,true);for(const [id,k] of [['panelRadius','panel'],['height','height'],['spacing','space'],['padding','padding']])$(id).oninput=()=>set(['geometry',k],+$(id).value,true);$('fontSize').oninput=()=>set(['fontSize'],+$('fontSize').value,true);for(const [id,k] of [['baseSpeed','base'],['pressSpeed','press'],['overlaySpeed','overlay']])$(id).oninput=()=>set(['motion',k],+$(id).value,true);$('curve').onchange=()=>set(['motion','curve'],$('curve').value);$('pressScale').onchange=()=>set(['motion','scale'],+$('pressScale').value);$('motionOff').onchange=()=>set(['motion','base'],$('motionOff').checked?0:lastBase);
+document.addEventListener('input',e=>{const el=e.target;if(el.matches?.('#custom input[type=range]')){const out=$(el.id+'Out');if(out)writeText(out,el.value+( ['radius','panelRadius','height','spacing','padding','fontSize'].includes(el.id)?'px':'ms'));}});
+for(const el of $('custom').querySelectorAll('input[type=range],input[type=color]'))el.addEventListener('change',flush);
+$('studio40-section-1').addEventListener('click',flush,{capture:true});
+$('themeBtn').onclick=()=>{flush();const target=(cfg.theme==='dark'||cfg.theme==='system'&&matchMedia('(prefers-color-scheme: dark)').matches)?'light':'dark';cfg={...cfg,theme:target};syncControls();return transitionTheme(scope,target,{origin:$('themeBtn')})};$('exportConfig').onclick=()=>{$('configText').value=JSON.stringify(cfg,null,2);$('configStatus').textContent='配置已导出。'};$('importConfig').onclick=()=>{try{let data=JSON.parse($('configText').value);apply(data.schema===1?migrateGallery(data):data);$('configStatus').textContent='配置已应用。'}catch(e){$('configStatus').textContent='配置无效：'+e.message}};$('resetConfig').onclick=()=>{apply({schema:2,theme:scope.dataset.iseoTheme,accent:scope.dataset.iseoTheme==='dark'?'#7492ff':'#3459d4'});$('configText').value='';$('configStatus').textContent='已恢复默认设置。'};
+$('navAction').onclick=()=>{detail=!detail;$('navAction').dataset.rc1Detail=String(detail);$('viewTitle').textContent=detail?'外观':'偏好设置';$('viewDesc').textContent=detail?'主题和显示设置。':'管理工作区。';$('navAction').textContent=detail?'返回':'外观设置';navAnim=animateNavigation($('navView'),detail?'forward':'back')};$('frosted').onchange=updateMaterial;apply(cfg);updateMaterial();window.studio={get config(){return cfg},indicatorApi,tabsApi,tabIndicatorApi};
+window.addEventListener('pagehide',()=>{flush();if(geometryFrame){cancelAnimationFrame(geometryFrame);geometryFrame=0;}});window.addEventListener('pageshow',e=>{if(e.persisted)refreshGeometry()});
+;(()=>{let lastSite=scope.dataset.theme;const sync=()=>{const next=scope.dataset.theme;if(!['light','dark'].includes(next)||next===lastSite)return;const prev=lastSite==='dark'?'#7492ff':'#3459d4';lastSite=next;const v=next==='dark'?'#7492ff':'#3459d4';apply({...cfg,theme:next,accent:!cfg.accent||cfg.accent===prev?v:cfg.accent})};new MutationObserver(sync).observe(scope,{attributes:true,attributeFilter:['data-theme']});sync()})();</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script><div class="adaptive53-layer site55-layer" data-iseo=""><dialog aria-labelledby="adaptive53-title" class="iseo-dialog iseo-sheet iseo-responsive-drawer" data-iseo-drawer-content-blur="" id="adaptive53-drawer"><div class="iseo-responsive-drawer-head"><h2 id="adaptive53-title">自定义外观</h2><button aria-label="关闭设置" autofocus="" class="iseo-adaptive-trigger" data-iseo-close="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="iseo-responsive-drawer-scroll iseo-adaptive-slot"></div></dialog></div><script src="../adaptive55.mjs" type="module"></script><script src="../range574.mjs" type="module"></script></body></html>

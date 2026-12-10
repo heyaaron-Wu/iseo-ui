@@ -1,0 +1,171 @@
+/* Final visual consumer layer. Scoped to site documentation, never Core demonstrations. */
+:root{--iseo-doc-mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--iseo-doc-surface:var(--orbit-surface,var(--surface));--iseo-doc-ink:var(--orbit-ink,var(--ink));--iseo-doc-muted:var(--orbit-muted,var(--muted));--iseo-doc-border:var(--orbit-line,var(--line));--iseo-doc-subtle:var(--orbit-subtle,var(--surface));--iseo-doc-focus:var(--orbit-focus,var(--green))}
+/* A compact code toolbar, with equal hit areas and intentionally unequal emphasis. */
+html[data-site-layout] .code-tools.iseo-doc-actions{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:4px 8px;padding:6px 10px;margin:0;min-width:0;border-block-end:1px solid var(--iseo-doc-border);background:var(--iseo-doc-surface);border-radius:8px 8px 0 0}
+html[data-site-layout] .iseo-doc-actions .docs46-code-label{flex:1 1 auto;min-width:0;color:var(--iseo-doc-muted);font:500 12px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:normal}
+html[data-site-layout] .iseo-doc-actions button[data-copy34]{font:500 13px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-block-size:32px;max-width:100%;padding:5px 10px;gap:6px;border-radius:6px;box-shadow:none;letter-spacing:normal;color:var(--iseo-doc-ink);border:1px solid transparent;background:transparent;transition:background-color 140ms ease,color 140ms ease,border-color 140ms ease;white-space:nowrap;cursor:pointer}
+html[data-site-layout] .iseo-doc-actions button[data-copy34]{background:var(--iseo-doc-subtle);border-color:var(--iseo-doc-border)}
+@media(hover:hover){html[data-site-layout] .iseo-doc-actions button[data-copy34]:not(:disabled):hover{background:var(--orbit-hover,var(--iseo-doc-subtle));color:var(--iseo-doc-ink);border-color:var(--iseo-doc-border)}}
+html[data-site-layout] .iseo-doc-actions button[data-copy34]:not(:disabled):active{background:var(--iseo-doc-border)}
+html[data-site-layout] .iseo-doc-actions button[data-copy34]:focus-visible{outline:2px solid var(--iseo-doc-focus);outline-offset:2px}
+html[data-site-layout] .iseo-doc-actions button:disabled{opacity:.55;cursor:not-allowed}
+html[data-site-layout] .iseo-doc-actions [role=status]{flex:1 0 100%;font-size:12px;line-height:1.55;color:var(--iseo-doc-muted);white-space:normal;overflow-wrap:break-word}
+html[data-site-layout] .iseo-doc-actions [role=status]:empty{position:absolute;inline-size:1px;block-size:1px;overflow:hidden;clip-path:inset(50%)}
+html[data-site-layout] pre.iseo-doc-source{box-sizing:border-box;max-width:100%;min-width:0;white-space:pre;overflow:auto;overflow-wrap:normal;word-break:normal;tab-size:2;font:13px/1.65 var(--iseo-doc-mono);padding:14px 16px;margin:0;border:0;border-radius:0 0 8px 8px;background:var(--iseo-doc-subtle);color:var(--iseo-doc-ink);scrollbar-gutter:auto}
+html[data-site-layout] pre.iseo-doc-source code{font:inherit;white-space:inherit;overflow-wrap:normal;word-break:normal;color:inherit}
+/* API groups: version once per package, stable anchors, clear hierarchy, no truncated names. */
+.iseo-api-reference .iseo-api-index{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 24px;padding:12px 0;border-block:1px solid var(--iseo-doc-border)}
+.iseo-api-reference .iseo-api-jump{display:inline-flex;min-height:36px;align-items:center;padding:4px 9px;font-size:13px;font-weight:500;text-decoration:none;color:var(--iseo-doc-ink);border:1px solid transparent;border-radius:6px;overflow-wrap:anywhere;max-width:100%}
+@media(hover:hover){.iseo-api-reference .iseo-api-jump:hover{background:var(--iseo-doc-subtle);border-color:var(--iseo-doc-border)}}
+.iseo-api-reference .iseo-api-jump:focus-visible{outline:2px solid var(--iseo-doc-focus);outline-offset:2px}
+.iseo-api-reference .iseo-api-groups{display:grid;gap:28px;min-width:0}
+.iseo-api-group{min-width:0;scroll-margin-top:96px}
+.iseo-api-group-head{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:6px 12px;margin:0 0 12px}
+.iseo-api-group-head h2{font-size:20px;font-weight:650;line-height:1.35;letter-spacing:normal;margin:0;overflow-wrap:anywhere}
+.iseo-api-group-head span{font-size:12px;color:var(--iseo-doc-muted);font-variant-numeric:tabular-nums}
+.iseo-api-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:stretch}
+html[data-site-layout] .iseo-api-reference .api35{min-width:0;max-width:100%;padding:16px;display:flex;flex-direction:column;gap:6px;overflow-wrap:anywhere;scroll-margin-top:96px;border-radius:10px}
+html[data-site-layout] .iseo-api-reference .api35 h3{margin:0;font-size:14px;font-weight:600;line-height:1.5;letter-spacing:normal;overflow-wrap:anywhere}
+html[data-site-layout] .iseo-api-reference .api35 h3 code{font:600 14px/1.5 var(--iseo-doc-mono);color:var(--iseo-doc-ink)}
+html[data-site-layout] .iseo-api-reference .api35 p{margin:0;line-height:1.55;max-width:100%}
+html[data-site-layout] .iseo-api-reference .api35 .api57-meta,html[data-site-layout] .iseo-api-reference .api35 .api57-source{font-size:12px;color:var(--iseo-doc-muted)}
+html[data-site-layout] .iseo-api-reference .api35 .api57-source{margin-block-end:3px}
+.iseo-api-reference .api35 details{margin-top:auto;border:1px solid var(--iseo-doc-border);border-radius:8px;min-width:0;background:var(--iseo-doc-surface)}
+html[data-site-layout] .iseo-api-reference .api35 details summary{padding:6px 10px;min-height:36px;display:list-item;font-size:13px;font-weight:500;color:var(--iseo-doc-ink)}
+.iseo-api-reference .api35 details[open]>summary{border-block-end:1px solid var(--iseo-doc-border)}
+.iseo-api-reference .api35 details>.iseo-doc-actions{border-radius:0}
+.iseo-api-reference .api35 .doc-code{max-height:340px}
+/* Search: quiet, readable rows without changing filter semantics or history. */
+.site555-search #search-list>li{padding:12px 10px;min-width:0}
+.site555-search #search-list>li a{font-weight:550;line-height:1.5}
+.site555-search #search-list>li small{line-height:1.5;color:var(--iseo-doc-muted)}
+.site555-search #search-list>li[data-result-kind=api] a{font-family:var(--iseo-doc-mono);font-size:13px;font-weight:500}
+.site555-search #search-list>li[data-result-kind=api]:not([hidden]){background:transparent}
+@media(max-width:760px){.iseo-api-cards{grid-template-columns:minmax(0,1fr)}.iseo-api-reference .iseo-api-index{gap:4px}.iseo-api-group-head h2{font-size:18px}.iseo-api-group{scroll-margin-top:80px}}
+@media(max-width:450px){html[data-site-layout] .iseo-doc-actions{padding-inline:8px;gap:4px}.iseo-doc-actions .docs46-code-label{font-size:11px}.iseo-api-reference .api35{padding:12px!important}}
+@media(pointer:coarse){html[data-site-layout] .iseo-doc-actions button[data-copy34],.iseo-api-reference .iseo-api-jump,html[data-site-layout] .iseo-api-reference .api35 details summary{min-height:44px;min-block-size:44px}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){html[data-site-layout] .iseo-doc-actions button[data-copy34]{transition:none}}
+@media(forced-colors:active){html[data-site-layout] .iseo-doc-actions button[data-copy34],.iseo-api-reference .iseo-api-jump{border:1px solid ButtonText}.iseo-api-reference .api35 details{border-color:CanvasText}}
+/* Native selection stays available even when the copy request fails. */
+html[data-site-layout] pre.iseo-doc-source,html[data-site-layout] pre.iseo-doc-source code{user-select:text;-webkit-user-select:text}
+html[data-site-layout] pre.iseo-doc-source:focus-visible{outline:2px solid var(--iseo-doc-focus);outline-offset:-2px}
+
+/* Refined consumer feedback: successful copy does not push the code panel down. */
+html[data-site-layout] .iseo-doc-actions:has(button[data-copy-state=requested]) [role=status],
+html[data-site-layout] .iseo-doc-actions:has(button[data-copy-state=pending]) [role=status]{flex:0 0 auto;order:1;line-height:1.35;white-space:nowrap}
+html[data-site-layout] .iseo-doc-actions button[data-copy34]{order:2}
+html[data-site-layout] .iseo-doc-actions:has(button[data-copy-state=manual]) [role=status]{order:3}
+/* One page scroll for search. Initial preview keeps all entries searchable. */
+html[data-site-layout] .site555-search .iseo-search-results{max-height:none!important;overflow:visible!important;scrollbar-gutter:auto;border:0;border-radius:0;padding:0!important}
+.site555-search #search-list[data-browse-preview=true]>li:nth-child(n+13){display:none!important}
+.site555-search .iseo-search-more{display:flex;justify-content:center;margin:12px 0 0}
+.site555-search .iseo-search-more .site40-expand{min-height:40px;padding:8px 14px;color:var(--orbit-ink,var(--ink));border-color:var(--orbit-line,var(--line));border-radius:8px}
+.site555-search .iseo-search-more button[hidden]{display:none!important}
+html[data-site-layout] .site555-search #search-list>li{padding:9px 8px}
+html[data-site-layout] .site555-search #search-list>li>a{font-weight:550;color:var(--orbit-ink,var(--ink));text-decoration:none}
+html[data-site-layout] .site555-search #search-list>li>a:focus-visible{outline-offset:2px}
+@media(hover:hover){html[data-site-layout] .site555-search #search-list>li>a:hover{color:var(--green)}}
+@media(pointer:coarse){.site555-search .iseo-search-more .site40-expand{min-height:44px}}
+@media(max-width:767px){html[data-site-layout] .site555-search #search-list>li>a{min-height:44px;align-items:center}html[data-site-layout] .site555-search #search-list>li{padding-block:5px 10px}}
+/* English headlines are longer; preserve the two-line brand rhythm when space allows. */
+@media(min-width:901px){html[data-site-layout="39"]:lang(en) .home45-hero h1{font-size:clamp(36px,3.5vw,50px);line-height:1.16}}
+@media(max-width:599px){html[data-site-layout="39"]:lang(en) .home45-hero h1{font-size:clamp(28px,7.5vw,40px);line-height:1.2}}
+
+/* Search uses the page scrollbar: keep the layout width stable even with zero matches. */
+html[data-search-stable]{overflow-y:scroll}
+@supports(scrollbar-gutter:stable){html[data-search-stable]{overflow-y:auto;scrollbar-gutter:stable}}
+html[data-search-stable] .site555-search #search-empty51:not([hidden]){min-block-size:96px;padding-block:12px}
+/* Local Composition consumer, not a global focus or motion override. */
+[data-composition-preview] .iseo-composition select:focus-visible{outline:2px solid var(--iseo-focus);outline-offset:2px;box-shadow:none}
+html[data-search-stable] body{min-block-size:100vh;min-block-size:100dvh;display:flex;flex-direction:column}
+html[data-search-stable] body>.site555-search{flex:1 0 auto}
+html[data-search-stable] body>.site47-shell,html[data-search-stable] body>footer{flex-shrink:0}
+@media(forced-colors:active){[data-composition-preview] .iseo-composition select:focus-visible{outline-color:Highlight}}
+
+/* Website settings: native swatch and keyboard focus, with consistent dimensions in both themes. */
+html[data-directory-stable]{overflow-y:scroll}
+@supports(scrollbar-gutter:stable){html[data-directory-stable]{overflow-y:auto;scrollbar-gutter:stable}}
+html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]{box-sizing:border-box;display:block;inline-size:100%;min-inline-size:0;block-size:36px;padding:4px;border:1px solid var(--iseo-control-border,var(--orbit-line,var(--line)));border-radius:8px;background:var(--iseo-surface,var(--orbit-surface,var(--surface)));cursor:pointer;box-shadow:none}
+html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]::-webkit-color-swatch-wrapper{padding:0}
+html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]::-webkit-color-swatch{border:1px solid var(--iseo-control-border,var(--line));border-radius:4px}
+html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]::-moz-color-swatch{border:1px solid var(--iseo-control-border,var(--line));border-radius:4px}
+html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]:focus-visible{outline:2px solid var(--iseo-focus,var(--orbit-focus,var(--green)));outline-offset:2px}
+@media(pointer:coarse){html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]{min-block-size:44px}}
+@media(forced-colors:active){html[data-iseo-boundaries] :is(main,#adaptive53-drawer) input[type=color]:focus-visible{outline-color:Highlight}}
+html[data-rc1-advanced] :is(#schema,#adaptive53-drawer #schema){scrollbar-width:thin;scrollbar-color:var(--orbit-muted,var(--muted)) transparent}
+
+/* Ambient candidate: static, top-anchored atmosphere; no animated viewport layer. */
+html[data-iseo-ambience]{--ambient-blue:rgba(68,99,208,.075);--ambient-teal:rgba(21,151,134,.05);--ambient-blue-quiet:rgba(68,99,208,.028);--ambient-teal-quiet:rgba(21,151,134,.018);--spotlight-color:rgba(52,89,212,.105);--spotlight-edge:rgba(52,89,212,.16)}
+html[data-iseo-ambience][data-theme=dark]{--ambient-blue:rgba(86,110,230,.15);--ambient-teal:rgba(37,168,157,.085);--ambient-blue-quiet:rgba(86,110,230,.055);--ambient-teal-quiet:rgba(37,168,157,.028);--spotlight-color:rgba(135,162,255,.17);--spotlight-edge:rgba(151,179,255,.24)}
+html[data-iseo-ambience=brand] body{background-image:radial-gradient(ellipse 980px 610px at 12% 0px,var(--ambient-blue),transparent 100%),radial-gradient(ellipse 780px 550px at 94% 170px,var(--ambient-teal),transparent 100%);background-repeat:no-repeat}
+html[data-iseo-ambience=reading] body{background-image:radial-gradient(ellipse 1000px 540px at 10% 0px,var(--ambient-blue-quiet),transparent 100%),radial-gradient(ellipse 760px 430px at 96% 80px,var(--ambient-teal-quiet),transparent 100%);background-repeat:no-repeat}
+/* Workbenches retain their original solid background, local scopes and palettes. */
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ html[data-iseo-ambience] a[data-pointer-spotlight]{position:relative;isolation:isolate}
+ html[data-iseo-ambience] a[data-pointer-spotlight]::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;opacity:0;background:radial-gradient(circle 220px at var(--spot-x,50%) var(--spot-y,50%),var(--spotlight-color),transparent 100%);box-shadow:inset 0 0 0 1px var(--spotlight-edge);transition:opacity 200ms cubic-bezier(.2,.65,.3,1)}
+ html[data-iseo-ambience] a[data-pointer-spotlight][data-spotlight-active]::before{opacity:1}
+}
+@media(forced-colors:active){html[data-iseo-ambience] body{background-image:none}html[data-iseo-ambience] a[data-pointer-spotlight]::before{display:none}}
+/* The current page-level browse expander supersedes the old mobile nested-list control. */
+html[data-search-stable] .iseo-search-more button[data-search-expand]:not([hidden]){display:inline-flex;align-items:center;justify-content:center}
+
+/* Before the deferred header mounts, reserve its final compact geometry.
+   Scope to direct children: once navigation mounts, its own rules take over. */
+@media(max-width:1023px){
+ html[data-site-nav-boot] body>.site47-shell:not([data-rc1-navigation]) .mast{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;min-height:58px;padding-block:6px;position:relative;align-items:center;padding-inline:max(var(--site-gutter),env(safe-area-inset-left)) max(var(--site-gutter),env(safe-area-inset-right))}
+ html[data-site-nav-boot] body>.site47-shell:not([data-rc1-navigation]) .mast>.site-nav,html[data-site-nav-boot] body>.site47-shell:not([data-rc1-navigation]) .mast>.site-preferences{display:none}
+ html[data-site-nav-boot] body>.site47-shell:not([data-rc1-navigation]) .site53-search{display:flex;grid-column:2;grid-row:1;justify-self:end}
+ html[data-site-nav-boot] body>.site47-shell:not([data-rc1-navigation]) .site47-menu{display:flex;grid-column:3;grid-row:1;width:44px;height:44px;border-color:var(--orbit-line);border-radius:9px;visibility:hidden}
+}
+
+/* Adaptive pane boot: reserve the mobile layout without relocating DOM before mount.
+   The guard is removed on DOMContentLoaded; failed/unsupported scripts keep the HTML fallback. */
+@media(max-width:600px){
+ /* Composition mounts its preview after first paint. Keep content below it
+    out of the initial slot until that one preview has been laid out. */
+ html[data-adaptive53-boot] [data-composition-preview] #preview:empty{min-block-size:42rem}
+ html[lang="zh-CN"][data-adaptive53-boot] [data-composition-preview] #preview:empty{min-block-size:40rem}
+}
+@media(max-width:1023px){
+ html[data-adaptive53-boot]:not([data-adaptive53-ready]) main [data-adaptive53-panel]{display:none!important}
+ html[data-adaptive53-boot]:not([data-adaptive53-ready]) main [data-adaptive53-trigger][hidden]{display:inline-flex!important;visibility:hidden;pointer-events:none}
+ /* Keep the secondary disclosure collapsed through the entire boot handoff,
+    even after the adaptive-ready flag is set. Its native content pseudo-element
+    otherwise transitions from auto to zero when the startup script closes it. */
+ html[data-adaptive53-boot] .site53-secondary[open]{margin-bottom:0}
+ html[data-adaptive53-boot] .site53-secondary[open]>:not(summary){display:none!important}
+ @supports selector(details::details-content){
+  html[data-adaptive53-boot] .site53-secondary::details-content{block-size:0!important;opacity:0!important;content-visibility:hidden!important;transition:none!important}
+ }
+}
+
+/* Final readability reserve: scope to the navigation cards that receive ambient light.
+   Keep the gradient, spotlight strength and motion unchanged. */
+html[data-iseo-ambience]{--spotlight-description:#485568}
+html[data-iseo-ambience][data-theme=dark]{--spotlight-description:#BDC7D8}
+html[data-iseo-ambience] main .directory a small,
+html[data-iseo-ambience] main .docs574-card-link p{color:var(--spotlight-description)}
+@media(forced-colors:active){html[data-iseo-ambience] main .directory a small,html[data-iseo-ambience] main .docs574-card-link p{color:LinkText}}
+
+/* RC1 link polish — private website consumer only. Keep semantic <u> and code intact.
+   Existing colors, button/card backgrounds and native focus outlines remain in place.
+   Explicit demonstration opt-out and forced-colors are respected. */
+@media (forced-colors:none) {
+ html:root body a[href]:not([data-iseo-allow-underline]) {text-decoration-line:none!important}
+ /* Plain prose links need a second cue independent of color; keep the emphasis subtle. */
+ html:root body :is(.doc-prose,.docs46-content) p a[href]:not([class]):not([data-iseo-allow-underline]),
+ html:root body .sensory-more a[href] {font-weight:550}
+ html:root body .sensory-more a[href]:hover {color:var(--orbit-ink,var(--ink))}
+ html:root body a[href]:focus-visible {outline:2px solid var(--iseo-focus,var(--orbit-focus,var(--green,currentColor)));outline-offset:3px}
+}
+
+/* Keep active labels and danger actions legible on the narrow dark surfaces. */
+@media (max-width:600px) and (forced-colors:none) {
+ html[data-theme=dark] .docs46-toc a[aria-current="location"],
+ html[data-theme=dark][data-iseo][data-site55-demo="studio-index"] .iseo-nav a[aria-current="page"],
+ html[data-theme=dark] [data-iseo] #mobile-nav .iseo-button[aria-current="page"] {color:#a6b7ff}
+ html[data-theme=dark] .iseo-button[data-variant="danger"]:is(#trigger,[data-rc1-preview-action]) {color:#ffd3d8}
+}
+
+/* The bridge reference is a prose link, so give it a cue beyond accent color. */
+.fine > a[data-iseo-allow-underline] {text-decoration-line:underline;text-underline-offset:.18em}

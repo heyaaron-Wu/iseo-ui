@@ -1,0 +1,174 @@
+/* Consumer-only Orbit mapping and edge hierarchy. No frozen Core overrides. */
+html[data-iseo-boundaries]{--iseo-boundary-line:var(--orbit-control-border);--iseo-boundary-accent:var(--orbit-accent);--iseo-boundary-on:var(--orbit-on-accent);--iseo-boundary-focus:var(--orbit-focus);--iseo-boundary-surface:var(--orbit-surface);--iseo-boundary-danger:#b62e3b}
+html[data-theme=dark][data-iseo-boundaries]{--iseo-boundary-danger:#eb8690}
+/* One outer track, one fill indicator; no extra outline around the selection. */
+html[data-site-indicator=true] .site47-shell .preference-pill::before,html[data-site-indicator=true] .site551-nav-layer .preference-pill::before{border-color:transparent;background:var(--orbit-subtle)}
+html[data-site-indicator=true] :is(.site47-shell,.site551-nav-layer) .preference-pill :is(a[aria-current=page],input:checked+label){border-color:transparent}
+@media(forced-colors:active){html[data-site-indicator=true] :is(.site47-shell,.site551-nav-layer) .preference-pill :is(a[aria-current=page],input:checked+label){border-color:Highlight}}
+/* Keep sort controls text-like; the table owns the row divider, not individual buttons. */
+html[data-site55-demo="data-workbench"] main .iseo-grid th button{border-color:transparent;box-shadow:none;border-radius:5px}
+html[data-site55-demo="data-workbench"] main .iseo-grid th button:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:-2px}
+/* Existing sections use structural separators; keep ghost/primary variants untouched. */
+html:lang(zh-CN) :is(.docs46-content .doc-grid .panel h2,.site40-frame .panel h2,.site40-frame .section h2){letter-spacing:normal;line-height:1.35}
+
+/* Website 57 consumer-only refinements; components live in the optional Patterns CSS. */
+html[data-iseo-boundaries]{--iseo-boundary-muted:var(--orbit-muted)}
+.api35{min-width:0;overflow-wrap:anywhere;scroll-margin-block-start:8px}
+.api35 .api57-meta,.api35 .api57-source{font-size:12px;color:var(--orbit-muted)}
+.api35 .api57-source{margin-block-end:12px}
+.api35 .doc-code{max-height:320px;overflow:auto}
+.api35 details summary{min-block-size:32px;cursor:pointer;color:var(--orbit-muted)}
+.api35 details summary:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+/* Less framing inside an already framed sample; keep fieldset semantics. */
+html[data-site-layout="39"] .sample[data-site42-form] fieldset{border:0;border-block-start:1px solid var(--iseo-border);border-radius:0;padding:8px 0 0}
+html[data-site-layout="39"] .sample[data-site42-form] fieldset legend{padding-inline:0 8px}
+/* Use line separation rather than stacking decorative borders in search. */
+.site555-search .site40-list{scrollbar-gutter:stable}
+.site555-search .search-list li:last-of-type{border-block-end:0}
+.site555-search .search-list a{overflow-wrap:anywhere}
+/* Match the page language's reading rhythm. */
+html:lang(zh-CN) :is(.api35 h2,.home45-demo h2,.site40-frame .panel h2){letter-spacing:normal;line-height:1.35}
+/* A quieter selected mobile section label, still with a visible active state. */
+@media(max-width:1149px){.docs46-toc a{border-color:transparent;background:var(--orbit-subtle)}.docs46-toc a[aria-current=location]{border-color:var(--orbit-accent)}}
+@media(pointer:coarse){.api35 details summary{min-block-size:44px;display:flex;align-items:center}}
+@media(forced-colors:active){.docs46-toc a{border-color:CanvasText}.docs46-toc a[aria-current=location]{border-color:Highlight}}
+/* Website 57.1: native chapter anchors and a shared moving selection indicator. */
+html[data-docs571]{scroll-behavior:smooth}
+.docs46-nav[data-docs571-indicator]{position:relative;isolation:isolate}
+.docs46-toc[data-docs571-indicator]{isolation:isolate}
+@media(max-width:1149px){.docs46-toc[data-docs571-indicator]{position:relative}}
+:is(.docs46-nav,.docs46-toc)[data-docs571-indicator] .iseo-pattern-marker{z-index:-1;background:var(--orbit-hover);border-radius:6px;box-shadow:inset 2px 0 var(--orbit-accent)}
+:is(.docs46-nav,.docs46-toc)[data-docs571-indicator] a:is([aria-current=page],[aria-current=location]){background:transparent;box-shadow:none;border-color:transparent}
+:is(.docs46-nav,.docs46-toc)[data-docs571-indicator] a:hover:not([aria-current]){background:transparent;color:var(--orbit-ink)}
+@media(max-width:1149px){.docs46-toc[data-docs571-indicator] .iseo-pattern-marker{background:var(--orbit-subtle);box-shadow:inset 0 0 0 1px var(--orbit-accent)}}
+@media(prefers-reduced-motion:reduce){html[data-docs571]{scroll-behavior:auto}}
+@media(forced-colors:active){:is(.docs46-nav,.docs46-toc)[data-docs571-indicator] .iseo-pattern-marker{box-shadow:none;outline:1px solid Highlight;outline-offset:-1px}}
+/* 57.2: standalone related links are actions, not inline prose. A visible arrow
+   and focus outline distinguish them without a permanent underline. */
+html[data-site-layout="39"] .docs46-content .docs572-related{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:14px;margin-block:10px}
+html[data-site-layout="39"] .docs46-content .docs572-related a{display:inline-flex;align-items:center;gap:6px;color:var(--orbit-accent);text-decoration:none;font-weight:550;border-radius:4px;transition:color 140ms var(--site551-ease),background-color 140ms var(--site551-ease);padding:3px 5px}
+html[data-site-layout="39"] .docs46-content .docs572-related .docs572-arrow{font-size:.9em;line-height:1}
+html[data-site-layout="39"] .docs46-content .docs572-related a:hover{background:var(--orbit-hover);color:var(--orbit-ink)}
+html[data-site-layout="39"] .docs46-content .docs572-related a:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+html[data-site-layout="39"] .docs46-content .docs572-related a:active{background:var(--orbit-subtle)}
+@media(pointer:coarse){html[data-site-layout="39"] .docs46-content .docs572-related a{min-height:44px}}
+@media(prefers-reduced-motion:reduce){html[data-site-layout="39"] .docs46-content .docs572-related a{transition:none}}
+@media(forced-colors:active){html[data-site-layout="39"] .docs46-content .docs572-related a{text-decoration:underline}}
+/* 57.3: stable focus, feedback and isolated scroll regions. */
+.site-nav[data-site573-indicator]{position:relative;isolation:isolate}
+.site-nav[data-site573-indicator] .iseo-pattern-marker{z-index:-1;background:var(--orbit-hover);border-radius:7px}
+html :is(.site47-shell,.site551-nav-layer) .site-nav[data-site573-indicator] a:is([aria-current=page],[aria-current=location]){background:transparent;box-shadow:none;color:var(--orbit-accent);font-weight:650}
+html :is(.site47-shell,.site551-nav-layer) .site-nav[data-site573-indicator] a:hover:not([aria-current]){background:transparent;color:var(--orbit-ink)}
+.docs46-rail,.docs46-toc,.iseo-responsive-drawer-scroll{overscroll-behavior:contain}
+.docs46-code pre,.api35 .doc-code{overscroll-behavior-x:contain}
+@media(min-width:768px){.site555-search .site40-list:not([data-expanded=true]){overscroll-behavior-y:contain}}
+/* Maintain the link's text/arrow, with no decorative underline during hover. */
+.site555-search .search-list li>a:hover{text-decoration:none;color:var(--orbit-ink)}
+.docs46-content .docs572-related a svg,.docs572-arrow{flex:none;align-self:center}
+.docs46-content .docs572-related a:active,.site555-search .search-list li:active{background:var(--orbit-subtle)}
+.api35 details>summary{border-radius:4px;transition:color 140ms var(--site551-ease),background-color 140ms var(--site551-ease)}
+@media(hover:hover){.api35 details>summary:hover{color:var(--orbit-ink);background:var(--orbit-hover)}}
+@media(prefers-reduced-motion:no-preference){
+ /* Native details: progressive open-only reveal, no hidden focusable children or layout delay. */
+ .api35 details[open]>.code-tools,.api35 details[open]>.doc-code{animation:site573-reveal 140ms ease-out}
+ @keyframes site573-reveal{from{opacity:.6;transform:translateY(-2px)}to{opacity:1;transform:none}}
+ /* Cross-document animation ownership is handled by the route marker. */
+}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.api35 details>summary{transition:none}}
+@media(forced-colors:active){.site-nav[data-site573-indicator] .iseo-pattern-marker{outline:1px solid Highlight;outline-offset:-1px}.site555-search .search-list li>a:hover{text-decoration:underline}}
+/* 57.4: real full-card links, quiet feedback, no nested link targets. */
+html[data-site-layout="39"] .docs46-content .docs574-card{padding:0;min-width:0;transition:border-color 140ms var(--site551-ease),background-color 140ms var(--site551-ease)}
+html[data-site-layout="39"] .docs574-card-link{position:relative;display:flex;flex-direction:column;gap:10px;min-height:100%;padding:20px;padding-inline-end:36px;box-sizing:border-box;color:var(--orbit-ink);text-decoration:none;border-radius:inherit;align-items:flex-start}
+html[data-site-layout="39"] .docs574-card-link h2{margin:0;color:var(--orbit-ink);font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+html[data-site-layout="39"] .docs574-card-link p{margin:0;color:var(--orbit-muted);font-weight:400;line-height:1.65;overflow-wrap:anywhere}
+html[data-site-layout="39"] .docs574-card-link svg{position:absolute;inset-inline-end:14px;inset-block-start:22px;color:var(--orbit-accent);transition:transform 140ms var(--site551-ease)}
+@media(hover:hover){html[data-site-layout="39"] .docs574-card:hover{border-color:var(--orbit-control-border);background:var(--orbit-hover)}html[data-site-layout="39"] .docs574-card-link:hover svg{transform:translateX(2px)}}
+html[data-site-layout="39"] .docs574-card-link:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+html[data-site-layout="39"] .docs574-card-link:active{background:var(--orbit-subtle)}
+.site40-expand[hidden]{display:none!important}
+/* Keep the result count visible even when a short list does not need a scrollbox. */
+@media(max-width:767px){.site555-search .site40-list-toolbar{display:flex}.site555-search .site40-expand{display:none}}
+/* Side rails and code use the existing palette; do not force narrow scrollbars on touch. */
+@media(pointer:fine){:is(.docs46-rail,.docs46-toc,.docs46-code pre,.api35 .doc-code,.site40-list,.iseo-responsive-drawer-scroll){scrollbar-width:thin;scrollbar-color:var(--orbit-control-border) transparent}}
+:is(.docs46-code pre,.api35 .doc-code,.site40-list):focus-visible{outline:2px solid var(--orbit-focus);outline-offset:-2px}
+@supports (interpolate-size:allow-keywords) and selector(details::details-content){.api35 details[open]>.code-tools,.api35 details[open]>.doc-code{animation:none}}
+/* Tooltip entrance is independent from the frozen ownership/dismissal rules. */
+@media(prefers-reduced-motion:no-preference) and (forced-colors:none){.iseo-tooltip:not([hidden]){animation:site574-tip 110ms ease-out}@keyframes site574-tip{from{opacity:0}to{opacity:1}}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){html[data-site-layout="39"] .docs46-content .docs574-card,html[data-site-layout="39"] .docs574-card-link svg{transition:none}}
+
+/* RC1: cross-document route markers are exclusively controlled by the pre-paint handoff. Theme transitions remain independent. */
+/* The normal hidden state remains authoritative. Only opted-in tips gain a short visual exit. */
+@supports (transition-behavior:allow-discrete){.iseo-tooltip[data-iseo-tooltip-motion]:not([hidden]){animation:none}}
+.site575-demo-version{font-size:12px;color:var(--orbit-muted);line-height:1.55;overflow-wrap:anywhere;margin-block:6px 0}
+.site575-current-footer{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px}
+.site575-current-footer a{text-decoration:none}
+.site575-current-footer a:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+@media(hover:hover){.site575-current-footer a:hover{color:var(--orbit-ink);text-decoration:none}}
+/* Only navigational links: retain meaningful inline prose links and forced colors. */
+html :is(.docs46-nav,.docs46-toc,.site-nav,.docs574-card-link,.site555-search .search-list,.directory,.docs572-related) a:hover{text-decoration:none}
+@media(forced-colors:active){.site575-current-footer a{text-decoration:underline}}
+/* Standalone navigation and footer references have no browser-default underline. */
+html :is(footer[data-site575-footer] a,[data-site575-link],#entry-list details>a){text-decoration:none;color:var(--orbit-accent)}
+html :is(footer[data-site575-footer] a,[data-site575-link],#entry-list details>a):focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+@media(hover:hover){html :is(footer[data-site575-footer] a,[data-site575-link],#entry-list details>a):hover{color:var(--orbit-ink);text-decoration:none}}
+@media(forced-colors:active){html :is(footer[data-site575-footer] a,[data-site575-link],#entry-list details>a){text-decoration:underline;color:LinkText}}
+
+/* Theme swaps must change card foreground and background atomically; keep hover motion. */
+html[data-site-layout="39"][data-site-theme-changing="true"] .docs46-content .docs574-card,html[data-site-layout="39"][data-site-theme-changing="true"] .docs574-card-link{transition:none}
+/* The card's own text and opaque surface must switch in the same frame. */
+html[data-site-layout="39"][data-site-theme-changing="true"] .docs574-card-link :is(h2,p,svg){transition:none}
+@media(hover:hover){html[data-site-layout="39"] .docs46-content .docs574-card:hover{background:var(--orbit-surface);background:color-mix(in srgb,var(--orbit-accent) 5%,var(--orbit-surface))}}
+/* A drawer moves the preference controls outside the legacy masthead. Its
+   appearance must not depend on a page having loaded the old preferences CSS. */
+.site551-nav-layer .preference-pill{--segment:44px;--segment-gap:2px;--segment-index:0;position:relative;display:inline-flex;align-items:center;gap:var(--segment-gap);padding:3px;margin:0;min-width:0;min-height:0;border:1px solid var(--orbit-line);border-radius:999px;isolation:isolate;flex-shrink:0;white-space:nowrap;background:transparent;color:var(--orbit-muted)}
+.site551-nav-layer .preference-pill :is(a,label){box-sizing:border-box;position:relative;display:grid;place-items:center;width:var(--segment);height:var(--segment);min-width:var(--segment);min-height:var(--segment);flex:none;z-index:1;padding:0;margin:0;border:1px solid transparent;border-radius:999px;color:var(--orbit-muted);text-decoration:none;font:600 13px/1 system-ui,sans-serif;cursor:pointer}
+.site551-nav-layer .preference-pill input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip-path:inset(50%)}
+.site551-nav-layer .preference-pill svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.site551-nav-layer .preference-pill :is(a[aria-current=page],input:checked+label){color:var(--orbit-accent);background:var(--orbit-surface);border-color:var(--orbit-line)}
+.site551-nav-layer .preference-pill :is(a,label):hover{color:var(--orbit-ink)}
+.site551-nav-layer .preference-pill :is(a:focus-visible,input:focus-visible+label){outline:2px solid var(--orbit-focus);outline-offset:2px}
+html[lang=en] .site551-nav-layer .language-pill{--segment-index:1}
+html[data-site-appearance=dark] .site551-nav-layer .appearance-pill{--segment-index:1}
+html[data-site-appearance=system] .site551-nav-layer .appearance-pill{--segment-index:2}
+html[data-site-indicator=true] .site551-nav-layer .preference-pill::before{content:"";position:absolute;top:3px;left:3px;width:var(--segment);height:var(--segment);box-sizing:border-box;border:1px solid var(--orbit-line);border-radius:999px;background:var(--orbit-surface);transform:translateX(calc(var(--segment-index) * (var(--segment) + var(--segment-gap))));transition:transform var(--site-preference-duration,180ms) cubic-bezier(.2,.8,.2,1);pointer-events:none;z-index:0}
+html[data-site-indicator=true] .site551-nav-layer .preference-pill :is(a[aria-current=page],input:checked+label){background:transparent;border-color:transparent}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){html[data-site-indicator=true] .site551-nav-layer .preference-pill::before{transition:none}.site551-nav-layer .preference-pill :is(a,label){transition:none}}
+@media(forced-colors:active){html[data-site-indicator=true] .site551-nav-layer .preference-pill::before{display:none}html[data-site-indicator=true] .site551-nav-layer .preference-pill :is(a[aria-current=page],input:checked+label){border-color:Highlight;color:LinkText}}
+
+/* Private RC1 whole-site polish. Native anchors retain history and focus. */
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){html{scroll-behavior:auto!important}}
+body>.site47-shell[data-rc1-navigation]{transition:transform var(--site-header-motion,260ms) var(--site551-ease,cubic-bezier(.2,.65,.3,1))}
+body>.site47-shell[data-rc1-navigation][data-header-hidden]{transform:translateY(-100%);pointer-events:none}
+body>.site47-shell[data-rc1-navigation]:focus-within:not([data-header-hidden]){pointer-events:auto}
+/* WebKit sticky geometry: avoid composing a transform on the sticky root.
+   The measured header height is already maintained by the navigation controller.
+   Both endpoints are definite lengths; the header retains its original flow slot. */
+body>.site47-shell[data-rc1-navigation][data-rc1-sticky-inset]{top:0px;transform:none;transition-property:top}
+body>.site47-shell[data-rc1-navigation][data-rc1-sticky-inset][data-header-hidden]{top:calc(0px - var(--site47-bar-height,73px));transform:none}
+
+/* No continuously recomposited backdrop on the sticky shell. Dedicated material demos remain intact. */
+html body>.site47-shell[data-iseo]>.site47-glass.iseo-material[data-iseo-material=frosted]{background:var(--iseo-surface);backdrop-filter:none;-webkit-backdrop-filter:none}
+.rc1-mobile-menu[hidden]{display:none!important}
+@media(max-width:1023px){
+ html[data-site-layout="39"] body>.site47-shell[data-rc1-mobile] .mast,html[data-site40-legacy] body>.site47-shell[data-rc1-mobile] .mast{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;min-height:58px;padding-block:6px;position:relative;align-items:center}
+ body>.site47-shell[data-rc1-mobile] .site47-menu{display:flex;grid-column:3;grid-row:1;width:44px;height:44px;border-color:var(--orbit-line);border-radius:9px}
+ body>.site47-shell[data-rc1-mobile] .site53-search{display:flex;grid-column:2;grid-row:1;justify-self:end}
+ body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu{position:absolute;z-index:3;inset-inline:0;top:100%;box-sizing:border-box;max-height:min(70dvh,460px);overflow:auto;overscroll-behavior:contain;padding:10px 12px 14px;display:grid;gap:10px;visibility:hidden;opacity:0;transform:translateY(-5px);pointer-events:none;transition:opacity 150ms ease,transform 150ms cubic-bezier(.2,.75,.25,1),visibility 0s linear 150ms;background:var(--orbit-surface);border:1px solid var(--orbit-line);border-radius:0 0 12px 12px;box-shadow:0 8px 22px #0002}
+ body>.site47-shell[data-rc1-mobile][data-open] .rc1-mobile-menu{visibility:visible;opacity:1;transform:none;pointer-events:auto;transition-delay:0s}
+ html body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu .site-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;width:100%;padding:0;margin:0;max-height:none;overflow:visible;border:0}
+ html body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu .site-nav a{display:flex;align-items:center;justify-content:flex-start;min-height:44px;padding:8px 10px;white-space:normal;text-align:start;border-radius:8px}
+ html body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu .site-preferences{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin:0;padding:10px 0 0;border-top:1px solid var(--orbit-line);width:100%;min-width:0}
+ body>.site47-shell[data-rc1-mobile] .site47-menu[aria-expanded=true]{background:var(--orbit-hover);color:var(--orbit-accent)}
+ /* Avoid full-document transition snapshots on compact devices. Same-page scrolling stays smooth. */
+}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){body>.site47-shell[data-rc1-navigation]{transition:none!important}body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu{transition:none!important}}
+@media(forced-colors:active){body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu{background:Canvas;border-color:CanvasText}}
+
+/* RC1 delivery polish: visible local outcomes, not fake application operations. */
+html[data-site-layout="39"] .docs46-content .sample[data-rc1-demo] .rc1-demo-output{flex:1 0 100%;width:100%;min-width:0;margin:8px 0 0;padding:10px 12px;border-block-start:1px solid var(--iseo-border);color:var(--iseo-muted);font-size:13px;line-height:1.6;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.docs46-content .sample[data-rc1-demo] [hidden]{display:none!important}
+html:lang(zh-CN) .docs46-content :is(.rc1-demo-output,.sample label){letter-spacing:normal}
+/* Preserve native focus and avoid clipped controls in narrow documentation samples. */
+@media(max-width:599px){html[data-site-layout="39"] .docs46-content .sample[data-rc1-demo]{min-width:0;gap:10px}html[data-site-layout="39"] .docs46-content .sample[data-rc1-demo] :is(.iseo-stack,.iseo-field,.iseo-container){min-width:0;max-width:100%}}
+

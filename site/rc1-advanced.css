@@ -1,0 +1,16 @@
+/* Website consumer layer: keep demo-selected tokens and inner Core styling intact. */
+html[data-rc1-advanced] main :is(.data-grid,.work-grid,.studio-shell,.work,.editor)>*{min-inline-size:0}
+html[data-rc1-advanced] main :is(.data-grid,.work-grid,.studio-shell,.work,.editor){align-items:stretch}
+html[data-rc1-advanced] main .work-grid>.panel{align-self:stretch}
+html[data-rc1-advanced] main :is(.panel,.pane)>h2{font-weight:600;line-height:1.35;letter-spacing:normal}
+html[data-rc1-advanced] main :is(.fine,.note,.status-line){line-height:1.55;overflow-wrap:anywhere}
+html[data-rc1-advanced] main :is(.actions,.control,.precision-row,.param)>*{min-inline-size:0}
+html[data-rc1-advanced] main :is(textarea,pre,output){max-inline-size:100%}
+html[data-rc1-advanced] main textarea{box-sizing:border-box}
+html[data-rc1-advanced] #name[aria-invalid=true]{border-color:var(--iseo-danger,#b62e3b)}
+@media(max-width:1023px){
+ html[data-rc1-advanced] main dialog{max-inline-size:100%;overscroll-behavior-y:contain}
+ html[data-rc1-advanced] main dialog :is(input:not([type=range]):not([type=checkbox]):not([type=radio]):not([type=color]),textarea,select){font-size:16px;max-inline-size:100%}
+ html[data-rc1-advanced] main :is(.data-grid,.work-grid,.studio-shell,.work,.editor){grid-template-columns:minmax(0,1fr);gap:16px}
+}
+@media(pointer:coarse){html[data-rc1-advanced] main :is(.plain,.primary){min-block-size:44px}}

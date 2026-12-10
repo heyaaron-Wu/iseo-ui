@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+
+<html data-adaptive53-capable="" data-iseo-ambience="neutral" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-rc1-advanced="" data-site40-legacy="true" data-theme="light" lang="zh-CN"><head><script src="../preferences-init.js"></script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Iseo UI · 自由调整你的设计</title><style>:root{color-scheme:light;--paper:#f6f7f3;--ink:#1b2d25;--muted:#54665d;--line:#d6ded6;--green:#215a47;--surface:#fff}
+:root[data-theme=dark]{color-scheme:dark;--paper:#151d19;--ink:#e9f0eb;--muted:#a7b9ad;--line:#35453b;--green:#9ad3b4;--surface:#1e2922}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:4px}button:disabled{cursor:not-allowed}.wrap{max-width:1100px;margin:auto;padding-inline:28px}.mast{display:flex;align-items:center;gap:20px;justify-content:space-between;min-height:72px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:21px;font-weight:700;letter-spacing:-.055em;text-decoration:none}.brand svg{width:25px;height:25px;color:var(--green)}.mast nav{display:flex;gap:22px;align-items:center}.mast nav a{font-size:14px;color:var(--ink);text-decoration:none}.mast nav a:hover{text-decoration:underline}.plain{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 12px;border-radius:7px}.hero{padding-block:64px 56px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:48px}.kicker{font-size:11px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:0 0 14px}.hero h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.07em;line-height:1.04;font-weight:650;margin:0 0 20px}.lede{max-width:530px;color:var(--muted);font-size:18px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.primary{display:inline-block;padding:11px 17px;background:var(--green);color:var(--paper);text-decoration:none;border-radius:8px;font-weight:650;font-size:14px}.hero-art{border:1px solid var(--line);background:var(--surface);padding:24px;border-radius:14px}.art-top{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.art-big{font-size:clamp(38px,6vw,62px);line-height:1.2;letter-spacing:-.06em;font-weight:650;margin:20px 0 4px;color:var(--green)}.art-line{height:5px;background:var(--line);border-radius:3px;margin:14px 0}.art-line i{display:block;height:100%;width:66%;background:var(--green);border-radius:3px}.fine{font-size:12px;color:var(--muted)}.section{border-top:1px solid var(--line);padding-block:34px 48px}.section h2{font-size:clamp(26px,4vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;margin:0 0 12px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.section-heading p{margin:0;color:var(--muted)}.filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0}.filter label{font-size:13px}.filter input,.filter select,.field input,.field select{min-height:40px;border:1px solid var(--line);border-radius:7px;padding:8px 10px;background:var(--surface);color:var(--ink);min-width:0}.filter input{flex:1;min-width:150px}.directory{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.directory li{border-bottom:1px solid var(--line);min-width:0}.directory li[hidden]{display:none}.directory a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:var(--ink);padding:13px 0;align-items:center}.directory a:hover .name{text-decoration:underline}.directory .name{font-weight:600;font-size:15px}.directory small{display:block;font-size:12px;color:var(--muted);margin-top:2px}.directory .arrow{color:var(--green)}.foot{padding-block:22px 40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.skip{position:absolute;left:10px;top:-70px;background:var(--surface);padding:10px;z-index:10}.skip:focus{top:10px}.data-head{padding-block:42px 30px}.data-head h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.055em;line-height:1.12;margin:0 0 10px}.data-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding-bottom:48px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0;--iseo-accent:var(--green);--iseo-subtle:var(--paper);--iseo-border:var(--line)}.panel h2{margin:0 0 8px;font-size:24px;letter-spacing:-.035em}.panel p{color:var(--muted)}.field{display:grid;gap:6px;margin:16px 0;font-size:14px}.field input,.field select{width:100%}.result{display:block;border-top:1px solid var(--line);margin:22px 0;padding:18px 0;font-size:18px;overflow-wrap:anywhere}.result strong{display:block;font-size:30px;letter-spacing:-.05em;color:var(--green)}.result span{font-size:13px;color:var(--muted)}.result[data-invalid]{font-size:14px;color:var(--ink)}.back{font-size:14px}.muted{color:var(--muted)}
+@media(max-width:750px){.wrap{padding-inline:18px}.mast{gap:10px;min-height:64px}.mast nav{gap:12px}.mast nav a{font-size:12px}.hero{grid-template-columns:1fr;gap:25px;padding-block:45px 35px}.hero h1{font-size:clamp(44px,10vw,64px)}.data-grid{grid-template-columns:1fr;gap:16px}.section{padding-block:26px 36px}.panel{padding:16px}.directory{grid-template-columns:1fr}.hero-art{padding:20px}}
+@media(max-width:380px){.mast nav{gap:8px}.mast nav a{font-size:11px}.brand{font-size:18px;gap:6px}.brand svg{width:20px;height:20px}.mast .plain{font-size:12px;padding:6px 8px}.panel{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+
+/* Generated from the checked Iseo design data. */
+@layer iseo.tokens {
+  [data-iseo] {
+    color-scheme: light;
+    --iseo-background: #ffffff;
+    --iseo-surface: #ffffff;
+    --iseo-subtle: #f3f4f5;
+    --iseo-border: #e2e4e7;
+    --iseo-control-border: #858b94;
+    --iseo-text: #24272c;
+    --iseo-muted: #626a75;
+    --iseo-accent: #356ce0;
+    --iseo-danger: #b62e3b;
+    --iseo-success: #17744f;
+    --iseo-warning: #92600b;
+    --iseo-focus: #24272c;
+    --iseo-accent-hover: #2859c4;
+    --iseo-disabled: #f3f4f5;
+    --iseo-disabled-text: #626a75;
+    --iseo-on-accent: #ffffff;
+    --iseo-space-0: 0px;
+    --iseo-space-4: 4px;
+    --iseo-space-8: 8px;
+    --iseo-space-12: 12px;
+    --iseo-space-16: 16px;
+    --iseo-space-20: 20px;
+    --iseo-space-24: 24px;
+    --iseo-space-32: 32px;
+    --iseo-space-48: 48px;
+    --iseo-radius-0: 0px;
+    --iseo-radius-4: 4px;
+    --iseo-radius-6: 6px;
+    --iseo-radius-8: 8px;
+    --iseo-radius-12: 12px;
+    --iseo-radius-16: 16px;
+    --iseo-radius-24: 24px;
+    --iseo-radius-32: 32px;
+    --iseo-font-size-12: 12px;
+    --iseo-font-size-13: 13px;
+    --iseo-font-size-14: 14px;
+    --iseo-font-size-16: 16px;
+    --iseo-font-size-18: 18px;
+    --iseo-font-size-20: 20px;
+    --iseo-font-size-24: 24px;
+    --iseo-font-size-32: 32px;
+    --iseo-line-height-tight: 1.25;
+    --iseo-line-height-normal: 1.5;
+    --iseo-line-height-relaxed: 1.65;
+    --iseo-font-weight-normal: 400;
+    --iseo-font-weight-medium: 500;
+    --iseo-font-weight-semibold: 600;
+    --iseo-z-index-base: 0;
+    --iseo-z-index-sticky: 10;
+    --iseo-z-index-popover: 20;
+    --iseo-z-index-modal: 30;
+    --iseo-z-index-toast: 40;
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+    --iseo-base: 150ms;
+    --iseo-press: 150ms;
+    --iseo-indicator: 220ms;
+    --iseo-overlay: 200ms;
+    --iseo-navigation: 280ms;
+    --iseo-reveal: 320ms;
+    --iseo-fade: 180ms;
+    --iseo-scale: 0.98;
+    --iseo-easing: cubic-bezier(.2,0,0,1);
+    --iseo-font-size: 14px;
+    --iseo-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --iseo-touch: 44px;
+  }
+
+  [data-iseo][data-iseo-theme="dark"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+
+  @media (prefers-color-scheme: dark) {
+  [data-iseo][data-iseo-theme="system"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+  }
+
+  [data-iseo][data-iseo-preset="precision"] {
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+  }
+
+  [data-iseo][data-iseo-preset="soft"] {
+    --iseo-radius: 12px;
+    --iseo-panel: 17px;
+    --iseo-height: 42px;
+    --iseo-space: 18px;
+    --iseo-padding: 24px;
+  }
+
+  [data-iseo][data-iseo-preset="compact"] {
+    --iseo-radius: 5px;
+    --iseo-panel: 8px;
+    --iseo-height: 32px;
+    --iseo-space: 8px;
+    --iseo-padding: 14px;
+  }
+}
+/* Opt-in, scoped styles: no global resets or unprefixed class selectors. */
+@layer iseo.base,iseo.components;
+@layer iseo.base{
+[data-iseo]{--iseo-button-transition:initial;--iseo-switch-transition:initial;--iseo-thumb-transition:initial;}
+[data-iseo].iseo-surface,[data-iseo] .iseo-surface{background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-muted{color:var(--iseo-muted)}
+[data-iseo] .iseo-number{font-variant-numeric:tabular-nums}
+[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-check):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+}
+@layer iseo.components{
+[data-iseo] .iseo-button,[data-iseo] .iseo-input,[data-iseo] .iseo-select{box-sizing:border-box;min-block-size:var(--iseo-height);font:var(--iseo-font-size)/1.4 var(--iseo-font);border:1px solid var(--iseo-control-border);border-radius:var(--iseo-radius);color:var(--iseo-text);background:var(--iseo-surface);padding:.45em .8em;max-inline-size:100%;}
+[data-iseo] .iseo-button{cursor:pointer;--_press:var(--iseo-press);--_scale:var(--iseo-scale);transition:var(--iseo-button-transition,transform var(--_press) var(--iseo-easing),background-color var(--iseo-base) var(--iseo-easing));font-weight:550}
+[data-iseo] .iseo-button[data-variant="primary"]{background:var(--iseo-accent);color:var(--iseo-on-accent);border-color:transparent}
+[data-iseo] .iseo-button:active:not(:disabled){transform:scale(var(--_scale))}
+[data-iseo] .iseo-button:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-input,[data-iseo] .iseo-select{inline-size:100%;min-inline-size:0}
+[data-iseo] .iseo-input[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] .iseo-check{accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-group{display:grid;gap:var(--iseo-space);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);min-inline-size:0;overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select){min-block-size:max(var(--iseo-touch),var(--iseo-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-button{transition:none;--_scale:1}}
+@media(forced-colors:active){[data-iseo] .iseo-button[data-variant="primary"]{border-color:ButtonText}[data-iseo] .iseo-button:focus-visible{outline-color:Highlight}}
+}
+
+/* First native component batch. Overrides resolve at the control, not via extra JS. */
+@layer iseo.components{
+[data-iseo]{--iseo-button-radius:var(--iseo-radius);--iseo-button-height:var(--iseo-height);--iseo-input-radius:var(--iseo-radius);--iseo-input-height:var(--iseo-height);--iseo-tabs-radius:var(--iseo-radius);--iseo-switch-width:38px;--iseo-switch-height:22px;}
+[data-iseo] .iseo-button{min-block-size:var(--iseo-button-height);border-radius:var(--iseo-button-radius);display:inline-flex;align-items:center;justify-content:center;gap:6px;vertical-align:middle;line-height:1.4}
+[data-iseo] .iseo-button[data-variant="secondary"]{background:var(--iseo-subtle);border-color:transparent}
+[data-iseo] .iseo-button[data-variant="ghost"]{background:transparent;border-color:transparent}
+[data-iseo] .iseo-button[data-variant="danger"]{color:var(--iseo-danger);border-color:currentColor}
+[data-iseo] .iseo-button[data-icon-only]{padding:.3em;min-inline-size:var(--iseo-button-height)}
+@media(hover:hover){[data-iseo] .iseo-button:not(:disabled):not([data-variant="primary"]):hover{background:var(--iseo-subtle)}}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){border-radius:var(--iseo-input-radius);min-block-size:var(--iseo-input-height)}
+[data-iseo] .iseo-textarea{box-sizing:border-box;width:100%;max-width:100%;resize:vertical;min-height:5em;padding:.6em .8em;font:var(--iseo-font-size)/1.5 var(--iseo-font);color:var(--iseo-text);background:var(--iseo-surface);border:1px solid var(--iseo-control-border)}
+[data-iseo] :is(.iseo-textarea,.iseo-select)[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] :is(.iseo-textarea,.iseo-switch,.iseo-tab,.iseo-range,.iseo-radio):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea):disabled{background:var(--iseo-disabled);color:var(--iseo-disabled-text);cursor:not-allowed}
+[data-iseo] :is(.iseo-radio,.iseo-range,.iseo-progress){accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-range{max-width:100%}
+[data-iseo] .iseo-switch{appearance:none;box-sizing:border-box;position:relative;display:inline-block;vertical-align:middle;margin:0;width:var(--iseo-switch-width);height:var(--iseo-switch-height);border:1px solid var(--iseo-control-border);border-radius:999px;background:var(--iseo-subtle);cursor:pointer;transition:var(--iseo-switch-transition,background-color var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch::before{content:"";position:absolute;inset-block-start:2px;inset-inline-start:2px;width:calc(var(--iseo-switch-height) - 6px);height:calc(var(--iseo-switch-height) - 6px);border-radius:50%;background:var(--iseo-muted);transition:var(--iseo-thumb-transition,inset-inline-start var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch:checked{background:var(--iseo-accent);border-color:var(--iseo-accent)}
+[data-iseo] .iseo-switch:checked::before{inset-inline-start:calc(var(--iseo-switch-width) - var(--iseo-switch-height) + 2px);background:var(--iseo-on-accent)}
+[data-iseo] .iseo-switch:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-field{display:grid;align-content:start;gap:6px;min-inline-size:0}
+[data-iseo] .iseo-choice{display:flex;align-items:center;gap:8px;min-block-size:var(--iseo-height)}
+[data-iseo] .iseo-stack{display:flex;flex-direction:column;gap:var(--iseo-space);min-inline-size:0}
+[data-iseo] .iseo-inline{display:flex;flex-wrap:wrap;align-items:center;gap:var(--iseo-space)}
+[data-iseo] .iseo-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--iseo-space)}
+[data-iseo] .iseo-divider{border:0;border-block-start:1px solid var(--iseo-border);margin:0}
+[data-iseo] .iseo-status{display:inline-flex;align-items:center;gap:6px;font-size:var(--iseo-font-size);color:var(--iseo-muted)}
+[data-iseo] .iseo-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+[data-iseo] .iseo-status[data-state="success"]{color:var(--iseo-success)}
+[data-iseo] .iseo-status[data-state="warning"]{color:var(--iseo-warning)}
+[data-iseo] .iseo-status[data-state="danger"]{color:var(--iseo-danger)}
+[data-iseo] .iseo-table-wrap{max-inline-size:100%;overflow:auto}
+[data-iseo] .iseo-table{border-collapse:collapse;width:100%;text-align:start;font-variant-numeric:tabular-nums}
+[data-iseo] .iseo-table :is(th,td){padding:8px 10px;text-align:start;border-block-end:1px solid var(--iseo-border);white-space:nowrap}
+[data-iseo] .iseo-table th{font-weight:600;color:var(--iseo-muted)}
+[data-iseo] .iseo-tablist{display:flex;gap:4px;flex-wrap:wrap;border-block-end:1px solid var(--iseo-border)}
+[data-iseo] .iseo-tab{font:inherit;min-block-size:var(--iseo-height);border:0;border-block-end:2px solid transparent;border-radius:var(--iseo-tabs-radius) var(--iseo-tabs-radius) 0 0;background:transparent;color:var(--iseo-muted);padding:6px 12px;cursor:pointer}
+[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:var(--iseo-accent);color:var(--iseo-text);font-weight:600}
+[data-iseo] .iseo-tab:disabled{opacity:.5;cursor:not-allowed}
+[data-iseo] [role="tabpanel"][hidden]{display:none!important}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-textarea,.iseo-choice,.iseo-tab){min-block-size:max(var(--iseo-touch),var(--iseo-height))}[data-iseo] .iseo-button{min-block-size:max(var(--iseo-touch),var(--iseo-button-height))}[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){min-block-size:max(var(--iseo-touch),var(--iseo-input-height))}[data-iseo] .iseo-button[data-icon-only]{min-inline-size:max(var(--iseo-touch),var(--iseo-button-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-switch,[data-iseo] .iseo-switch::before{transition:none}}
+@media(forced-colors:active){[data-iseo] .iseo-switch{appearance:auto;width:auto;height:auto}[data-iseo] .iseo-switch::before{display:none}[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:Highlight}}
+}
+@layer iseo.components{
+[data-iseo]{--iseo-dialog-radius:var(--iseo-panel);--iseo-popover-radius:var(--iseo-radius);--iseo-overlay-width:420px;}
+[data-iseo] .iseo-dialog{box-sizing:border-box;width:min(var(--iseo-overlay-width),calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;border:1px solid var(--iseo-border);border-radius:var(--iseo-dialog-radius);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-dialog::backdrop{background:rgb(0 0 0 / .42)}
+[data-iseo] .iseo-sheet{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:var(--iseo-dialog-radius) 0 0 var(--iseo-dialog-radius);}
+@media(max-width:600px){[data-iseo] .iseo-sheet{margin:auto 0 0;width:100%;max-width:100%;height:auto;max-height:85%;border-radius:var(--iseo-dialog-radius) var(--iseo-dialog-radius) 0 0}}
+[data-iseo] .iseo-popover{box-sizing:border-box;position:fixed;inset:auto;margin:0;z-index:var(--iseo-z-index-popover);max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:8px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);box-shadow:0 5px 18px #0002;}
+[data-iseo] .iseo-popover[data-iseo-exiting]{pointer-events:none;}
+[data-iseo] .iseo-popover[hidden],[data-iseo] .iseo-tooltip[hidden]{display:none!important}
+[data-iseo] .iseo-menuitem{display:block;width:100%;text-align:start;border:0;background:transparent;color:inherit;font:inherit;padding:8px 12px;border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-menuitem:is(:hover,:focus-visible){background:var(--iseo-subtle);outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-menuitem:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-tooltip-anchor{position:relative;display:inline-flex}
+[data-iseo] .iseo-tooltip{position:absolute;z-index:var(--iseo-z-index-popover);inset-block-start:100%;inset-inline-start:0;width:max-content;max-width:min(240px,70vw);padding:6px 10px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.4 var(--iseo-font);}
+[data-iseo] .iseo-segmented{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-subtle)}
+[data-iseo] .iseo-segment{position:relative;display:inline-flex;align-items:center;min-height:var(--iseo-height);border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-segment input{position:absolute;opacity:0;width:1px;height:1px;}
+[data-iseo] .iseo-segment span{display:flex;align-items:center;align-self:stretch;padding:0 12px;border-radius:inherit;}
+@supports selector(:has(>input:checked)){[data-iseo] .iseo-segment:has(>input:checked)>span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}}
+@supports not selector(:has(>input:checked)){[data-iseo] .iseo-segment input:checked+span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}}
+[data-iseo] .iseo-segment input:focus-visible+span{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-segment input:disabled+span{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-nav{display:flex;gap:4px;flex-wrap:wrap;}
+[data-iseo] .iseo-nav[data-orientation=vertical]{flex-direction:column;align-items:stretch;}
+[data-iseo] .iseo-nav a{display:flex;align-items:center;min-height:var(--iseo-height);padding:0 12px;color:var(--iseo-muted);text-decoration:none;border-radius:var(--iseo-radius);}
+[data-iseo] .iseo-nav a[aria-current=page]{background:var(--iseo-subtle);color:var(--iseo-text);font-weight:600;}
+[data-iseo] .iseo-nav a:focus-visible{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-toast:not(:empty){padding:10px 14px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-surface);color:var(--iseo-text);overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-menuitem,.iseo-segment,.iseo-nav a){min-height:max(var(--iseo-touch),var(--iseo-height))}}
+}
+@layer iseo.components {
+[data-iseo] .iseo-card{box-sizing:border-box;min-inline-size:0;background:var(--iseo-surface);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding)}
+[data-iseo] .iseo-container{box-sizing:border-box;width:100%;max-inline-size:var(--iseo-container-width,72rem);margin-inline:auto;padding-inline:var(--iseo-padding)}
+[data-iseo] .iseo-settings-row{display:flex;align-items:center;justify-content:space-between;gap:var(--iseo-space);padding-block:var(--iseo-space);min-inline-size:0;overflow-wrap:anywhere}
+[data-iseo] .iseo-settings-row+.iseo-settings-row{border-block-start:1px solid var(--iseo-border)}
+[data-iseo] .iseo-empty{text-align:center;padding:var(--iseo-padding);color:var(--iseo-muted);overflow-wrap:anywhere}
+[data-iseo] .iseo-skeleton{display:block;min-block-size:1em;background:var(--iseo-subtle);border-radius:var(--iseo-radius)}
+[data-iseo] .iseo-loading{display:inline-flex;align-items:center;gap:8px;color:var(--iseo-muted)}
+[data-iseo] .iseo-loading::before{content:"";width:.8em;height:.8em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%}
+}
+
+/* Pattern layout uses semantic roles and host-controlled availability. */
+[data-iseo-patterns] [data-pattern-indicator][role="tablist"] {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  overflow: auto;
+  gap: 4px;
+  padding: 3px;
+}
+
+[data-iseo-patterns] [data-pattern-indicator] [role="tab"] {
+  position: relative;
+  flex: 1;
+  min-inline-size: max-content;
+  padding: 9px 12px;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+[data-iseo-patterns] .iseo-pattern-marker {
+  z-index: -1;
+  border-radius: var(--iseo-pattern-radius, 8px);
+  background-color: var(--iseo-pattern-selection, #a2c7b548);
+}
+
+[data-iseo-patterns] .iseo-pattern-marker[data-variant="underline"] {
+  background-color: var(--iseo-pattern-accent, #548a76);
+}
+
+[data-iseo-patterns] .iseo-pattern-marker[data-variant="segment"] {
+  box-shadow: 0 1px 3px #0002;
+}
+
+[data-iseo-patterns] .iseo-number-visual {
+  display: inline-flex;
+  overflow: hidden;
+  vertical-align: bottom;
+  white-space: pre;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-iseo-patterns] .iseo-number-slot { display: block; }
+
+[data-iseo-patterns] [data-pattern-command-list] {
+  display: grid;
+  gap: 3px;
+  max-block-size: 320px;
+  overflow: auto;
+}
+
+[data-iseo-patterns] [data-pattern-command-list] button {
+  text-align: start;
+  cursor: pointer;
+  border: 0;
+  padding: 10px;
+  border-radius: 6px;
+  font: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+[data-iseo-patterns] [data-pattern-command-list] button[data-highlight="true"] {
+  background-color: var(--iseo-pattern-selection, #a2c7b548);
+}
+
+[data-iseo-patterns] :is([data-pattern-command-list], [data-pattern-indicator]) button:focus-visible {
+  outline: 2px solid var(--iseo-pattern-accent, #39856a);
+  outline-offset: -2px;
+}
+
+[data-iseo-patterns] [data-pattern-context] {
+  position: fixed;
+  z-index: 20;
+  max-inline-size: calc(100vw - 16px);
+  max-block-size: calc(100vh - 16px);
+  overflow: auto;
+  padding: 6px;
+  border: 1px solid var(--iseo-border, #e2e4e7);
+  border-radius: 8px;
+  background-color: var(--iseo-surface, Canvas);
+  box-shadow: 0 8px 24px #0002;
+}
+
+[data-iseo-patterns] [data-pattern-context] button {
+  display: block;
+  inline-size: 100%;
+  text-align: start;
+}
+
+[data-iseo-patterns] [data-dock-item] > [data-dock-icon] {
+  display: block;
+  pointer-events: none;
+  transform-origin: center bottom;
+  transform: scale(var(--iseo-dock-scale, 1));
+  transition: transform 120ms ease;
+}
+
+[data-iseo-patterns] [data-navigation-compact="true"] [data-nav-label] { display: none; }
+
+[data-iseo-patterns] [data-pattern-breadcrumb] ol {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] ol > li {
+  display: flex;
+  align-items: center;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] li + li::before {
+  content: "/";
+  margin-inline-end: 8px;
+  opacity: 0.6;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] details ol {
+  display: block;
+  padding: 8px;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] details li { display: block; gap: normal; }
+[data-iseo-patterns] [data-pattern-breadcrumb] details li + li::before { content: none; }
+
+[data-iseo-patterns] [data-diff-kind] {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding-block: 3px;
+  padding-inline: 6px;
+}
+
+[data-iseo-patterns] [data-diff-kind="added"] { border-inline-start: 2px solid #388661; }
+[data-iseo-patterns] [data-diff-kind="removed"] { border-inline-start: 2px solid #b35d55; }
+
+@media (forced-colors: active) {
+  [data-iseo-patterns] .iseo-pattern-marker { display: none; }
+  [data-iseo-patterns] :is([data-pattern-indicator] [aria-selected="true"], [data-pattern-command-list] [data-highlight="true"]) {
+    outline: 1px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-iseo-patterns] [data-dock-item] > [data-dock-icon] { transition: none; transform: none; }
+}
+
+.intro{padding:56px 0 30px}.intro h1{font-size:clamp(44px,7vw,80px);letter-spacing:-.07em;line-height:1;margin:0 0 20px}.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px}.pane{min-width:0;border:1px solid var(--line);background:var(--surface);padding:22px;border-radius:12px}.pane h2{font-size:20px;letter-spacing:-.03em;margin:0 0 18px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:16px}.fields label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;min-width:0}.fields input,.fields select,textarea{width:100%;min-width:0;border:1px solid var(--line);border-radius:6px;padding:8px;background:var(--paper);color:var(--ink)}.fields input[type=color]{height:40px;padding:4px}.fields input[type=range]{padding:0;accent-color:var(--green)}.note{font-size:13px;color:var(--muted)}.preview{background:var(--iseo-background);color:var(--iseo-text);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);font-size:var(--iseo-font-size);min-width:0}.preview h3{margin:0 0 14px;font-size:24px}.preview label{display:grid;gap:6px}.preview .kicker,.preview .note{color:var(--iseo-muted)}.balance{margin:20px 0;color:var(--iseo-text);background:var(--iseo-surface);border:1px solid var(--iseo-border);padding:var(--iseo-space);border-radius:var(--iseo-radius)}#number{font-size:clamp(24px,4vw,38px);font-weight:650;letter-spacing:-.04em;font-variant-numeric:tabular-nums}.tokens{display:grid;grid-template-columns:1fr auto;gap:5px 14px;margin-bottom:0;font-size:13px}.tokens dd{margin:0;font-variant-numeric:tabular-nums}.transfer{margin:18px 0 42px}.transfer textarea{display:block;resize:vertical;margin:8px 0 14px;font:13px/1.5 ui-monospace,monospace;white-space:pre;overflow:auto}.actions{gap:8px}.skip{position:absolute;top:-100px}.skip:focus{top:5px}.foot{padding-bottom:24px}@media(max-width:720px){.work{grid-template-columns:1fr}.pane{padding:16px}.intro{padding-top:35px}.fields{gap:12px}}@media(max-width:360px){.fields{grid-template-columns:1fr}}
+
+.control-section{margin-top:24px;border-top:1px solid var(--line);padding-top:14px}.control-section h3{font-size:15px;margin:0}.precision-controls{display:grid;gap:10px;margin-block:12px 18px}.precision-row{display:grid;grid-template-columns:minmax(0,1fr) 76px 64px;gap:4px 8px;align-items:center}.precision-row label{grid-column:1/-1;font-size:13px;font-weight:600}.precision-row input{min-width:0;width:100%;accent-color:var(--green)}.precision-row input[type=number]{padding:6px;border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:6px;font-size:13px}.precision-row button{padding:6px 4px;font-size:11px}.precision-row output{font-size:11px;color:var(--muted);grid-column:1/-1}.preview-pane{align-self:start;position:sticky;top:16px}@media(max-width:720px){.preview-pane{position:static}.precision-row{grid-template-columns:minmax(0,1fr) 72px 61px}}
+
+.preview-jump{display:none;font-size:13px;margin-bottom:12px}@media(max-width:720px){.preview-jump{display:inline-block}}
+</style><link href="../shell-foundation.css" rel="stylesheet"/><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../adaptive54.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../library/patterns/adaptive-pane.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../delivery-ux.css" rel="stylesheet"/><link href="../rc1-advanced.css" rel="stylesheet"/>
+<link href="../final-ux-rc1.css" rel="stylesheet"/><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">跳到正文</a><div class="site47-shell" data-iseo="" data-iseo-drawer-background=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI 首页" class="brand" data-brand-version="orbit-v0.1" href="../index.zh-CN.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="搜索" class="site53-search" href="../search.zh-CN.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="网站导航与偏好设置" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="主导航" class="site-nav" id="site47-nav"><a href="../index.zh-CN.html">首页</a><a href="../docs/index.zh-CN.html">文档</a><a aria-current="page" href="../playground.zh-CN.html">组件</a><a href="../api-reference.zh-CN.html">API</a><a href="../search.zh-CN.html">站内搜索</a><a href="../release-status.zh-CN.html">版本</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="语言" class="preference-pill language-pill"><a aria-current="page" aria-label="简体中文" data-shared-anchors="accent adaptive53-drawer adaptive53-title add appearance appearance-dark appearance-light appearance-system apply controls curve download effective geometry-controls geometry-title glyph json live-preview main motion-controls motion-title name number policy preset profile refresh reset result retained scale scope site47-nav site47-preferences theme themeMode toggle-icon" href="index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-label="English" data-shared-anchors="accent adaptive53-drawer adaptive53-title add appearance appearance-dark appearance-light appearance-system apply controls curve download effective geometry-controls geometry-title glyph json live-preview main motion-controls motion-title name number policy preset profile refresh reset result retained scale scope site47-nav site47-preferences theme themeMode toggle-icon" href="index.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="外观" class="preference-pill appearance-pill"><input aria-label="浅色" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="浅色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="深色" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="深色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="跟随系统" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="跟随系统"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame" data-iseo-drawer-background=""><details class="site53-secondary" data-iseo-disclosure-motion="" open=""><summary>关于此演示</summary><p class="site40-demo-note">交互演示 · 可自由调整参数。演示主题与网站主题相互独立。</p><header class="mast wrap site40-old-mast"><nav aria-label="工作台导航"><a href="../docs/index.zh-CN.html">文档</a><a href="../compare/index.zh-CN.html">对比</a></nav><button aria-pressed="false" class="plain" data-site40-redundant="true" id="theme">深色</button></header><p class="site575-demo-version">Iseo UI · 私有预览</p></details><main class="wrap" id="main" tabindex="-1"><section class="intro"><p class="kicker">工作台 / 设计 DNA</p><h1>每个细节，都可以有自己的风格</h1><p class="lede">从预设开始，按需微调每项设计参数，打造自己的界面风格。</p><p class="note">私有预览 · 配置不会自动保存，也不会联网。</p></section><button aria-controls="adaptive53-drawer" aria-expanded="false" class="iseo-adaptive-trigger" data-adaptive53-trigger="" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M3 6h3m4 0h11M3 12h10m4 0h4M3 18h6m4 0h8"></path><circle cx="8" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="11" cy="18" r="2"></circle></svg>调整参数</button><div class="work" data-adaptive53-workspace=""><section class="pane" data-adaptive53-panel="" id="controls"><h2>设计 DNA</h2><a class="preview-jump" href="#live-preview">前往实时预览</a><div class="fields"><label>设计名称<input data-iseo-boundary-field="" id="name" maxlength="80"/></label><label>外观<select data-iseo-boundary-field="" id="appearance"><option value="light">浅色</option><option value="dark">深色</option><option value="system">跟随系统</option></select></label><label>预设<select data-iseo-boundary-field="" id="preset"><option value="precision">标准</option><option value="soft">柔和</option><option value="compact">紧凑</option></select></label><label>强调色<input id="accent" type="color"/></label><label>动效预设<select data-iseo-boundary-field="" id="profile"><option value="custom">自定义</option><option value="lite">轻量 · 即时</option><option value="balanced">均衡 · 淡入淡出</option><option value="enhanced">增强 · 扩散</option></select></label></div><section aria-labelledby="geometry-title" class="control-section"><h3 id="geometry-title">几何与排版</h3><p class="note">拖动滑块或直接输入数值。“继承”显示当前生效的设计变量；自定义值被动效预设覆盖时，同时显示生效值。要让自定义动效时长直接生效，请选择“自定义”动效预设。</p><div class="precision-controls" id="geometry-controls"></div></section><section aria-labelledby="motion-title" class="control-section"><h3 id="motion-title">动效调节</h3><p class="note">强度按比例调整实际时长。预设可以覆盖自定义值；0% 为即时切换，缓动曲线与缩放仍采用独立选项。</p><div class="precision-controls" id="motion-controls"></div><div class="fields"><label>缓动<select data-iseo-boundary-field="" id="curve"><option value="">继承</option><option value="standard">标准</option><option value="smooth">平滑</option><option value="linear">线性</option></select></label><label>按压缩放<select data-iseo-boundary-field="" id="scale"><option value="">继承</option><option value="1">1</option><option value="0.98">0.98</option><option value="0.95">0.95</option></select></label><label>全局主题过渡<select data-iseo-boundary-field="" id="themeMode"><option value="">继承</option><option value="instant">即时</option><option value="fade">淡入淡出</option><option value="reveal">扩散</option></select></label></div></section><p class="note" id="policy" role="status"></p><button class="plain" id="reset">重置设计</button></section><section class="pane preview-pane" id="live-preview"><h2>实时组件预览</h2><a class="preview-jump" href="#controls">返回设计参数</a><div class="preview" data-iseo="" data-iseo-patterns="" data-iseo-unified="" id="scope"><p class="kicker">工作区</p><h3>概览</h3><label>工作区名称<input class="iseo-input" id="retained" value="Fieldwork"/></label><div class="balance"><small>示例余额</small><div id="number"></div></div><div class="actions"><button class="iseo-button" data-variant="primary" id="add">+ $12.35</button><button aria-pressed="false" class="iseo-button" id="toggle-icon"><svg height="24" id="glyph" stroke="currentColor" stroke-linecap="round" stroke-width="1.75" viewbox="0 0 24 24" width="24"><line x1="5" y1="7" x2="19" y2="7"></line><line x1="5" y1="17" x2="19" y2="17"></line></svg> 菜单图标</button></div><p class="note">设计变化不会重置业务状态。局部主题即时切换；全局扩散和淡入淡出在这里仅保存为配置，不作演示。</p></div><dl class="tokens" id="effective"></dl></section></div><section class="pane transfer"><h2>在项目间复用设计</h2><p class="note">编辑或粘贴设计 DNA JSON，再应用配置。无效配置不会改变实时预览，仅在主动操作时导出。</p><label for="json">设计 DNA JSON</label><textarea data-iseo-boundary-field="" id="json" maxlength="16384" rows="14" spellcheck="false"></textarea><div class="actions"><button class="plain" id="apply">应用配置</button><button class="plain" id="refresh">恢复当前 JSON</button><button class="plain" id="download">下载当前设计配置</button></div><p class="note" id="result" role="status"></p></section></main><footer class="wrap foot site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · 私有预览版<a href="../release-status.zh-CN.html">版本信息</a></footer></div><script src="../ux-rc1-demo.js"></script>
+<script>(()=>{const b=document.querySelector('#theme');b.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';b.setAttribute('aria-pressed',String(dark));b.textContent=dark?'Light':'Dark'})})();
+
+const coreTheme=(()=>{
+// Generated from tokens.json
+const defaults=Object.freeze({"schema":1,"primitive":{"space":[0,4,8,12,16,20,24,32,48],"radius":[0,4,6,8,12,16,24,32],"fontSize":[12,13,14,16,18,20,24,32],"lineHeight":{"tight":1.25,"normal":1.5,"relaxed":1.65},"fontWeight":{"normal":400,"medium":500,"semibold":600},"zIndex":{"base":0,"sticky":10,"popover":20,"modal":30,"toast":40}},"semantic":{"light":{"background":"#ffffff","surface":"#ffffff","subtle":"#f3f4f5","border":"#e2e4e7","control-border":"#858b94","text":"#24272c","muted":"#626a75","accent":"#356ce0","danger":"#b62e3b","success":"#17744f","warning":"#92600b","focus":"#24272c","accent-hover":"#2859c4","disabled":"#f3f4f5","disabled-text":"#626a75"},"dark":{"background":"#17191c","surface":"#1e2126","subtle":"#24272c","border":"#33373d","control-border":"#858b94","text":"#e9ebef","muted":"#a4aab3","accent":"#739bf5","danger":"#eb8690","success":"#6bd5a2","warning":"#e6b66b","focus":"#e9ebef","accent-hover":"#8cabfa","disabled":"#30343b","disabled-text":"#a4aab3"}},"presets":{"precision":{"radius":7,"panel":12,"height":36,"space":12,"padding":20},"soft":{"radius":12,"panel":17,"height":42,"space":18,"padding":24},"compact":{"radius":5,"panel":8,"height":32,"space":8,"padding":14}},"motion":{"base":150,"press":150,"indicator":220,"overlay":200,"navigation":280,"reveal":320,"fade":180,"scale":0.98,"easing":"cubic-bezier(.2,0,0,1)"}});
+
+const { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides } = (() => {
+const themeNames = ['light', 'dark', 'system'];
+const presetNames = ['precision', 'soft', 'compact'];
+const themeModes = ['reveal', 'fade', 'instant'];
+const curves = { standard: 'cubic-bezier(.2,0,0,1)', smooth: 'cubic-bezier(.16,1,.3,1)', linear: 'linear' };
+const geometryLimits = { radius: [0, 24], panel: [0, 32], height: [32, 52], space: [4, 36], padding: [8, 36] };
+const fastLimits = { press: [0, 800], indicator: [0, 800], overlay: [0, 800], navigation: [0, 800] };
+const motionLimits = { base: [0, 400], ...fastLimits, reveal: [80, 800], fade: [80, 800] };
+const overrideLimits = {
+  'button-radius': [0, 24], 'button-height': [32, 52], 'input-radius': [0, 24], 'input-height': [32, 52],
+  'tabs-radius': [0, 24], 'switch-width': [32, 64], 'switch-height': [18, 32], 'dialog-radius': [0, 32],
+  'popover-radius': [0, 32], 'overlay-width': [240, 960],
+};
+const ownedTiming = [
+  ...Object.keys(motionLimits), 'scale', 'easing', 'button-transition', 'switch-transition', 'thumb-transition',
+];
+
+function fields(value, allowed) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new Error('Invalid config object');
+  }
+  const entries = [];
+  for (const name of Reflect.ownKeys(value)) {
+    const field = Object.getOwnPropertyDescriptor(value, name);
+    if (!allowed.includes(name) || !field.enumerable || !Object.hasOwn(field, 'value')) {
+      throw new Error('Invalid or unknown config field');
+    }
+    entries.push([name, field.value]);
+  }
+  return Object.fromEntries(entries);
+}
+
+function integer(value, [lower, upper], label) {
+  if (!Number.isInteger(value) || value < lower || value > upper) throw new Error('Invalid ' + label);
+  return value;
+}
+
+function option(value, choices) {
+  if (!choices.includes(value)) throw new Error('Invalid option');
+  return value;
+}
+
+function color(hex) {
+  if (typeof hex !== 'string' || !/^#[0-9a-f]{6}$/iu.test(hex)) throw new Error('Expected hex color');
+  return hex.toLowerCase();
+}
+
+function verifyMotion(input) {
+  const motion = fields(input, [...Object.keys(motionLimits), 'scale', 'curve', 'themeMode']);
+  return Object.fromEntries(Object.entries(motion).map(([key, value]) => {
+    if (key === 'scale') return [key, option(value, [1, 0.98, 0.95])];
+    if (key === 'curve') return [key, option(value, Object.keys(curves))];
+    if (key === 'themeMode') return [key, option(value, themeModes)];
+    return [key, integer(value, motionLimits[key], key)];
+  }));
+}
+
+function checkGeometry(input) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(geometryLimits)))
+    .map(([key, value]) => [key, integer(value, geometryLimits[key], key)]));
+}
+
+function onColor(hex) {
+  const text = color(hex);
+  const weights = [0.2126, 0.7152, 0.0722];
+  const luminance = weights.reduce((total, weight, index) => {
+    const channel = Number.parseInt(text.slice(index * 2 + 1, index * 2 + 3), 16) / 255;
+    return total + weight * (channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+  }, 0);
+  return luminance > 0.179 ? '#000000' : '#ffffff';
+}
+
+function validate(input = { schema: 2 }) {
+  const config = fields(input, ['schema', 'theme', 'preset', 'accent', 'fontSize', 'geometry', 'motion']);
+  if (!Object.hasOwn(config, 'schema') || config.schema !== 2) throw new Error('Unsupported schema');
+  const named = (key, fallback, choices) => Object.hasOwn(config, key) ? option(config[key], choices) : fallback;
+  const result = {
+    schema: 2,
+    theme: named('theme', 'system', themeNames),
+    preset: named('preset', 'precision', presetNames),
+    geometry: Object.hasOwn(config, 'geometry') ? checkGeometry(config.geometry) : {},
+    motion: Object.hasOwn(config, 'motion') ? verifyMotion(config.motion) : {},
+  };
+  if (Object.hasOwn(config, 'accent')) result.accent = color(config.accent);
+  if (Object.hasOwn(config, 'fontSize')) result.fontSize = integer(config.fontSize, [12, 24], 'fontSize');
+  return result;
+}
+
+function migrateGallery(input) {
+  const value = fields(input, ['schema', 'preset', 'accent', 'themeMotion', 'durations', 'tokens', 'curve', 'fontSize', 'motionOverrides']);
+  if (!Object.hasOwn(value, 'schema') || value.schema !== 1) throw new Error('Not a gallery schema 1 configuration');
+  const { motion: base, ...geometry } = fields(value.tokens, [...Object.keys(geometryLimits), 'motion']);
+  const { reveal, fade } = fields(value.durations, ['reveal', 'fade']);
+  const optional = Object.hasOwn(value, 'motionOverrides')
+    ? fields(value.motionOverrides, [...Object.keys(fastLimits), 'scale']) : {};
+  const timings = Object.fromEntries(Object.entries(optional).filter(([, v]) => v !== null));
+  return validate({
+    schema: 2, preset: value.preset, accent: value.accent, fontSize: value.fontSize, geometry,
+    motion: { base, reveal, fade, curve: value.curve, themeMode: value.themeMotion, ...timings },
+  });
+}
+
+function styleEnvironment(scope) {
+  if (!scope?.matches?.('[data-iseo]')) throw new TypeError('Iseo scope required');
+  return scope.style;
+}
+
+function applyTheme(scope, input) {
+  const style = styleEnvironment(scope);
+  const config = validate(input);
+  scope.dataset.iseoTheme = config.theme;
+  scope.dataset.iseoPreset = config.preset;
+  scope.dataset.iseoThemeMotion = config.motion.themeMode ?? 'reveal';
+  const put = (key, value) => style.setProperty('--iseo-' + key, value);
+  for (const key of ['accent', 'on-accent', 'font-size', ...Object.keys(geometryLimits), ...ownedTiming]) {
+    style.removeProperty('--iseo-' + key);
+  }
+  if (config.accent !== undefined) {
+    put('accent', config.accent);
+    put('on-accent', onColor(config.accent));
+  }
+  if (config.fontSize !== undefined) put('font-size', config.fontSize + 'px');
+  for (const [key, value] of Object.entries(config.geometry)) put(key, value + 'px');
+  const { motion } = config;
+  const base = motion.base ?? 150;
+  const effective = {
+    base,
+    press: motion.press ?? base,
+    indicator: motion.indicator ?? Math.round(base * 220 / 150),
+    overlay: motion.overlay ?? Math.round(base * 200 / 150),
+    navigation: motion.navigation ?? 280,
+  };
+  for (const [key, value] of Object.entries(effective)) put(key, (base === 0 ? 0 : value) + 'ms');
+  for (const key of ['reveal', 'fade']) {
+    if (motion[key] !== undefined) put(key, motion[key] + 'ms');
+  }
+  if (base === 0) {
+    put('scale', 1);
+    for (const key of ['button-transition', 'switch-transition', 'thumb-transition']) put(key, 'none');
+  } else if (motion.scale !== undefined) put('scale', motion.scale);
+  if (motion.curve !== undefined) put('easing', curves[motion.curve]);
+  return config;
+}
+
+function validateComponentOverrides(input = {}) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(overrideLimits)))
+    .map(([key, value]) => [key, integer(value, overrideLimits[key], 'component override ' + key)]));
+}
+
+function applyComponentOverrides(scope, input) {
+  const style = styleEnvironment(scope);
+  const override = validateComponentOverrides(input);
+  for (const key of Object.keys(overrideLimits)) style.removeProperty('--iseo-' + key);
+  for (const [key, value] of Object.entries(override)) style.setProperty('--iseo-' + key, value + 'px');
+  return override;
+}
+
+return { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides };
+})();
+
+return {onColor,validate,migrateGallery,applyTheme,validateComponentOverrides,applyComponentOverrides};})();
+const bridge=(()=>{
+const {applyTheme,validate}=coreTheme;
+const { applyUnifiedTheme, readUnifiedMotion } = (() => {
+const { applyTheme } = (() => {
+const themeNames = ['light', 'dark', 'system'];
+const presetNames = ['precision', 'soft', 'compact'];
+const themeModes = ['reveal', 'fade', 'instant'];
+const curves = { standard: 'cubic-bezier(.2,0,0,1)', smooth: 'cubic-bezier(.16,1,.3,1)', linear: 'linear' };
+const geometryLimits = { radius: [0, 24], panel: [0, 32], height: [32, 52], space: [4, 36], padding: [8, 36] };
+const fastLimits = { press: [0, 800], indicator: [0, 800], overlay: [0, 800], navigation: [0, 800] };
+const motionLimits = { base: [0, 400], ...fastLimits, reveal: [80, 800], fade: [80, 800] };
+const overrideLimits = {
+  'button-radius': [0, 24], 'button-height': [32, 52], 'input-radius': [0, 24], 'input-height': [32, 52],
+  'tabs-radius': [0, 24], 'switch-width': [32, 64], 'switch-height': [18, 32], 'dialog-radius': [0, 32],
+  'popover-radius': [0, 32], 'overlay-width': [240, 960],
+};
+const ownedTiming = [
+  ...Object.keys(motionLimits), 'scale', 'easing', 'button-transition', 'switch-transition', 'thumb-transition',
+];
+
+function fields(value, allowed) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new Error('Invalid config object');
+  }
+  const entries = [];
+  for (const name of Reflect.ownKeys(value)) {
+    const field = Object.getOwnPropertyDescriptor(value, name);
+    if (!allowed.includes(name) || !field.enumerable || !Object.hasOwn(field, 'value')) {
+      throw new Error('Invalid or unknown config field');
+    }
+    entries.push([name, field.value]);
+  }
+  return Object.fromEntries(entries);
+}
+
+function integer(value, [lower, upper], label) {
+  if (!Number.isInteger(value) || value < lower || value > upper) throw new Error('Invalid ' + label);
+  return value;
+}
+
+function option(value, choices) {
+  if (!choices.includes(value)) throw new Error('Invalid option');
+  return value;
+}
+
+function color(hex) {
+  if (typeof hex !== 'string' || !/^#[0-9a-f]{6}$/iu.test(hex)) throw new Error('Expected hex color');
+  return hex.toLowerCase();
+}
+
+function verifyMotion(input) {
+  const motion = fields(input, [...Object.keys(motionLimits), 'scale', 'curve', 'themeMode']);
+  return Object.fromEntries(Object.entries(motion).map(([key, value]) => {
+    if (key === 'scale') return [key, option(value, [1, 0.98, 0.95])];
+    if (key === 'curve') return [key, option(value, Object.keys(curves))];
+    if (key === 'themeMode') return [key, option(value, themeModes)];
+    return [key, integer(value, motionLimits[key], key)];
+  }));
+}
+
+function checkGeometry(input) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(geometryLimits)))
+    .map(([key, value]) => [key, integer(value, geometryLimits[key], key)]));
+}
+
+function onColor(hex) {
+  const text = color(hex);
+  const weights = [0.2126, 0.7152, 0.0722];
+  const luminance = weights.reduce((total, weight, index) => {
+    const channel = Number.parseInt(text.slice(index * 2 + 1, index * 2 + 3), 16) / 255;
+    return total + weight * (channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+  }, 0);
+  return luminance > 0.179 ? '#000000' : '#ffffff';
+}
+
+function validate(input = { schema: 2 }) {
+  const config = fields(input, ['schema', 'theme', 'preset', 'accent', 'fontSize', 'geometry', 'motion']);
+  if (!Object.hasOwn(config, 'schema') || config.schema !== 2) throw new Error('Unsupported schema');
+  const named = (key, fallback, choices) => Object.hasOwn(config, key) ? option(config[key], choices) : fallback;
+  const result = {
+    schema: 2,
+    theme: named('theme', 'system', themeNames),
+    preset: named('preset', 'precision', presetNames),
+    geometry: Object.hasOwn(config, 'geometry') ? checkGeometry(config.geometry) : {},
+    motion: Object.hasOwn(config, 'motion') ? verifyMotion(config.motion) : {},
+  };
+  if (Object.hasOwn(config, 'accent')) result.accent = color(config.accent);
+  if (Object.hasOwn(config, 'fontSize')) result.fontSize = integer(config.fontSize, [12, 24], 'fontSize');
+  return result;
+}
+
+function migrateGallery(input) {
+  const value = fields(input, ['schema', 'preset', 'accent', 'themeMotion', 'durations', 'tokens', 'curve', 'fontSize', 'motionOverrides']);
+  if (!Object.hasOwn(value, 'schema') || value.schema !== 1) throw new Error('Not a gallery schema 1 configuration');
+  const { motion: base, ...geometry } = fields(value.tokens, [...Object.keys(geometryLimits), 'motion']);
+  const { reveal, fade } = fields(value.durations, ['reveal', 'fade']);
+  const optional = Object.hasOwn(value, 'motionOverrides')
+    ? fields(value.motionOverrides, [...Object.keys(fastLimits), 'scale']) : {};
+  const timings = Object.fromEntries(Object.entries(optional).filter(([, v]) => v !== null));
+  return validate({
+    schema: 2, preset: value.preset, accent: value.accent, fontSize: value.fontSize, geometry,
+    motion: { base, reveal, fade, curve: value.curve, themeMode: value.themeMotion, ...timings },
+  });
+}
+
+function styleEnvironment(scope) {
+  if (!scope?.matches?.('[data-iseo]')) throw new TypeError('Iseo scope required');
+  return scope.style;
+}
+
+function applyTheme(scope, input) {
+  const style = styleEnvironment(scope);
+  const config = validate(input);
+  scope.dataset.iseoTheme = config.theme;
+  scope.dataset.iseoPreset = config.preset;
+  scope.dataset.iseoThemeMotion = config.motion.themeMode ?? 'reveal';
+  const put = (key, value) => style.setProperty('--iseo-' + key, value);
+  for (const key of ['accent', 'on-accent', 'font-size', ...Object.keys(geometryLimits), ...ownedTiming]) {
+    style.removeProperty('--iseo-' + key);
+  }
+  if (config.accent !== undefined) {
+    put('accent', config.accent);
+    put('on-accent', onColor(config.accent));
+  }
+  if (config.fontSize !== undefined) put('font-size', config.fontSize + 'px');
+  for (const [key, value] of Object.entries(config.geometry)) put(key, value + 'px');
+  const { motion } = config;
+  const base = motion.base ?? 150;
+  const effective = {
+    base,
+    press: motion.press ?? base,
+    indicator: motion.indicator ?? Math.round(base * 220 / 150),
+    overlay: motion.overlay ?? Math.round(base * 200 / 150),
+    navigation: motion.navigation ?? 280,
+  };
+  for (const [key, value] of Object.entries(effective)) put(key, (base === 0 ? 0 : value) + 'ms');
+  for (const key of ['reveal', 'fade']) {
+    if (motion[key] !== undefined) put(key, motion[key] + 'ms');
+  }
+  if (base === 0) {
+    put('scale', 1);
+    for (const key of ['button-transition', 'switch-transition', 'thumb-transition']) put(key, 'none');
+  } else if (motion.scale !== undefined) put('scale', motion.scale);
+  if (motion.curve !== undefined) put('easing', curves[motion.curve]);
+  return config;
+}
+
+function validateComponentOverrides(input = {}) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(overrideLimits)))
+    .map(([key, value]) => [key, integer(value, overrideLimits[key], 'component override ' + key)]));
+}
+
+function applyComponentOverrides(scope, input) {
+  const style = styleEnvironment(scope);
+  const override = validateComponentOverrides(input);
+  for (const key of Object.keys(overrideLimits)) style.removeProperty('--iseo-' + key);
+  for (const [key, value] of Object.entries(override)) style.setProperty('--iseo-' + key, value + 'px');
+  return override;
+}
+
+return { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides };
+})();
+
+const motionChannels = ['base', 'indicator', 'press', 'overlay', 'navigation'];
+
+function checkScope(scope) {
+  if (!scope?.matches?.('[data-iseo][data-iseo-unified]')) {
+    throw new TypeError('Expected a connected unified scope');
+  }
+}
+
+function readDuration(style, channel) {
+  const token = style.getPropertyValue(`--iseo-${channel}`).trim();
+  const duration = Number(token.slice(0, -2));
+  if (!/^\d+(?:\.\d+)?ms$/.test(token)) {
+    throw new TypeError(`Missing Core motion token: ${channel}`);
+  }
+  if (!Number.isFinite(duration) || duration > 800) throw new RangeError('Invalid Core duration');
+  return duration;
+}
+
+function applyUnifiedTheme(scope, input) {
+  checkScope(scope);
+  return applyTheme(scope, input);
+}
+
+function readUnifiedMotion(scope) {
+  checkScope(scope);
+  const view = scope.ownerDocument.defaultView;
+  const style = view.getComputedStyle(scope);
+  const reduced = view.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const durations = motionChannels.map(channel => [channel, readDuration(style, channel)]);
+  const effective = durations.map(([channel, ms]) => [channel, reduced ? 0 : ms]);
+  return Object.freeze({ ...Object.fromEntries(effective), reduced });
+}
+
+return { applyUnifiedTheme, readUnifiedMotion };
+})();
+
+return {readUnifiedMotion,applyUnifiedTheme};})();
+const motion=(()=>{/* Generated RC1 private adapter; exact package provenance in integration.json. */
+const defs={"src/motion.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.mountTooltipPlacement = exports.mountRangeProgressGroup = exports.mountRangeProgress = exports.mountLineMorph = exports.mountNumberFlow = void 0;
+var number_flow_mjs_1 = require("./number-flow.mjs");
+Object.defineProperty(exports, "mountNumberFlow", { enumerable: true, get: function () { return number_flow_mjs_1.mountNumberFlow; } });
+var motion_rest_mjs_1 = require("./motion-rest.mjs");
+Object.defineProperty(exports, "mountLineMorph", { enumerable: true, get: function () { return motion_rest_mjs_1.mountLineMorph; } });
+Object.defineProperty(exports, "mountRangeProgress", { enumerable: true, get: function () { return motion_rest_mjs_1.mountRangeProgress; } });
+Object.defineProperty(exports, "mountRangeProgressGroup", { enumerable: true, get: function () { return motion_rest_mjs_1.mountRangeProgressGroup; } });
+Object.defineProperty(exports, "mountTooltipPlacement", { enumerable: true, get: function () { return motion_rest_mjs_1.mountTooltipPlacement; } });
+
+},
+"src/number-flow.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.mountNumberFlow = mountNumberFlow;
+// Private candidate: formatting and DOM/WAAPI contract; reviewed legacy.
+const owners = new WeakSet();
+const validDuration = x => Number.isFinite(x) && x >= 0 && x <= 800;
+function mountNumberFlow(root, { initial = 0, locale, format = {}, duration = 180 } = {}) {
+    if (!root?.ownerDocument || owners.has(root) || !Number.isFinite(initial) || !validDuration(duration))
+        throw new TypeError('Invalid NumberFlow');
+    const doc = root.ownerDocument, view = doc.defaultView, fmt = new Intl.NumberFormat(locale, format), media = view.matchMedia('(prefers-reduced-motion: reduce)');
+    let current = initial, displayed = '', disposed = false, effects = new Set();
+    function stop() { const prior = effects; effects = new Set(); for (const animation of prior)
+        animation.cancel(); }
+    function render(next) {
+        const label = fmt.format(next), old = Array.from(displayed), symbols = Array.from(label), direction = next >= current ? 1 : -1;
+        const accessible = doc.createElement('span'), visible = doc.createElement('span');
+        accessible.textContent = label;
+        Object.assign(accessible.style, { position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clipPath: 'inset(50%)', whiteSpace: 'nowrap' });
+        visible.className = 'iseo-number-visual';
+        visible.setAttribute('aria-hidden', 'true');
+        stop();
+        root.replaceChildren(accessible, visible);
+        current = next;
+        displayed = label;
+        if (view.getComputedStyle(root).direction === 'rtl' || /[\u0590-\u08ff\u200e\u200f\u061c]/u.test(label)) {
+            visible.textContent = label;
+            return;
+        }
+        for (const [i, symbol] of symbols.entries()) {
+            const cell = doc.createElement('span');
+            cell.className = 'iseo-number-slot';
+            cell.textContent = symbol;
+            visible.append(cell);
+            if (duration && !media.matches && symbols.length === old.length && old[i] !== symbol && /\p{Nd}/u.test(symbol) && typeof cell.animate === 'function') {
+                try {
+                    effects.add(cell.animate([{ transform: `translateY(${direction * 65}%)`, opacity: .2 }, { transform: 'none', opacity: 1 }], { duration, easing: 'cubic-bezier(.2,.7,.3,1)' }));
+                }
+                catch { /* static fallback */ }
+            }
+        }
+    }
+    owners.add(root);
+    try {
+        media.addEventListener?.('change', stop);
+        render(initial);
+    }
+    catch (error) {
+        media.removeEventListener?.('change', stop);
+        owners.delete(root);
+        stop();
+        throw error;
+    }
+    return { get value() { return current; }, set(next) { if (disposed)
+            return false; if (!Number.isFinite(next))
+            throw new TypeError('Finite number required'); if (next !== current)
+            render(next); return true; }, setDuration(ms) { if (!validDuration(ms))
+            throw new RangeError('Duration'); duration = ms; stop(); }, dispose() { if (disposed)
+            return; disposed = true; try {
+            stop();
+        }
+        finally {
+            media.removeEventListener?.('change', stop);
+            root.replaceChildren(doc.createTextNode(displayed));
+            owners.delete(root);
+        } } };
+}
+
+},
+"src/motion-rest.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.mountLineMorph = mountLineMorph;
+exports.mountRangeProgress = mountRangeProgress;
+exports.mountRangeProgressGroup = mountRangeProgressGroup;
+exports.mountTooltipPlacement = mountTooltipPlacement;
+// Private, source-aware candidate; see evidence/provenance.json. Not clean-room.
+const lineOwners = new WeakSet(), tipOwners = new WeakSet();
+const coordinateNames = ['x1', 'y1', 'x2', 'y2'];
+const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
+const durationValid = n => Number.isFinite(n) && n >= 0 && n <= 800;
+const snapshotStyles = (el, keys) => keys.map(key => ({ key, value: el.style.getPropertyValue(key), priority: el.style.getPropertyPriority(key) }));
+const restoreStyles = (el, items) => { for (const { key, value, priority } of items)
+    value ? el.style.setProperty(key, value, priority) : el.style.removeProperty(key); };
+const restoreAttr = (el, key, value) => value === null ? el.removeAttribute(key) : el.setAttribute(key, value);
+function mountLineMorph(svg, { from, to, duration = 220 } = {}) {
+    const lines = Array.from(svg?.querySelectorAll?.('line') ?? []);
+    const valid = geometry => Array.isArray(geometry) && geometry.length === lines.length && geometry.every(row => Array.isArray(row) && row.length === 4 && row.every(Number.isFinite));
+    if (!lines.length || lineOwners.has(svg) || !valid(from) || !valid(to) || !durationValid(duration))
+        throw new TypeError('Invalid line morph');
+    const points = [from, to].map(g => g.map(row => Array.from(row))), w = svg.ownerDocument.defaultView, media = w.matchMedia('(prefers-reduced-motion: reduce)');
+    const prior = lines.map(line => coordinateNames.map(key => line.getAttribute(key)));
+    let chosen = 0, pending = null, generation = 0, closed = false;
+    const draw = geometry => geometry.forEach((row, i) => row.forEach((n, j) => lines[i].setAttribute(coordinateNames[j], String(n))));
+    const stop = () => { generation++; if (pending !== null)
+        w.cancelAnimationFrame(pending); pending = null; };
+    const finish = () => { if (closed)
+        return; stop(); draw(points[chosen]); };
+    lineOwners.add(svg);
+    try {
+        media.addEventListener?.('change', finish);
+        draw(points[0]);
+    }
+    catch (error) {
+        stop();
+        media.removeEventListener?.('change', finish);
+        lineOwners.delete(svg);
+        prior.forEach((r, i) => r.forEach((v, j) => restoreAttr(lines[i], coordinateNames[j], v)));
+        throw error;
+    }
+    return {
+        set(next) {
+            if (closed)
+                return false;
+            chosen = next ? 1 : 0;
+            stop();
+            const goal = points[chosen];
+            if (!duration || media.matches) {
+                draw(goal);
+                return true;
+            }
+            const start = lines.map(line => coordinateNames.map(key => Number(line.getAttribute(key)))), began = w.performance.now(), serial = generation;
+            const tick = now => {
+                if (closed || serial !== generation)
+                    return;
+                pending = null;
+                const f = clamp((now - began) / duration, 0, 1), eased = 1 - (1 - f) ** 3;
+                draw(start.map((row, i) => row.map((n, j) => n + (goal[i][j] - n) * eased)));
+                if (f < 1)
+                    pending = w.requestAnimationFrame(tick);
+            };
+            pending = w.requestAnimationFrame(tick);
+            return true;
+        },
+        setDuration(ms) { if (!durationValid(ms))
+            throw new RangeError('Duration'); duration = ms; finish(); },
+        dispose() { if (closed)
+            return; finish(); closed = true; media.removeEventListener?.('change', finish); lineOwners.delete(svg); }
+    };
+}
+const rangeMarker = 'data-iseo-range-progress', rangeQuery = 'input[type=range]';
+const rangeKeys = ['--iseo-range-progress', '--iseo-range-fraction'];
+function mountRangeProgress(input, { trackProgrammatic = false } = {}) {
+    const w = input?.ownerDocument?.defaultView;
+    if (!w || !input.matches(rangeQuery) || input.hasAttribute(rangeMarker))
+        throw new TypeError('Invalid or mounted range');
+    const saved = snapshotStyles(input, rangeKeys), life = new w.AbortController(), patches = new Map();
+    let stopped = false, frame = null, observer;
+    function refresh() {
+        if (stopped)
+            return;
+        const a = input.min === '' ? 0 : Number(input.min), b = input.max === '' ? 100 : Number(input.max), v = input.valueAsNumber;
+        const fraction = [a, b, v].every(Number.isFinite) && b > a ? clamp((v - a) / (b - a), 0, 1) : 0;
+        input.style.setProperty(rangeKeys[0], `${fraction * 100}%`);
+        input.style.setProperty(rangeKeys[1], String(fraction));
+    }
+    function resetSoon(event) { if (event.target !== input.form || frame !== null)
+        return; frame = w.requestAnimationFrame(() => { frame = null; refresh(); }); }
+    function patch(key) {
+        if (Object.hasOwn(input, key))
+            return;
+        const native = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, key);
+        if (!native)
+            return;
+        let desc;
+        if (native.set)
+            desc = { configurable: true, enumerable: native.enumerable, get() { return native.get.call(this); }, set(value) { native.set.call(this, value); if (this === input)
+                    refresh(); } };
+        else if (typeof native.value === 'function')
+            desc = { configurable: true, enumerable: native.enumerable, writable: true, value: function (...args) { const result = native.value.apply(this, args); if (this === input)
+                    refresh(); return result; } };
+        if (desc)
+            try {
+                Object.defineProperty(input, key, desc);
+                patches.set(key, desc);
+            }
+            catch { /* host owns inaccessible descriptor */ }
+    }
+    function dispose() {
+        if (stopped)
+            return;
+        stopped = true;
+        observer?.disconnect();
+        life.abort();
+        if (frame !== null)
+            w.cancelAnimationFrame(frame);
+        for (const [key, old] of patches) {
+            const now = Object.getOwnPropertyDescriptor(input, key);
+            if (now?.configurable && (old.set ? now.set === old.set && now.get === old.get : now.value === old.value))
+                delete input[key];
+        }
+        input.removeAttribute(rangeMarker);
+        restoreStyles(input, saved);
+    }
+    try {
+        if (trackProgrammatic)
+            for (const key of ['value', 'valueAsNumber', 'stepUp', 'stepDown'])
+                patch(key);
+        observer = new w.MutationObserver(refresh);
+        observer.observe(input, { attributes: true, attributeFilter: ['min', 'max', 'step', 'value'] });
+        for (const name of ['input', 'change'])
+            input.addEventListener(name, refresh, { signal: life.signal });
+        input.ownerDocument.addEventListener('reset', resetSoon, { capture: true, signal: life.signal });
+        input.setAttribute(rangeMarker, '');
+        refresh();
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { refresh, dispose };
+}
+function mountRangeProgressGroup(root, { selector = rangeQuery, trackProgrammatic = false } = {}) {
+    const w = root?.ownerDocument?.defaultView;
+    if (!w || typeof root.querySelectorAll !== 'function')
+        throw new TypeError('Invalid range root');
+    root.querySelectorAll(selector);
+    const entries = new Map();
+    let closed = false, observer;
+    const qualifies = e => e.matches?.(selector) && e.matches(rangeQuery);
+    function reconcile() {
+        if (closed)
+            return;
+        for (const [el, handle] of entries)
+            if ((el !== root && !root.contains(el)) || !qualifies(el)) {
+                handle.dispose();
+                entries.delete(el);
+            }
+        if (root.nodeType !== 1)
+            return;
+        for (const el of [root, ...root.querySelectorAll(rangeQuery)])
+            if (qualifies(el) && !entries.has(el) && !el.hasAttribute(rangeMarker))
+                entries.set(el, mountRangeProgress(el, { trackProgrammatic }));
+    }
+    function dispose() { if (closed)
+        return; closed = true; observer?.disconnect(); for (const handle of entries.values())
+        handle.dispose(); entries.clear(); }
+    try {
+        reconcile();
+        observer = new w.MutationObserver(reconcile);
+        observer.observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['type', 'class', 'data-iseo-boundaries'] });
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { refresh() { if (closed)
+            return; reconcile(); for (const handle of entries.values())
+            handle.refresh(); }, dispose };
+}
+const clipping = new Set(['hidden', 'clip', 'auto', 'scroll', 'overlay']);
+function dimensions(el, view) { const css = view.getComputedStyle(el); return ['width', 'height'].map((axis, i) => { const n = parseFloat(css[axis]); if (!Number.isFinite(n))
+    return i ? el.offsetHeight : el.offsetWidth; if (css.boxSizing === 'border-box')
+    return n; const edges = i ? ['Top', 'Bottom'] : ['Left', 'Right']; return n + edges.reduce((sum, edge) => sum + (parseFloat(css['padding' + edge]) || 0) + (parseFloat(css['border' + edge + 'Width']) || 0), 0); }); }
+function scales(el, rect, w) { const [width, height] = dimensions(el, w); return [rect.width / width || 1, rect.height / height || 1]; }
+function bounds(parent, doc, w) {
+    const v = w.visualViewport;
+    const left = v?.offsetLeft ?? 0, top = v?.offsetTop ?? 0, pad = 8;
+    const result = [left + pad, top + pad, left + (v?.width ?? w.innerWidth) - pad, top + (v?.height ?? w.innerHeight) - pad];
+    for (let node = parent; node && node !== doc.documentElement && node !== doc.body; node = node.parentElement) {
+        const c = w.getComputedStyle(node);
+        if (!clipping.has(c.overflowX) && !clipping.has(c.overflowY))
+            continue;
+        const r = node.getBoundingClientRect(), [sx, sy] = scales(node, r, w), x = r.left + node.clientLeft * sx, y = r.top + node.clientTop * sy;
+        if (clipping.has(c.overflowX)) {
+            result[0] = Math.max(result[0], x + pad);
+            result[2] = Math.min(result[2], x + node.clientWidth * sx - pad);
+        }
+        if (clipping.has(c.overflowY)) {
+            result[1] = Math.max(result[1], y + pad);
+            result[3] = Math.min(result[3], y + node.clientHeight * sy - pad);
+        }
+    }
+    return result;
+}
+function mountTooltipPlacement(tip) {
+    const doc = tip?.ownerDocument, w = doc?.defaultView;
+    if (!w || tip.getAttribute('role') !== 'tooltip' || tipOwners.has(tip))
+        throw new TypeError('Invalid tooltip');
+    const anchor = tip.parentElement;
+    if (!anchor)
+        throw new TypeError('Tooltip needs an anchor');
+    const life = new w.AbortController(), saved = snapshotStyles(tip, ['left', 'top', 'right', 'bottom']), side = tip.getAttribute('data-iseo-tip-side');
+    let closed = false, frame = null, mutation, resize;
+    function place() {
+        if (frame !== null)
+            w.cancelAnimationFrame(frame);
+        frame = null;
+        if (closed || tip.hidden || !tip.isConnected)
+            return;
+        const parent = tip.offsetParent;
+        if (!parent)
+            return;
+        const a = anchor.getBoundingClientRect(), p = parent.getBoundingClientRect(), [sx, sy] = scales(parent, p, w), [rawWidth, rawHeight] = dimensions(tip, w), width = rawWidth * sx, height = rawHeight * sy, [left, top, right, bottom] = bounds(parent, doc, w);
+        if (right <= left || bottom <= top)
+            return;
+        const rtl = w.getComputedStyle(anchor).direction === 'rtl', above = a.bottom + height > bottom && a.top - top > bottom - a.bottom;
+        const x = clamp(rtl ? a.right - width : a.left, left, right - width), y = clamp(above ? a.top - height : a.bottom, top, bottom - height);
+        Object.assign(tip.style, { left: `${(x - p.left) / sx - parent.clientLeft + parent.scrollLeft}px`, top: `${(y - p.top) / sy - parent.clientTop + parent.scrollTop}px`, right: 'auto', bottom: 'auto' });
+        tip.dataset.iseoTipSide = above ? 'top' : 'bottom';
+    }
+    function schedule() { if (!closed && !tip.hidden && frame === null)
+        frame = w.requestAnimationFrame(() => { frame = null; place(); }); }
+    function dispose() { if (closed)
+        return; closed = true; mutation?.disconnect(); resize?.disconnect(); life.abort(); if (frame !== null)
+        w.cancelAnimationFrame(frame); restoreStyles(tip, saved); restoreAttr(tip, 'data-iseo-tip-side', side); tipOwners.delete(tip); }
+    tipOwners.add(tip);
+    try {
+        mutation = new w.MutationObserver(() => { if (!tip.hidden)
+            place(); });
+        mutation.observe(tip, { attributes: true, attributeFilter: ['hidden'] });
+        w.addEventListener('resize', schedule, { signal: life.signal });
+        doc.addEventListener('scroll', schedule, { capture: true, passive: true, signal: life.signal });
+        w.visualViewport?.addEventListener('resize', schedule, { signal: life.signal });
+        w.visualViewport?.addEventListener('scroll', schedule, { signal: life.signal });
+        if (typeof w.ResizeObserver === 'function') {
+            resize = new w.ResizeObserver(schedule);
+            resize.observe(tip);
+            for (let el = anchor; el && el !== doc.documentElement && el !== doc.body; el = el.parentElement)
+                resize.observe(el);
+        }
+        place();
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { refresh: place, dispose };
+}
+
+}}, maps={"src/motion.mjs":{"./number-flow.mjs":"src/number-flow.mjs","./motion-rest.mjs":"src/motion-rest.mjs"},"src/number-flow.mjs":{},"src/motion-rest.mjs":{}}, externals={}, cache=Object.create(null);
+function load(id){if(Object.hasOwn(cache,id))return cache[id].exports;const module={exports:{}};cache[id]=module;defs[id](module,module.exports,spec=>Object.hasOwn(externals,spec)?externals[spec]:load(maps[id][spec]));return module.exports;}
+const api=load("src/motion.mjs");const keys=["mountNumberFlow","mountLineMorph"];if(!keys.every(k=>Object.hasOwn(api,k)))throw Error('RC1 API mismatch');return Object.fromEntries(keys.map(k=>[k,api[k]]));
+})();
+const dna=(()=>{/* Generated RC1 private adapter; exact package provenance in integration.json. */
+const defs={"dist/dna.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.validateDNA = validateDNA;
+exports.parseDNA = parseDNA;
+exports.serializeDNA = serializeDNA;
+exports.fromGallery = fromGallery;
+exports.resolveDNA = resolveDNA;
+exports.mountDNA = mountDNA;
+const config_1 = require("iseo-ui/config");
+const profileNames = ['custom', 'lite', 'balanced', 'enhanced'];
+const profiles = { lite: { base: 0, press: 0, indicator: 0, overlay: 0, navigation: 0, scale: 1, themeMode: 'instant' }, balanced: { base: 150, press: 120, indicator: 220, overlay: 200, navigation: 180, fade: 180, scale: .98, curve: 'standard', themeMode: 'fade' }, enhanced: { base: 200, press: 150, indicator: 300, overlay: 280, navigation: 260, reveal: 320, scale: .95, curve: 'smooth', themeMode: 'reveal' } };
+const owners = new WeakSet();
+function validateDNA(input) {
+    if (!input || typeof input !== 'object' || ![Object.prototype, null].includes(Object.getPrototypeOf(input)))
+        throw new TypeError('Expected a plain DNA object');
+    const allowed = ['schema', 'name', 'profile', 'theme', 'overrides', 'intensity'];
+    for (const key of Reflect.ownKeys(input)) {
+        const d = Object.getOwnPropertyDescriptor(input, key);
+        if (!allowed.includes(key) || !d.enumerable || !Object.hasOwn(d, 'value'))
+            throw new TypeError('Unknown or invalid DNA field');
+    }
+    for (const key of allowed.slice(0, 4))
+        if (!Object.hasOwn(input, key))
+            throw new TypeError('Incomplete DNA schema 1');
+    if (input.schema !== 1)
+        throw new TypeError('Incomplete DNA schema 1');
+    const { name, profile, theme } = input;
+    if (typeof name !== 'string' || !name.trim() || name.length > 80 || /[\u0000-\u001f\u007f]/u.test(name))
+        throw new TypeError('Invalid design name');
+    if (!profileNames.includes(profile))
+        throw new TypeError('Unknown profile');
+    const hasIntensity = Object.hasOwn(input, 'intensity');
+    if (hasIntensity && (!Number.isInteger(input.intensity) || input.intensity < 0 || input.intensity > 100))
+        throw new TypeError('Invalid motion intensity (0–100 integer)');
+    const result = { schema: 1, name: name.trim(), profile, theme: (0, config_1.validate)(theme), overrides: (0, config_1.validateComponentOverrides)(Object.hasOwn(input, 'overrides') ? input.overrides : {}) };
+    if (hasIntensity)
+        result.intensity = input.intensity;
+    return result;
+}
+function parseDNA(text) { if (typeof text !== 'string' || text.length > 16384)
+    throw new TypeError('DNA must be JSON text of at most 16384 characters'); return validateDNA(JSON.parse(text)); }
+function serializeDNA(input) { return JSON.stringify(validateDNA(input), null, 2) + '\n'; }
+function fromGallery(input, name = 'Migrated design') { return validateDNA({ schema: 1, name, profile: 'custom', theme: (0, config_1.migrateGallery)(input) }); }
+function resolveDNA(input, { reduced = false } = {}) {
+    const authored = validateDNA(input);
+    if (typeof reduced !== 'boolean')
+        throw new TypeError('Invalid reduced flag');
+    const motion = Object.assign({}, authored.theme.motion, profiles[authored.profile], reduced ? profiles.lite : null), intensity = authored.intensity ?? 100;
+    if (!reduced && intensity < 100) {
+        const base = motion.base ?? 150;
+        const values = { base, press: motion.press ?? base, indicator: motion.indicator ?? Math.round(base * 220 / 150), overlay: motion.overlay ?? Math.round(base * 200 / 150), navigation: motion.navigation ?? 280, reveal: motion.reveal ?? 320, fade: motion.fade ?? 180 };
+        for (const [key, value] of Object.entries(values))
+            motion[key] = Math.max(['fade', 'reveal'].includes(key) ? 80 : 0, Math.round(value * intensity / 100));
+    }
+    if (motion.base === 0 || intensity === 0)
+        Object.assign(motion, profiles.lite);
+    return { theme: (0, config_1.validate)({ ...authored.theme, motion }), overrides: authored.overrides };
+}
+function mountDNA(scope, input, { onChange = () => { } } = {}) {
+    if (!scope?.matches?.('[data-iseo][data-iseo-unified]') || !scope.isConnected || owners.has(scope) || typeof onChange !== 'function')
+        throw new TypeError('Expected a connected unmounted Iseo scope');
+    let authored = validateDNA(input), dead = false, busy = false, detach = () => { };
+    const media = scope.ownerDocument.defaultView.matchMedia('(prefers-reduced-motion: reduce)');
+    const available = () => { if (dead || busy)
+        throw new Error('DNA controller not available during apply'); };
+    function apply() { available(); busy = true; try {
+        const reduced = media.matches, result = resolveDNA(authored, { reduced });
+        (0, config_1.applyTheme)(scope, result.theme);
+        (0, config_1.applyComponentOverrides)(scope, result.overrides);
+        onChange(result, reduced);
+        return result;
+    }
+    finally {
+        busy = false;
+    } }
+    const changed = () => { if (!dead && !busy)
+        apply(); };
+    const dispose = () => { if (dead)
+        return; dead = true; try {
+        detach();
+    }
+    finally {
+        owners.delete(scope);
+    } };
+    owners.add(scope);
+    try {
+        if (typeof media.addEventListener === 'function' && typeof media.removeEventListener === 'function') {
+            media.addEventListener('change', changed);
+            detach = () => media.removeEventListener('change', changed);
+        }
+        else if (typeof media.addListener === 'function' && typeof media.removeListener === 'function') {
+            media.addListener(changed);
+            detach = () => media.removeListener(changed);
+        }
+        apply();
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { get: () => validateDNA(authored), set(next) { available(); authored = validateDNA(next); return apply(); }, dispose };
+}
+
+}}, maps={"dist/dna.mjs":{}}, externals={"iseo-ui/config":coreTheme}, cache=Object.create(null);
+function load(id){if(Object.hasOwn(cache,id))return cache[id].exports;const module={exports:{}};cache[id]=module;defs[id](module,module.exports,spec=>Object.hasOwn(externals,spec)?externals[spec]:load(maps[id][spec]));return module.exports;}
+const api=load("dist/dna.mjs");const keys=["validateDNA","parseDNA","serializeDNA","fromGallery","resolveDNA","mountDNA"];if(!keys.every(k=>Object.hasOwn(api,k)))throw Error('RC1 API mismatch');return Object.fromEntries(keys.map(k=>[k,api[k]]));
+})();
+(()=>{const q=id=>document.getElementById(id),scope=q('scope'),initial={schema:1,name:'Fieldwork',profile:'balanced',theme:{schema:2,theme:'light',preset:'precision',accent:'#215a47',geometry:{radius:8},motion:{base:240,themeMode:'reveal'}},overrides:{}};let current=dna.validateDNA(initial),amount=128450,active=false;const flow=motion.mountNumberFlow(q('number'),{initial:amount/100,locale:'en-US',format:{style:'currency',currency:'USD'},duration:0});const morph=motion.mountLineMorph(q('glyph'),{from:[[5,7,19,7],[5,17,19,17]],to:[[5,5,19,19],[5,19,19,5]],duration:0});const life=new AbortController(),on=(id,e,fn)=>q(id).addEventListener(e,fn,{signal:life.signal});let last;
+const controls=[['radius','控件圆角','geometry','radius',0,24,'px'],['panel','面板圆角','geometry','panel',0,32,'px'],['height','控件高度','geometry','height',32,52,'px'],['space','组件间距','geometry','space',4,36,'px'],['padding','面板内边距','geometry','padding',8,36,'px'],['fontSize','字号','theme','fontSize',13,18,'px'],['intensity','动效强度','dna','intensity',0,100,'%'],['duration','基础时长','motion','base',0,400,'ms'],['press','按压时长','motion','press',0,800,'ms'],['indicator','指示器时长','motion','indicator',0,800,'ms'],['overlay','浮层时长','motion','overlay',0,800,'ms'],['navigation','导航时长','motion','navigation',0,800,'ms'],['fade','淡入淡出时长','motion','fade',80,800,'ms'],['reveal','揭示时长','motion','reveal',80,800,'ms']];
+const obj=(d,group)=>group==='dna'?d:group==='theme'?d.theme:d.theme[group];
+for(const [id,label,group,key,min,max,unit] of controls){const row=document.createElement('div');row.className='precision-row';const l=document.createElement('label');l.htmlFor=id;l.textContent=label;const range=document.createElement('input');range.type='range';range.id=id;range.min=min;range.max=max;range.step=1;const number=document.createElement('input');number.type='number';number.id=id+'-number';number.min=min;number.max=max;number.step=1;number.setAttribute('aria-label',label+' 精确值 ('+unit+')');const reset=document.createElement('button');reset.type='button';reset.id=id+'-inherit';reset.className='plain';reset.textContent='继承';reset.setAttribute('aria-label','继承 '+label);const out=document.createElement('output');out.id=id+'-value';out.htmlFor=id+' '+id+'-number';row.append(l,range,number,reset,out);q(group==='geometry'||group==='theme'?'geometry-controls':'motion-controls').append(row);}
+const values=['基础时长','指示器时长','浮层时长','主题过渡方式','减少动效','动效强度'];const dd=values.map(k=>{const dt=document.createElement('dt'),v=document.createElement('dd');dt.textContent=k;q('effective').append(dt,v);return v});
+const controller=dna.mountDNA(scope,current,{onChange(effective,reduced){last=effective;const resolved=bridge.readUnifiedMotion(scope);flow.setDuration(resolved.indicator);morph.setDuration(resolved.indicator);q('policy').textContent=reduced?'系统减少动效优先于所选策略。':'当前动效预设：'+({custom:'自定义',lite:'轻量',balanced:'均衡',enhanced:'增强'}[current.profile]??current.profile)+' · 强度 '+(current.intensity??100)+'%';[resolved.base+' ms',resolved.indicator+' ms',resolved.overlay+' ms',({reveal:'扩散',fade:'淡入淡出',instant:'即时切换'})[effective.theme.motion.themeMode??'reveal']??effective.theme.motion.themeMode,reduced?'已开启':'已关闭',(current.intensity??100)+'%'].forEach((v,i)=>dd[i].textContent=v);syncNumeric(true);}});
+function syncNumeric(inheritedOnly=false){const css=getComputedStyle(scope);for(const [id,label,group,key,min,max,unit] of controls){const authored=obj(current,group)[key];const token=group==='dna'?(current.intensity??100):parseFloat(css.getPropertyValue('--iseo-'+(key==='fontSize'?'font-size':key)));const actual=Number.isFinite(token)?token:NaN;const v=authored??actual;if(!Number.isFinite(v))continue;if(!inheritedOnly||authored===undefined){q(id).value=v;q(id+'-number').value=v;q(id+'-inherit').disabled=authored===undefined;}q(id+'-value').textContent=(authored===undefined?'继承 · ':'自定义 · ')+v+' '+unit+(authored!==undefined&&Number.isFinite(actual)&&actual!==v?'（生效 '+actual+' '+unit+'）':'');}}
+function sync(){const t=current.theme,css=getComputedStyle(scope);for(const [id,v] of Object.entries({name:current.name,appearance:t.theme,preset:t.preset,accent:t.accent??css.getPropertyValue('--iseo-accent').trim(),profile:current.profile,curve:t.motion.curve??'',scale:t.motion.scale??'',themeMode:t.motion.themeMode??''}))q(id).value=v;syncNumeric();q('json').value=dna.serializeDNA(current)}
+function apply(input){const valid=dna.validateDNA(input);current=valid;controller.set(valid);sync();q('result').textContent='设计已应用，预览状态保留。'}sync();
+const pending=new Map();const job=iseoRC1Refine.createFrameJob(()=>{const edits=[...pending.values()];pending.clear();edit(n=>{for(const fn of edits)fn(n)});});function edit(fn){try{const n=dna.validateDNA(current);fn(n);apply(n)}catch(e){q('result').textContent='未应用：'+e.message;sync()}}
+for(const id of ['name','appearance','preset','accent','profile','curve','scale','themeMode'])on(id,'change',()=>{const v=q(id).value;job.flush();edit(n=>{if(id==='name'||id==='profile')n[id]=v;else if(id==='appearance')n.theme.theme=v;else if(['curve','scale','themeMode'].includes(id)){if(v==='')delete n.theme.motion[id];else n.theme.motion[id]=id==='scale'?Number(v):v;}else n.theme[id]=v;})});
+for(const [id,label,group,key] of controls){on(id,'input',()=>{const v=q(id).valueAsNumber;pending.set(id,n=>obj(n,group)[key]=v);job.schedule()});on(id,'change',()=>job.flush());on(id+'-number','change',()=>{const v=q(id+'-number').valueAsNumber,ok=q(id+'-number').validity.valid;job.flush();edit(n=>{if(!ok||!Number.isFinite(v))throw new TypeError('Invalid '+label);obj(n,group)[key]=v})});on(id+'-inherit','click',()=>{job.flush();edit(n=>delete obj(n,group)[key])});}
+on('apply','click',()=>{job.clear();pending.clear();try{apply(dna.parseDNA(q('json').value))}catch(e){q('result').textContent='未应用：'+e.message}});on('refresh','click',()=>{job.flush();sync();q('result').textContent='已恢复当前设计到编辑器。'});on('reset','click',()=>{job.clear();pending.clear();apply(initial)});on('add','click',()=>{job.flush();amount+=1235;flow.set(amount/100)});on('toggle-icon','click',()=>{job.flush();active=!active;q('toggle-icon').setAttribute('aria-pressed',String(active));morph.set(active)});on('download','click',()=>{job.flush();const blob=new Blob([dna.serializeDNA(current)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='iseo-design-dna.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)});window.dnaStudio={get:()=>{job.flush();return controller.get()},effective:()=>last,dispose(){job.dispose();pending.clear();life.abort();controller.dispose();flow.dispose();morph.dispose()}};})();
+</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script><div class="adaptive53-layer" data-iseo=""><dialog aria-labelledby="adaptive53-title" class="iseo-dialog iseo-sheet iseo-responsive-drawer" data-iseo-drawer-content-blur="" id="adaptive53-drawer"><div class="iseo-responsive-drawer-head"><h2 id="adaptive53-title">参数设置</h2><button aria-label="关闭设置" autofocus="" class="iseo-adaptive-trigger" data-iseo-close="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="iseo-responsive-drawer-scroll iseo-adaptive-slot"></div></dialog></div><script src="../adaptive53.mjs" type="module"></script><script src="../range574.mjs" type="module"></script></body></html>

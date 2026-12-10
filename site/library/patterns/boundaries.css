@@ -1,0 +1,293 @@
+/* The boundary opt-in resolves only control measurements and visual affordances. */
+[data-iseo-boundaries] {
+  --_choice-accent: var(--iseo-boundary-accent, var(--iseo-accent, #356ce0));
+  --_choice-ink: var(--iseo-boundary-on, var(--iseo-on-accent, #fff));
+  --_control-edge: var(--iseo-boundary-line, var(--iseo-control-border, #858b94));
+  --_control-paper: var(--iseo-boundary-surface, var(--iseo-surface, Canvas));
+  --_focus-color: var(--iseo-boundary-focus, var(--iseo-focus, currentColor));
+  --_focus-stroke: var(--iseo-boundary-focus-width, 2px);
+  --_focus-gap: var(--iseo-boundary-focus-offset, 2px);
+}
+
+[data-iseo-boundaries] :is(input.iseo-check, input.iseo-radio, input[data-iseo-boundary-choice]) {
+  --_choice-size: var(--iseo-boundary-choice-size, 18px);
+  appearance: none;
+  display: inline-grid;
+  place-items: center;
+  position: relative;
+  box-sizing: border-box;
+  flex: none;
+  inline-size: var(--_choice-size);
+  min-inline-size: var(--_choice-size);
+  block-size: var(--_choice-size);
+  min-block-size: var(--_choice-size);
+  margin: 0;
+  vertical-align: middle;
+  border: 1px solid var(--_control-edge);
+  border-radius: var(--iseo-boundary-check-radius, 4px);
+  background-color: var(--_control-paper);
+  cursor: pointer;
+  transition: background-color var(--iseo-base, 150ms) var(--iseo-easing, ease),
+              border-color var(--iseo-base, 150ms) var(--iseo-easing, ease);
+}
+
+[data-iseo-boundaries] :is(input.iseo-radio, input[data-iseo-boundary-choice][type="radio"]) { border-radius: 50%; }
+
+[data-iseo-boundaries] :is(input.iseo-check, input[data-iseo-boundary-choice][type="checkbox"]):is(:checked, :indeterminate) {
+  background-color: var(--_choice-accent);
+  border-color: var(--_choice-accent);
+}
+
+[data-iseo-boundaries] :is(input.iseo-radio, input[data-iseo-boundary-choice][type="radio"]):checked {
+  border-color: var(--_choice-accent);
+}
+
+[data-iseo-boundaries] :is(input.iseo-check, input[data-iseo-boundary-choice][type="checkbox"]):checked::before {
+  content: "";
+  inline-size: 8px;
+  block-size: 4px;
+  border: solid var(--_choice-ink);
+  border-width: 0 0 2px 2px;
+  transform: translateY(-1px) rotate(-45deg);
+}
+
+[data-iseo-boundaries] :is(input.iseo-check, input[data-iseo-boundary-choice][type="checkbox"]):indeterminate::before {
+  content: "";
+  inline-size: 9px;
+  block-size: 2px;
+  border: 0;
+  border-radius: 1px;
+  background-color: var(--_choice-ink);
+  transform: none;
+}
+
+[data-iseo-boundaries] :is(input.iseo-radio, input[data-iseo-boundary-choice][type="radio"]):checked::before {
+  content: "";
+  inline-size: var(--iseo-boundary-radio-dot, 8px);
+  block-size: var(--iseo-boundary-radio-dot, 8px);
+  border-radius: 50%;
+  background-color: var(--_choice-accent);
+}
+
+[data-iseo-boundaries] :is(input.iseo-check, input.iseo-radio, input[data-iseo-boundary-choice]):disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+[data-iseo-boundaries] input.iseo-switch {
+  --_switch-color: var(--iseo-subtle, #f3f4f5);
+  background-color: var(--_switch-color);
+}
+[data-iseo-boundaries] input.iseo-switch:checked {
+  --_switch-color: var(--_choice-accent);
+  border-color: var(--_choice-accent);
+}
+
+[data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field]) {
+  border-color: var(--iseo-control-border, var(--_control-edge));
+}
+
+@media (hover: hover) {
+  [data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field]):not(:disabled):not([aria-invalid="true"]):hover {
+    border-color: var(--_focus-color);
+  }
+}
+
+[data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field])[aria-invalid="true"] {
+  border-color: var(--iseo-boundary-danger, var(--iseo-danger, #b62e3b));
+}
+
+[data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field]):disabled {
+  cursor: not-allowed;
+}
+
+[data-iseo-boundaries] :is(.iseo-button, .iseo-input, .iseo-select, .iseo-textarea, .iseo-check, .iseo-radio,
+  .iseo-switch, .iseo-range, [data-iseo-boundary-choice], [data-iseo-boundary-field]):focus-visible {
+  outline: var(--_focus-stroke) solid var(--_focus-color);
+  outline-offset: var(--_focus-gap);
+}
+
+[data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field]):focus-visible {
+  border-color: var(--_focus-color);
+}
+[data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field])[aria-invalid="true"]:focus-visible {
+  border-color: var(--iseo-boundary-danger, var(--iseo-danger, #b62e3b));
+}
+
+@media (pointer: coarse) {
+  [data-iseo-boundaries] [data-iseo-boundary-field] { min-block-size: 44px; font-size: 16px; }
+  [data-iseo-boundaries] label[data-iseo-boundary-label] {
+    display: inline-flex;
+    min-block-size: 44px;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-iseo-boundaries] :is(input.iseo-check, input.iseo-radio, input[data-iseo-boundary-choice]) { transition: none; }
+}
+
+@media not (forced-colors: active) {
+  [data-iseo-boundaries] select:is(.iseo-select, [data-iseo-boundary-field]):not([multiple]):not([size]) {
+    --_arrow-ink: var(--iseo-boundary-muted, var(--iseo-muted, #626a75));
+    --_arrow-start: calc(100% - 15px);
+    --_arrow-end: calc(100% - 10px);
+    appearance: none;
+    padding-inline-end: 30px;
+    background-image: linear-gradient(45deg, transparent 50%, var(--_arrow-ink) 50%),
+                      linear-gradient(135deg, var(--_arrow-ink) 50%, transparent 50%);
+    background-repeat: no-repeat;
+    background-size: 5px 5px;
+    background-position: var(--_arrow-start) center, var(--_arrow-end) center;
+  }
+  [data-iseo-boundaries] select:is(.iseo-select, [data-iseo-boundary-field]):not([multiple]):not([size]):dir(rtl) {
+    --_arrow-start: 10px;
+    --_arrow-end: 15px;
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress]) {
+    --_track-depth: var(--iseo-boundary-range-track, 4px);
+    --_thumb-size: var(--iseo-boundary-range-thumb, 16px);
+    --_track-fill: var(--_control-edge);
+    --_range-fraction: var(--iseo-range-center, calc(var(--iseo-range-progress, 0%) + var(--_thumb-size) / 2));
+    appearance: none;
+    box-sizing: border-box;
+    min-block-size: 24px;
+    block-size: 24px;
+    max-inline-size: 100%;
+    vertical-align: middle;
+    background-color: transparent;
+    border: 0;
+    cursor: pointer;
+  }
+  [data-iseo-boundaries] input[type="range"][data-iseo-range-progress] {
+    --_fill-direction: to right;
+    --_track-fill: linear-gradient(var(--_fill-direction), var(--_choice-accent) 0 var(--_range-fraction),
+                                var(--_control-edge) var(--_range-fraction) 100%);
+  }
+  [data-iseo-boundaries] input[type="range"][data-iseo-range-progress]:dir(rtl) { --_fill-direction: to left; }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress])::-webkit-slider-runnable-track {
+    block-size: var(--_track-depth);
+    border: 0;
+    border-radius: 999px;
+    background: var(--_track-fill);
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress])::-moz-range-track {
+    block-size: var(--_track-depth);
+    border: 0;
+    border-radius: 999px;
+    background-color: var(--_control-edge);
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress])::-webkit-slider-thumb {
+    appearance: none;
+    box-sizing: border-box;
+    inline-size: var(--_thumb-size);
+    block-size: var(--_thumb-size);
+    margin-block-start: calc((var(--_track-depth) - var(--_thumb-size)) / 2);
+    border: 2px solid var(--_choice-accent);
+    border-radius: 50%;
+    background-color: var(--_control-paper);
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress])::-moz-range-thumb {
+    box-sizing: border-box;
+    inline-size: var(--_thumb-size);
+    block-size: var(--_thumb-size);
+    border: 2px solid var(--_choice-accent);
+    border-radius: 50%;
+    background-color: var(--_control-paper);
+  }
+  [data-iseo-boundaries] input[type="range"][data-iseo-range-progress]::-moz-range-progress {
+    block-size: var(--_track-depth);
+    border-radius: 999px;
+    background-color: var(--_choice-accent);
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress]):active::-webkit-slider-thumb {
+    background-color: var(--_choice-accent);
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress]):active::-moz-range-thumb {
+    background-color: var(--_choice-accent);
+  }
+  [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress]):disabled {
+    opacity: .55;
+    cursor: not-allowed;
+  }
+  @media (pointer: coarse) {
+    [data-iseo-boundaries] input[type="range"]:is(.iseo-range, [data-iseo-boundary-range], [data-iseo-range-progress]) { min-block-size: 44px; }
+  }
+}
+
+[data-iseo-boundaries] :is(.iseo-card, .iseo-group) {
+  border-color: var(--iseo-boundary-structure, var(--iseo-border, #e2e4e7));
+  border-radius: var(--iseo-boundary-panel-radius, var(--iseo-panel, 12px));
+}
+
+[data-iseo-boundaries] .iseo-popover {
+  box-shadow: var(--iseo-boundary-overlay-shadow, 0 5px 18px #0002);
+}
+
+[data-iseo-boundaries] .iseo-menuitem:focus-visible {
+  outline: var(--_focus-stroke) solid var(--_focus-color);
+  outline-offset: -2px;
+}
+
+@supports (interpolate-size: allow-keywords) and selector(details::details-content) {
+  @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    :is(details[data-iseo-disclosure-motion], [data-iseo-disclosure-motion-scope] details) {
+      interpolate-size: allow-keywords;
+    }
+    :is(details[data-iseo-disclosure-motion], [data-iseo-disclosure-motion-scope] details)::details-content {
+      block-size: 0;
+      opacity: 0;
+      overflow: clip;
+      transition: block-size 200ms ease, opacity 140ms ease, content-visibility 200ms allow-discrete;
+    }
+    :is(details[data-iseo-disclosure-motion], [data-iseo-disclosure-motion-scope] details)[open]::details-content {
+      block-size: auto;
+      opacity: 1;
+    }
+  }
+}
+
+[data-iseo-tooltip-motion] {
+  box-sizing: border-box;
+  max-inline-size: min(240px, calc(100vw - 16px));
+}
+
+@supports (transition-behavior: allow-discrete) {
+  @media (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+    [data-iseo-tooltip-motion] { transition: opacity 90ms ease, display 90ms allow-discrete; }
+    [data-iseo-tooltip-motion][hidden] { opacity: 0; }
+    @starting-style { [data-iseo-tooltip-motion]:not([hidden]) { opacity: 0; } }
+  }
+}
+
+@media (forced-colors: active) {
+  [data-iseo-boundaries] :is(input.iseo-check, input.iseo-radio, input[data-iseo-boundary-choice], input.iseo-switch) {
+    appearance: auto;
+    border-width: 0;
+    accent-color: auto;
+  }
+  [data-iseo-boundaries] :is(input.iseo-check, input.iseo-radio, input[data-iseo-boundary-choice], input.iseo-switch)::before {
+    display: none;
+    transform: none;
+  }
+  [data-iseo-boundaries] :is(input.iseo-check, input.iseo-radio, input[data-iseo-boundary-choice]) {
+    background-color: transparent;
+  }
+  [data-iseo-boundaries] :is(input.iseo-check, input[data-iseo-boundary-choice][type="checkbox"]):not(:checked):not(:indeterminate) {
+    border-color: currentColor;
+  }
+  [data-iseo-boundaries] input.iseo-switch {
+    inline-size: auto;
+    block-size: auto;
+  }
+  [data-iseo-boundaries] :is(.iseo-button, .iseo-input, .iseo-select, .iseo-textarea, .iseo-check, .iseo-radio,
+    .iseo-switch, .iseo-range, [data-iseo-boundary-choice], [data-iseo-boundary-field], [data-iseo-boundary-range],
+    [data-iseo-range-progress]):focus-visible {
+    outline: var(--_focus-stroke) solid Highlight;
+    outline-offset: var(--_focus-gap);
+  }
+  [data-iseo-boundaries] :is(.iseo-input, .iseo-select, .iseo-textarea, [data-iseo-boundary-field]):focus-visible {
+    outline-color: var(--_focus-color);
+  }
+}

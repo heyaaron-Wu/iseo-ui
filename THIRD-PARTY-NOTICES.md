@@ -1,5 +1,9 @@
 # Third-party notices / 第三方声明
 
-The static site uses browser APIs and system fonts. Its build has no installed library dependencies and the Pages artifact bundles no third-party fonts, icons, scripts or images. GitHub-hosted deployment uses the separately maintained [Checkout](https://github.com/actions/checkout), [Upload Pages Artifact](https://github.com/actions/upload-pages-artifact) and [Deploy Pages](https://github.com/actions/deploy-pages) actions. Their code runs in GitHub Actions and is outside the site artifact.
+The website includes registered Feather 4.29.2 icons. Copyright (c) 2013–2023 Cole Bemis. [Feather MIT license and attribution](site/library/composition/third-party/feather-4.29.2/LICENSE).
 
-介绍站使用浏览器原生接口与系统字体。构建无需安装依赖，站点产物不含第三方字体、图标、脚本或图像。部署依赖的 GitHub Actions 单独维护，其代码仅在部署运行环境使用。组件系统历史上使用的第三方材料由对应候选单独记录。
+The Iseo UI wordmark uses outlined glyphs reproducible from Inter Display SemiBold v4.1. Copyright (c) 2016 The Inter Project Authors. [Inter v4.1 SIL Open Font License 1.1](https://github.com/rsms/inter/blob/v4.1/LICENSE.txt).
+
+The separately maintained [Checkout](https://github.com/actions/checkout), [Upload Pages Artifact](https://github.com/actions/upload-pages-artifact), and [Deploy Pages](https://github.com/actions/deploy-pages) actions run in GitHub Actions.
+
+官网使用已登记的 Feather 4.29.2 图形，仓库内保留其许可证与署名。字标轮廓可由官方 Inter Display SemiBold v4.1 重建。项目 MIT 状态独立于第三方许可证。

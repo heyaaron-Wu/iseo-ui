@@ -1,6 +1,11 @@
 # Changelog / 版本记录
 
-## Unreleased / 待发行
+## Product website / 完整官网 · 2026-12-11
+
+- Published the full bilingual website with documentation, Studio, and interactive demos.
+- 发布双语完整官网，包含文档、Studio 和交互演示。
+
+## Introduction / 介绍站
 
 - Standalone bilingual product introduction with light and dark themes and a local interaction example.
 - Allowlisted static Pages build and manually triggered deployment workflow.

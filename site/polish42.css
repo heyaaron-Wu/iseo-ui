@@ -1,0 +1,25 @@
+/* Website preview preset. Core and explicit comparison scopes remain unchanged. */
+:root{--site42-preview-gap:16px;--site42-preview-radius:12px}
+[data-site42-palette]{--iseo-background:#f6f7f3;--iseo-surface:#fff;--iseo-subtle:#edf1ed;--iseo-border:#d6ded6;--iseo-control-border:#78887e;--iseo-text:#1b2d25;--iseo-muted:#54665d;--iseo-accent:#215a47;--iseo-accent-hover:#194737;--iseo-on-accent:#fff;--iseo-focus:#215a47;--iseo-disabled:#edf1ed;--iseo-disabled-text:#54665d;color-scheme:light}
+html[data-theme=dark] [data-site42-palette=site],[data-site42-palette=local][data-iseo-theme=dark]{--iseo-background:#151d19;--iseo-surface:#202b25;--iseo-subtle:#2a3830;--iseo-border:#3b4d42;--iseo-control-border:#85978b;--iseo-text:#e9f0eb;--iseo-muted:#a7b9ad;--iseo-accent:#9ad3b4;--iseo-accent-hover:#b7e3ca;--iseo-on-accent:#16291f;--iseo-focus:#9ad3b4;--iseo-disabled:#2a3830;--iseo-disabled-text:#a7b9ad;color-scheme:dark}
+@media(prefers-color-scheme:dark){[data-site42-palette=local][data-iseo-theme=system]{--iseo-background:#151d19;--iseo-surface:#202b25;--iseo-subtle:#2a3830;--iseo-border:#3b4d42;--iseo-control-border:#85978b;--iseo-text:#e9f0eb;--iseo-muted:#a7b9ad;--iseo-accent:#9ad3b4;--iseo-accent-hover:#b7e3ca;--iseo-on-accent:#16291f;--iseo-focus:#9ad3b4;--iseo-disabled:#2a3830;--iseo-disabled-text:#a7b9ad;color-scheme:dark}}
+/* Inherited website variables are applied only to explicitly marked preview roots.
+   Nested data-iseo scopes still own their own Core defaults. */
+html[data-site-layout="39"] .sample[data-site42-palette]{background:var(--iseo-surface);color:var(--iseo-text);border-color:var(--iseo-border);border-radius:var(--site42-preview-radius);padding:clamp(16px,2.5vw,24px);gap:var(--site42-preview-gap);align-items:flex-start}
+html[data-site-layout="39"] .sample[data-site42-palette] .iseo-muted{color:var(--iseo-muted)}
+[data-site42-palette] :is(input[type=checkbox],input[type=radio],input[type=range],progress){accent-color:var(--iseo-accent)}
+html[data-site-layout="39"] .sample[data-site42-form]>.iseo-stack{max-width:520px}
+html[data-site-layout="39"] .sample[data-site42-palette] fieldset{border-color:var(--iseo-border);padding:10px 14px;margin:0}
+html[data-site-layout="39"] .sample[data-site42-palette] fieldset legend{padding-inline:5px;color:var(--iseo-muted);font-size:13px}
+html[data-site-layout="39"] .preview-note{font-size:13px;line-height:1.55;color:var(--site40-muted);margin-block:10px 0}
+/* Preserve existing animation engine, focus and custom controls. */
+html[data-site42-palette=local] .site40-frame[data-site40-studio]>main>section{border-color:var(--iseo-border);background:var(--iseo-surface);border-radius:var(--site42-preview-radius)}
+html[data-site42-palette=local] .site40-frame[data-site40-studio]>main>section>h2{font-size:17px;line-height:1.4;margin-block:0 14px}
+html[data-site42-palette=local] .site40-frame[data-site40-studio] .site40-section-nav{border-bottom:1px solid var(--site40-line);padding-bottom:10px}
+@media(max-width:599px){:root{--site42-preview-gap:12px}html[data-site-layout="39"] .sample[data-site42-palette]{padding:14px}}
+@media(forced-colors:active){[data-site42-palette] :is(input[type=checkbox],input[type=radio],input[type=range],progress){accent-color:auto}}
+/* Form samples remain single-column on narrow screens; use available desktop width. */
+html[data-site-layout="39"] .sample[data-site42-form]>.iseo-stack{max-width:none}
+@media(min-width:768px){html[data-site-layout="39"] .sample[data-site42-form]>.iseo-stack{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 24px;align-items:start}html[data-site-layout="39"] .sample[data-site42-form]>.iseo-stack>fieldset{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 24px}}
+/* Reduce the excessive lead-in gap on component documentation, not marketing pages. */
+html[data-site-layout="39"] .doc-prose:has(.sample[data-site42-palette])>.data-head{padding-bottom:24px}

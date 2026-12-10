@@ -1,0 +1,33 @@
+/* Site-only defensive layout. Do not change Core or the scoped demo tokens. */
+html[data-site-layout="39"] main.docs46>.docs46-content{grid-area:content;min-inline-size:0;max-inline-size:100%}
+html[data-site-layout="39"] main.docs46>.docs46-content>.section{min-inline-size:0;max-inline-size:100%}
+.docs46-code,.docs46-code pre{min-inline-size:0;max-inline-size:100%;box-sizing:border-box}
+.docs46-code pre{overflow-x:auto}
+.docs46-rail,.docs46-toc{min-inline-size:0}
+html:lang(zh-CN) :is(.docs46-heading h1,.docs46-content>.section>h2,.docs46-nav,.docs46-toc){letter-spacing:normal}
+.docs46-content>.section>h2{font-weight:650;overflow-wrap:anywhere;line-height:1.35}
+.docs46-heading .lede,.docs46-content>.section>p{line-height:1.65;overflow-wrap:anywhere}
+.docs46-content>.section>.sample{max-inline-size:100%;box-sizing:border-box}
+/* Keep the native navigation rail independent of body scroll. */
+@media(min-width:900px){.docs46-rail{overscroll-behavior-y:contain;scrollbar-gutter:stable}}
+@media(max-width:899px){.docs48-scroll{overscroll-behavior-y:contain;min-block-size:0}.docs48-scroll .docs46-nav a{min-block-size:44px;box-sizing:border-box;display:flex;align-items:center}}
+@media(max-width:600px){.docs46-content>.section>h2{font-size:clamp(20px,5vw,24px)}.docs46-code .code-tools{flex-wrap:wrap}.docs46-code .code-tools button{min-block-size:40px}.site47-shell .rc1-mobile-menu{padding-bottom:max(14px,env(safe-area-inset-bottom))}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){:is(.docs46-nav,.docs46-toc,.site-nav)>.iseo-pattern-marker{animation:none!important;transition:none!important}}
+
+/* Pre-paint placeholder shares the old marker rectangle until the live marker owns it.
+   The fallback remains a real aria-current link when there is no fresh seed. */
+@media (min-width:900px) and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+ html[data-route-seed-rail] .docs46-desktop .docs46-nav:not([data-docs571-indicator]){position:relative;isolation:isolate}
+ html[data-route-seed-rail] .docs46-desktop .docs46-nav:not([data-docs571-indicator])::before{content:'';position:absolute;pointer-events:none;z-index:-1;left:var(--route-rail-x);top:calc(var(--route-rail-y) - var(--route-rail-scroll));width:var(--route-rail-width);height:var(--route-rail-height);background:var(--orbit-hover);border-radius:6px;box-shadow:inset 2px 0 var(--orbit-accent)}
+ html[data-route-seed-rail] .docs46-desktop .docs46-nav:not([data-docs571-indicator]) a[aria-current=page]{background:transparent!important;box-shadow:none!important;border-color:transparent!important}
+}
+@media (min-width:1024px) and (prefers-reduced-motion:no-preference) and (forced-colors:none){
+ html[data-route-seed-top] .site47-shell .site-nav:not([data-site573-indicator]){position:relative;isolation:isolate}
+ html[data-route-seed-top] .site47-shell .site-nav:not([data-site573-indicator])::before{content:'';position:absolute;pointer-events:none;z-index:-1;left:var(--route-top-x);top:var(--route-top-y);width:var(--route-top-width);height:var(--route-top-height);background:var(--orbit-hover);border-radius:7px}
+ html[data-route-seed-top] .site47-shell .site-nav:not([data-site573-indicator]) a:is([aria-current=page],[aria-current=location]){background:transparent!important;box-shadow:none!important}
+}
+/* The moving marker is the only selected background; avoid fading a second selected pill. */
+html[data-route-seed-rail] .docs46-desktop .docs46-nav a[aria-current=page],
+html[data-route-seed-top] .site47-shell .site-nav a:is([aria-current=page],[aria-current=location]),
+html :is(.docs46-nav,.docs46-toc)[data-docs571-indicator] a:is([aria-current=page],[aria-current=location]),
+html :is(.site47-shell,.site551-nav-layer) .site-nav[data-site573-indicator] a:is([aria-current=page],[aria-current=location]){transition-property:color!important}

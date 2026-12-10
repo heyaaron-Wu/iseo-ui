@@ -1,0 +1,2182 @@
+<!DOCTYPE html>
+
+<html data-adaptive53-capable="" data-iseo-ambience="neutral" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-site40-legacy="true" data-theme="light" lang="zh-CN"><head><script src="../preferences-init.js"></script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Iseo UI · 同一个界面，两套设计方案</title><style>:root{color-scheme:light;--paper:#f6f7f3;--ink:#1b2d25;--muted:#54665d;--line:#d6ded6;--green:#215a47;--surface:#fff}
+:root[data-theme=dark]{color-scheme:dark;--paper:#151d19;--ink:#e9f0eb;--muted:#a7b9ad;--line:#35453b;--green:#9ad3b4;--surface:#1e2922}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:4px}button:disabled{cursor:not-allowed}.wrap{max-width:1100px;margin:auto;padding-inline:28px}.mast{display:flex;align-items:center;gap:20px;justify-content:space-between;min-height:72px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:21px;font-weight:700;letter-spacing:-.055em;text-decoration:none}.brand svg{width:25px;height:25px;color:var(--green)}.mast nav{display:flex;gap:22px;align-items:center}.mast nav a{font-size:14px;color:var(--ink);text-decoration:none}.mast nav a:hover{text-decoration:underline}.plain{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 12px;border-radius:7px}.hero{padding-block:64px 56px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:48px}.kicker{font-size:11px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:0 0 14px}.hero h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.07em;line-height:1.04;font-weight:650;margin:0 0 20px}.lede{max-width:530px;color:var(--muted);font-size:18px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.primary{display:inline-block;padding:11px 17px;background:var(--green);color:var(--paper);text-decoration:none;border-radius:8px;font-weight:650;font-size:14px}.hero-art{border:1px solid var(--line);background:var(--surface);padding:24px;border-radius:14px}.art-top{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.art-big{font-size:clamp(38px,6vw,62px);line-height:1.2;letter-spacing:-.06em;font-weight:650;margin:20px 0 4px;color:var(--green)}.art-line{height:5px;background:var(--line);border-radius:3px;margin:14px 0}.art-line i{display:block;height:100%;width:66%;background:var(--green);border-radius:3px}.fine{font-size:12px;color:var(--muted)}.section{border-top:1px solid var(--line);padding-block:34px 48px}.section h2{font-size:clamp(26px,4vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;margin:0 0 12px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.section-heading p{margin:0;color:var(--muted)}.filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0}.filter label{font-size:13px}.filter input,.filter select,.field input,.field select{min-height:40px;border:1px solid var(--line);border-radius:7px;padding:8px 10px;background:var(--surface);color:var(--ink);min-width:0}.filter input{flex:1;min-width:150px}.directory{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.directory li{border-bottom:1px solid var(--line);min-width:0}.directory li[hidden]{display:none}.directory a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:var(--ink);padding:13px 0;align-items:center}.directory a:hover .name{text-decoration:underline}.directory .name{font-weight:600;font-size:15px}.directory small{display:block;font-size:12px;color:var(--muted);margin-top:2px}.directory .arrow{color:var(--green)}.foot{padding-block:22px 40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.skip{position:absolute;left:10px;top:-70px;background:var(--surface);padding:10px;z-index:10}.skip:focus{top:10px}.data-head{padding-block:42px 30px}.data-head h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.055em;line-height:1.12;margin:0 0 10px}.data-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding-bottom:48px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0;--iseo-accent:var(--green);--iseo-subtle:var(--paper);--iseo-border:var(--line)}.panel h2{margin:0 0 8px;font-size:24px;letter-spacing:-.035em}.panel p{color:var(--muted)}.field{display:grid;gap:6px;margin:16px 0;font-size:14px}.field input,.field select{width:100%}.result{display:block;border-top:1px solid var(--line);margin:22px 0;padding:18px 0;font-size:18px;overflow-wrap:anywhere}.result strong{display:block;font-size:30px;letter-spacing:-.05em;color:var(--green)}.result span{font-size:13px;color:var(--muted)}.result[data-invalid]{font-size:14px;color:var(--ink)}.back{font-size:14px}.muted{color:var(--muted)}
+@media(max-width:750px){.wrap{padding-inline:18px}.mast{gap:10px;min-height:64px}.mast nav{gap:12px}.mast nav a{font-size:12px}.hero{grid-template-columns:1fr;gap:25px;padding-block:45px 35px}.hero h1{font-size:clamp(44px,10vw,64px)}.data-grid{grid-template-columns:1fr;gap:16px}.section{padding-block:26px 36px}.panel{padding:16px}.directory{grid-template-columns:1fr}.hero-art{padding:20px}}
+@media(max-width:380px){.mast nav{gap:8px}.mast nav a{font-size:11px}.brand{font-size:18px;gap:6px}.brand svg{width:20px;height:20px}.mast .plain{font-size:12px;padding:6px 8px}.panel{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+
+/* Generated from the checked Iseo design data. */
+@layer iseo.tokens {
+  [data-iseo] {
+    color-scheme: light;
+    --iseo-background: #ffffff;
+    --iseo-surface: #ffffff;
+    --iseo-subtle: #f3f4f5;
+    --iseo-border: #e2e4e7;
+    --iseo-control-border: #858b94;
+    --iseo-text: #24272c;
+    --iseo-muted: #626a75;
+    --iseo-accent: #356ce0;
+    --iseo-danger: #b62e3b;
+    --iseo-success: #17744f;
+    --iseo-warning: #92600b;
+    --iseo-focus: #24272c;
+    --iseo-accent-hover: #2859c4;
+    --iseo-disabled: #f3f4f5;
+    --iseo-disabled-text: #626a75;
+    --iseo-on-accent: #ffffff;
+    --iseo-space-0: 0px;
+    --iseo-space-4: 4px;
+    --iseo-space-8: 8px;
+    --iseo-space-12: 12px;
+    --iseo-space-16: 16px;
+    --iseo-space-20: 20px;
+    --iseo-space-24: 24px;
+    --iseo-space-32: 32px;
+    --iseo-space-48: 48px;
+    --iseo-radius-0: 0px;
+    --iseo-radius-4: 4px;
+    --iseo-radius-6: 6px;
+    --iseo-radius-8: 8px;
+    --iseo-radius-12: 12px;
+    --iseo-radius-16: 16px;
+    --iseo-radius-24: 24px;
+    --iseo-radius-32: 32px;
+    --iseo-font-size-12: 12px;
+    --iseo-font-size-13: 13px;
+    --iseo-font-size-14: 14px;
+    --iseo-font-size-16: 16px;
+    --iseo-font-size-18: 18px;
+    --iseo-font-size-20: 20px;
+    --iseo-font-size-24: 24px;
+    --iseo-font-size-32: 32px;
+    --iseo-line-height-tight: 1.25;
+    --iseo-line-height-normal: 1.5;
+    --iseo-line-height-relaxed: 1.65;
+    --iseo-font-weight-normal: 400;
+    --iseo-font-weight-medium: 500;
+    --iseo-font-weight-semibold: 600;
+    --iseo-z-index-base: 0;
+    --iseo-z-index-sticky: 10;
+    --iseo-z-index-popover: 20;
+    --iseo-z-index-modal: 30;
+    --iseo-z-index-toast: 40;
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+    --iseo-base: 150ms;
+    --iseo-press: 150ms;
+    --iseo-indicator: 220ms;
+    --iseo-overlay: 200ms;
+    --iseo-navigation: 280ms;
+    --iseo-reveal: 320ms;
+    --iseo-fade: 180ms;
+    --iseo-scale: 0.98;
+    --iseo-easing: cubic-bezier(.2,0,0,1);
+    --iseo-font-size: 14px;
+    --iseo-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --iseo-touch: 44px;
+  }
+
+  [data-iseo][data-iseo-theme="dark"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+
+  @media (prefers-color-scheme: dark) {
+  [data-iseo][data-iseo-theme="system"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+  }
+
+  [data-iseo][data-iseo-preset="precision"] {
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+  }
+
+  [data-iseo][data-iseo-preset="soft"] {
+    --iseo-radius: 12px;
+    --iseo-panel: 17px;
+    --iseo-height: 42px;
+    --iseo-space: 18px;
+    --iseo-padding: 24px;
+  }
+
+  [data-iseo][data-iseo-preset="compact"] {
+    --iseo-radius: 5px;
+    --iseo-panel: 8px;
+    --iseo-height: 32px;
+    --iseo-space: 8px;
+    --iseo-padding: 14px;
+  }
+}
+/* Opt-in, scoped styles: no global resets or unprefixed class selectors. */
+@layer iseo.base,iseo.components;
+@layer iseo.base{
+[data-iseo]{--iseo-button-transition:initial;--iseo-switch-transition:initial;--iseo-thumb-transition:initial;}
+[data-iseo].iseo-surface,[data-iseo] .iseo-surface{background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-muted{color:var(--iseo-muted)}
+[data-iseo] .iseo-number{font-variant-numeric:tabular-nums}
+[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-check):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+}
+@layer iseo.components{
+[data-iseo] .iseo-button,[data-iseo] .iseo-input,[data-iseo] .iseo-select{box-sizing:border-box;min-block-size:var(--iseo-height);font:var(--iseo-font-size)/1.4 var(--iseo-font);border:1px solid var(--iseo-control-border);border-radius:var(--iseo-radius);color:var(--iseo-text);background:var(--iseo-surface);padding:.45em .8em;max-inline-size:100%;}
+[data-iseo] .iseo-button{cursor:pointer;--_press:var(--iseo-press);--_scale:var(--iseo-scale);transition:var(--iseo-button-transition,transform var(--_press) var(--iseo-easing),background-color var(--iseo-base) var(--iseo-easing));font-weight:550}
+[data-iseo] .iseo-button[data-variant="primary"]{background:var(--iseo-accent);color:var(--iseo-on-accent);border-color:transparent}
+[data-iseo] .iseo-button:active:not(:disabled){transform:scale(var(--_scale))}
+[data-iseo] .iseo-button:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-input,[data-iseo] .iseo-select{inline-size:100%;min-inline-size:0}
+[data-iseo] .iseo-input[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] .iseo-check{accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-group{display:grid;gap:var(--iseo-space);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);min-inline-size:0;overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select){min-block-size:max(var(--iseo-touch),var(--iseo-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-button{transition:none;--_scale:1}}
+@media(forced-colors:active){[data-iseo] .iseo-button[data-variant="primary"]{border-color:ButtonText}[data-iseo] .iseo-button:focus-visible{outline-color:Highlight}}
+}
+
+/* First native component batch. Overrides resolve at the control, not via extra JS. */
+@layer iseo.components{
+[data-iseo]{--iseo-button-radius:var(--iseo-radius);--iseo-button-height:var(--iseo-height);--iseo-input-radius:var(--iseo-radius);--iseo-input-height:var(--iseo-height);--iseo-tabs-radius:var(--iseo-radius);--iseo-switch-width:38px;--iseo-switch-height:22px;}
+[data-iseo] .iseo-button{min-block-size:var(--iseo-button-height);border-radius:var(--iseo-button-radius);display:inline-flex;align-items:center;justify-content:center;gap:6px;vertical-align:middle;line-height:1.4}
+[data-iseo] .iseo-button[data-variant="secondary"]{background:var(--iseo-subtle);border-color:transparent}
+[data-iseo] .iseo-button[data-variant="ghost"]{background:transparent;border-color:transparent}
+[data-iseo] .iseo-button[data-variant="danger"]{color:var(--iseo-danger);border-color:currentColor}
+[data-iseo] .iseo-button[data-icon-only]{padding:.3em;min-inline-size:var(--iseo-button-height)}
+@media(hover:hover){[data-iseo] .iseo-button:not(:disabled):not([data-variant="primary"]):hover{background:var(--iseo-subtle)}}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){border-radius:var(--iseo-input-radius);min-block-size:var(--iseo-input-height)}
+[data-iseo] .iseo-textarea{box-sizing:border-box;width:100%;max-width:100%;resize:vertical;min-height:5em;padding:.6em .8em;font:var(--iseo-font-size)/1.5 var(--iseo-font);color:var(--iseo-text);background:var(--iseo-surface);border:1px solid var(--iseo-control-border)}
+[data-iseo] :is(.iseo-textarea,.iseo-select)[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] :is(.iseo-textarea,.iseo-switch,.iseo-tab,.iseo-range,.iseo-radio):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea):disabled{background:var(--iseo-disabled);color:var(--iseo-disabled-text);cursor:not-allowed}
+[data-iseo] :is(.iseo-radio,.iseo-range,.iseo-progress){accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-range{max-width:100%}
+[data-iseo] .iseo-switch{appearance:none;box-sizing:border-box;position:relative;display:inline-block;vertical-align:middle;margin:0;width:var(--iseo-switch-width);height:var(--iseo-switch-height);border:1px solid var(--iseo-control-border);border-radius:999px;background:var(--iseo-subtle);cursor:pointer;transition:var(--iseo-switch-transition,background-color var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch::before{content:"";position:absolute;inset-block-start:2px;inset-inline-start:2px;width:calc(var(--iseo-switch-height) - 6px);height:calc(var(--iseo-switch-height) - 6px);border-radius:50%;background:var(--iseo-muted);transition:var(--iseo-thumb-transition,inset-inline-start var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch:checked{background:var(--iseo-accent);border-color:var(--iseo-accent)}
+[data-iseo] .iseo-switch:checked::before{inset-inline-start:calc(var(--iseo-switch-width) - var(--iseo-switch-height) + 2px);background:var(--iseo-on-accent)}
+[data-iseo] .iseo-switch:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-field{display:grid;align-content:start;gap:6px;min-inline-size:0}
+[data-iseo] .iseo-choice{display:flex;align-items:center;gap:8px;min-block-size:var(--iseo-height)}
+[data-iseo] .iseo-stack{display:flex;flex-direction:column;gap:var(--iseo-space);min-inline-size:0}
+[data-iseo] .iseo-inline{display:flex;flex-wrap:wrap;align-items:center;gap:var(--iseo-space)}
+[data-iseo] .iseo-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--iseo-space)}
+[data-iseo] .iseo-divider{border:0;border-block-start:1px solid var(--iseo-border);margin:0}
+[data-iseo] .iseo-status{display:inline-flex;align-items:center;gap:6px;font-size:var(--iseo-font-size);color:var(--iseo-muted)}
+[data-iseo] .iseo-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+[data-iseo] .iseo-status[data-state="success"]{color:var(--iseo-success)}
+[data-iseo] .iseo-status[data-state="warning"]{color:var(--iseo-warning)}
+[data-iseo] .iseo-status[data-state="danger"]{color:var(--iseo-danger)}
+[data-iseo] .iseo-table-wrap{max-inline-size:100%;overflow:auto}
+[data-iseo] .iseo-table{border-collapse:collapse;width:100%;text-align:start;font-variant-numeric:tabular-nums}
+[data-iseo] .iseo-table :is(th,td){padding:8px 10px;text-align:start;border-block-end:1px solid var(--iseo-border);white-space:nowrap}
+[data-iseo] .iseo-table th{font-weight:600;color:var(--iseo-muted)}
+[data-iseo] .iseo-tablist{display:flex;gap:4px;flex-wrap:wrap;border-block-end:1px solid var(--iseo-border)}
+[data-iseo] .iseo-tab{font:inherit;min-block-size:var(--iseo-height);border:0;border-block-end:2px solid transparent;border-radius:var(--iseo-tabs-radius) var(--iseo-tabs-radius) 0 0;background:transparent;color:var(--iseo-muted);padding:6px 12px;cursor:pointer}
+[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:var(--iseo-accent);color:var(--iseo-text);font-weight:600}
+[data-iseo] .iseo-tab:disabled{opacity:.5;cursor:not-allowed}
+[data-iseo] [role="tabpanel"][hidden]{display:none!important}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-textarea,.iseo-choice,.iseo-tab){min-block-size:max(var(--iseo-touch),var(--iseo-height))}[data-iseo] .iseo-button{min-block-size:max(var(--iseo-touch),var(--iseo-button-height))}[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){min-block-size:max(var(--iseo-touch),var(--iseo-input-height))}[data-iseo] .iseo-button[data-icon-only]{min-inline-size:max(var(--iseo-touch),var(--iseo-button-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-switch,[data-iseo] .iseo-switch::before{transition:none}}
+@media(forced-colors:active){[data-iseo] .iseo-switch{appearance:auto;width:auto;height:auto}[data-iseo] .iseo-switch::before{display:none}[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:Highlight}}
+}
+@layer iseo.components{
+[data-iseo]{--iseo-dialog-radius:var(--iseo-panel);--iseo-popover-radius:var(--iseo-radius);--iseo-overlay-width:420px;}
+[data-iseo] .iseo-dialog{box-sizing:border-box;width:min(var(--iseo-overlay-width),calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;border:1px solid var(--iseo-border);border-radius:var(--iseo-dialog-radius);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-dialog::backdrop{background:rgb(0 0 0 / .42)}
+[data-iseo] .iseo-sheet{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:var(--iseo-dialog-radius) 0 0 var(--iseo-dialog-radius);}
+@media(max-width:600px){[data-iseo] .iseo-sheet{margin:auto 0 0;width:100%;max-width:100%;height:auto;max-height:85%;border-radius:var(--iseo-dialog-radius) var(--iseo-dialog-radius) 0 0}}
+[data-iseo] .iseo-popover{box-sizing:border-box;position:fixed;inset:auto;margin:0;z-index:var(--iseo-z-index-popover);max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:8px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);box-shadow:0 5px 18px #0002;}
+[data-iseo] .iseo-popover[data-iseo-exiting]{pointer-events:none;}
+[data-iseo] .iseo-popover[hidden],[data-iseo] .iseo-tooltip[hidden]{display:none!important}
+[data-iseo] .iseo-menuitem{display:block;width:100%;text-align:start;border:0;background:transparent;color:inherit;font:inherit;padding:8px 12px;border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-menuitem:is(:hover,:focus-visible){background:var(--iseo-subtle);outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-menuitem:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-tooltip-anchor{position:relative;display:inline-flex}
+[data-iseo] .iseo-tooltip{position:absolute;z-index:var(--iseo-z-index-popover);inset-block-start:100%;inset-inline-start:0;width:max-content;max-width:min(240px,70vw);padding:6px 10px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.4 var(--iseo-font);}
+[data-iseo] .iseo-segmented{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-subtle)}
+[data-iseo] .iseo-segment{position:relative;display:inline-flex;align-items:center;min-height:var(--iseo-height);border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-segment input{position:absolute;opacity:0;width:1px;height:1px;}
+[data-iseo] .iseo-segment span{display:flex;align-items:center;align-self:stretch;padding:0 12px;border-radius:inherit;}
+@supports selector(:has(>input:checked)){[data-iseo] .iseo-segment:has(>input:checked)>span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}}
+@supports not selector(:has(>input:checked)){[data-iseo] .iseo-segment input:checked+span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}}
+[data-iseo] .iseo-segment input:focus-visible+span{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-segment input:disabled+span{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-nav{display:flex;gap:4px;flex-wrap:wrap;}
+[data-iseo] .iseo-nav[data-orientation=vertical]{flex-direction:column;align-items:stretch;}
+[data-iseo] .iseo-nav a{display:flex;align-items:center;min-height:var(--iseo-height);padding:0 12px;color:var(--iseo-muted);text-decoration:none;border-radius:var(--iseo-radius);}
+[data-iseo] .iseo-nav a[aria-current=page]{background:var(--iseo-subtle);color:var(--iseo-text);font-weight:600;}
+[data-iseo] .iseo-nav a:focus-visible{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-toast:not(:empty){padding:10px 14px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-surface);color:var(--iseo-text);overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-menuitem,.iseo-segment,.iseo-nav a){min-height:max(var(--iseo-touch),var(--iseo-height))}}
+}
+@layer iseo.components {
+[data-iseo] .iseo-card{box-sizing:border-box;min-inline-size:0;background:var(--iseo-surface);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding)}
+[data-iseo] .iseo-container{box-sizing:border-box;width:100%;max-inline-size:var(--iseo-container-width,72rem);margin-inline:auto;padding-inline:var(--iseo-padding)}
+[data-iseo] .iseo-settings-row{display:flex;align-items:center;justify-content:space-between;gap:var(--iseo-space);padding-block:var(--iseo-space);min-inline-size:0;overflow-wrap:anywhere}
+[data-iseo] .iseo-settings-row+.iseo-settings-row{border-block-start:1px solid var(--iseo-border)}
+[data-iseo] .iseo-empty{text-align:center;padding:var(--iseo-padding);color:var(--iseo-muted);overflow-wrap:anywhere}
+[data-iseo] .iseo-skeleton{display:block;min-block-size:1em;background:var(--iseo-subtle);border-radius:var(--iseo-radius)}
+[data-iseo] .iseo-loading{display:inline-flex;align-items:center;gap:8px;color:var(--iseo-muted)}
+[data-iseo] .iseo-loading::before{content:"";width:.8em;height:.8em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%}
+}
+
+/* Pattern layout uses semantic roles and host-controlled availability. */
+[data-iseo-patterns] [data-pattern-indicator][role="tablist"] {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  overflow: auto;
+  gap: 4px;
+  padding: 3px;
+}
+
+[data-iseo-patterns] [data-pattern-indicator] [role="tab"] {
+  position: relative;
+  flex: 1;
+  min-inline-size: max-content;
+  padding: 9px 12px;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+[data-iseo-patterns] .iseo-pattern-marker {
+  z-index: -1;
+  border-radius: var(--iseo-pattern-radius, 8px);
+  background-color: var(--iseo-pattern-selection, #a2c7b548);
+}
+
+[data-iseo-patterns] .iseo-pattern-marker[data-variant="underline"] {
+  background-color: var(--iseo-pattern-accent, #548a76);
+}
+
+[data-iseo-patterns] .iseo-pattern-marker[data-variant="segment"] {
+  box-shadow: 0 1px 3px #0002;
+}
+
+[data-iseo-patterns] .iseo-number-visual {
+  display: inline-flex;
+  overflow: hidden;
+  vertical-align: bottom;
+  white-space: pre;
+  font-variant-numeric: tabular-nums;
+}
+
+[data-iseo-patterns] .iseo-number-slot { display: block; }
+
+[data-iseo-patterns] [data-pattern-command-list] {
+  display: grid;
+  gap: 3px;
+  max-block-size: 320px;
+  overflow: auto;
+}
+
+[data-iseo-patterns] [data-pattern-command-list] button {
+  text-align: start;
+  cursor: pointer;
+  border: 0;
+  padding: 10px;
+  border-radius: 6px;
+  font: inherit;
+  color: inherit;
+  background-color: transparent;
+}
+
+[data-iseo-patterns] [data-pattern-command-list] button[data-highlight="true"] {
+  background-color: var(--iseo-pattern-selection, #a2c7b548);
+}
+
+[data-iseo-patterns] :is([data-pattern-command-list], [data-pattern-indicator]) button:focus-visible {
+  outline: 2px solid var(--iseo-pattern-accent, #39856a);
+  outline-offset: -2px;
+}
+
+[data-iseo-patterns] [data-pattern-context] {
+  position: fixed;
+  z-index: 20;
+  max-inline-size: calc(100vw - 16px);
+  max-block-size: calc(100vh - 16px);
+  overflow: auto;
+  padding: 6px;
+  border: 1px solid var(--iseo-border, #e2e4e7);
+  border-radius: 8px;
+  background-color: var(--iseo-surface, Canvas);
+  box-shadow: 0 8px 24px #0002;
+}
+
+[data-iseo-patterns] [data-pattern-context] button {
+  display: block;
+  inline-size: 100%;
+  text-align: start;
+}
+
+[data-iseo-patterns] [data-dock-item] > [data-dock-icon] {
+  display: block;
+  pointer-events: none;
+  transform-origin: center bottom;
+  transform: scale(var(--iseo-dock-scale, 1));
+  transition: transform 120ms ease;
+}
+
+[data-iseo-patterns] [data-navigation-compact="true"] [data-nav-label] { display: none; }
+
+[data-iseo-patterns] [data-pattern-breadcrumb] ol {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] ol > li {
+  display: flex;
+  align-items: center;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] li + li::before {
+  content: "/";
+  margin-inline-end: 8px;
+  opacity: 0.6;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] details ol {
+  display: block;
+  padding: 8px;
+}
+
+[data-iseo-patterns] [data-pattern-breadcrumb] details li { display: block; gap: normal; }
+[data-iseo-patterns] [data-pattern-breadcrumb] details li + li::before { content: none; }
+
+[data-iseo-patterns] [data-diff-kind] {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding-block: 3px;
+  padding-inline: 6px;
+}
+
+[data-iseo-patterns] [data-diff-kind="added"] { border-inline-start: 2px solid #388661; }
+[data-iseo-patterns] [data-diff-kind="removed"] { border-inline-start: 2px solid #b35d55; }
+
+@media (forced-colors: active) {
+  [data-iseo-patterns] .iseo-pattern-marker { display: none; }
+  [data-iseo-patterns] :is([data-pattern-indicator] [aria-selected="true"], [data-pattern-command-list] [data-highlight="true"]) {
+    outline: 1px solid Highlight;
+    outline-offset: -2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-iseo-patterns] [data-dock-item] > [data-dock-icon] { transition: none; transform: none; }
+}
+
+/* Independent data presentation primitives. */
+[data-iseo-data] .iseo-data-chart{display:grid;gap:14px;margin-block:20px}
+[data-iseo-data] .iseo-data-row{display:grid;grid-template-columns:minmax(64px,1fr) minmax(40px,2fr) minmax(62px,auto);gap:10px;align-items:center;font-size:14px}
+[data-iseo-data] .iseo-data-track{block-size:12px;overflow:hidden;border:1px solid var(--iseo-border,#d8ded9);border-radius:3px;background:var(--iseo-subtle,#eceeea)}
+[data-iseo-data] .iseo-data-bar{block-size:100%;background:var(--iseo-accent,#215a47);transition:width 160ms ease-out}
+[data-iseo-data] .iseo-data-number,[data-iseo-data] output{font-variant-numeric:tabular-nums}
+[data-iseo-data] .iseo-data-table{inline-size:100%;border-collapse:collapse;font-size:13px;text-align:start}
+[data-iseo-data] .iseo-data-table caption{text-align:start;font-weight:600;padding-block:12px}
+[data-iseo-data] .iseo-data-table :is(th,td){padding:9px 6px;border-block-end:1px solid var(--iseo-border,#d8ded9);text-align:start;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-data-table :is(th:last-child,td:last-child){text-align:end}
+[data-iseo-data] .iseo-series{min-inline-size:0;margin-block:16px;margin-inline:0}
+[data-iseo-data] .iseo-series svg{display:block;inline-size:100%;block-size:auto;max-block-size:240px}
+[data-iseo-data] .iseo-series figcaption{font-size:13px;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-series summary{font-size:13px;padding-block:8px;cursor:pointer}
+[data-iseo-data] .iseo-series-label{font:9px system-ui,sans-serif;fill:currentColor}
+[data-iseo-data] .iseo-series-axis{stroke:currentColor;stroke-opacity:.35;stroke-width:1}
+[data-iseo-data] .iseo-series-line{fill:none;stroke:var(--iseo-accent,#215a47);stroke-width:2;stroke-linejoin:round}
+[data-iseo-data] :is(.iseo-series-point,.iseo-series-bar){fill:var(--iseo-accent,#215a47)}
+[data-iseo-data] .iseo-grid label{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+[data-iseo-data] .iseo-grid input{flex:1;min-inline-size:0;max-inline-size:100%;padding:8px;border:1px solid var(--iseo-border,#d8ded9);border-radius:6px;background:transparent;color:inherit;font:inherit}
+[data-iseo-data] .iseo-grid-scroll{max-inline-size:100%;overflow:auto;margin-block:12px}
+[data-iseo-data] .iseo-grid button{padding:6px 9px;border:1px solid var(--iseo-border,#d8ded9);border-radius:5px;background:transparent;color:inherit;font:inherit}
+[data-iseo-data] .iseo-grid th[aria-sort=ascending] button::after{content:' ↑'}[data-iseo-data] .iseo-grid th[aria-sort=descending] button::after{content:' ↓'}
+[data-iseo-data] .iseo-grid-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+[data-iseo-data] .iseo-grid button:disabled{opacity:.55}
+[data-iseo-data] .iseo-task-list ul{list-style:none;padding:0;margin-block:12px}
+[data-iseo-data] .iseo-task-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding-block:12px;border-block-end:1px solid var(--iseo-border,#d8ded9);font-size:13px;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-task-list li p{grid-column:1/-1;margin:0}[data-iseo-data] .iseo-task-list progress{inline-size:100%;align-self:center;accent-color:var(--iseo-accent,#215a47)}
+@media (prefers-reduced-motion:reduce){[data-iseo-data] .iseo-data-bar{transition:none}}
+@media (forced-colors:active){[data-iseo-data] .iseo-data-bar{background:Highlight;forced-color-adjust:none}}
+@media (forced-colors:active) {
+  [data-iseo-data] .iseo-series-line { stroke: CanvasText; }
+  [data-iseo-data] :is(.iseo-series-point, .iseo-series-bar) { fill: Highlight; }
+}
+
+/* Sections, fields and metrics can sit in arbitrary host layouts. */
+.iseo-composition {
+  display: grid;
+  gap: 16px;
+  min-inline-size: 0;
+  min-block-size: 0;
+  color: var(--iseo-text, currentColor);
+  font-size: var(--iseo-font-size, 14px);
+}
+
+.iseo-composition :is(h2, h3, p) { margin: 0; overflow-wrap: anywhere; }
+.iseo-composition h2 { font-size: 1.5em; letter-spacing: -.035em; }
+.iseo-composition h3 { font-size: 1.05em; }
+
+.iseo-composition section {
+  display: grid;
+  gap: 12px;
+  min-inline-size: 0;
+  padding: var(--iseo-padding, 20px);
+  border: 1px solid var(--iseo-border, currentColor);
+  border-radius: var(--iseo-panel, 12px);
+  background-color: var(--iseo-surface, transparent);
+}
+
+.iseo-composition-field, .iseo-composition-metric { display: grid; min-inline-size: 0; }
+.iseo-composition-field { gap: 6px; }
+.iseo-composition-metric { gap: 4px; }
+.iseo-composition-field label { overflow-wrap: anywhere; }
+
+.iseo-composition-field :is(select, input[type="range"]) {
+  inline-size: 100%;
+  min-inline-size: 0;
+  accent-color: var(--iseo-accent, currentColor);
+}
+
+.iseo-composition-field input[type="checkbox"] {
+  inline-size: 20px;
+  block-size: 20px;
+  accent-color: var(--iseo-accent, currentColor);
+}
+
+.iseo-composition-metric span { color: var(--iseo-muted, currentColor); }
+.iseo-composition-metric strong { font-size: 1.65em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.iseo-composition :is(button, input, select):focus-visible {
+  outline: 2px solid var(--iseo-focus, currentColor);
+  outline-offset: 3px;
+}
+
+/* Opt-in integration bridge. No global resets; Core remains the source of truth. */
+[data-iseo][data-iseo-unified]{
+ --iseo-pattern-accent:var(--iseo-accent);
+ --iseo-pattern-radius:var(--iseo-radius);
+ --iseo-pattern-selection:var(--iseo-subtle);
+}
+@supports (background:color-mix(in srgb, red 15%, white)){
+ [data-iseo][data-iseo-unified]{--iseo-pattern-selection:color-mix(in srgb,var(--iseo-accent) 17%,var(--iseo-surface))}
+}
+[data-iseo][data-iseo-unified] [data-iseo-data] .iseo-data-bar{transition:width var(--iseo-base) var(--iseo-easing)}
+[data-iseo][data-iseo-unified] [data-iseo-data] .iseo-grid :is(input,button){border-radius:var(--iseo-radius);border-color:var(--iseo-control-border);min-block-size:var(--iseo-height)}
+[data-iseo][data-iseo-unified] [data-dock-item] > [data-dock-icon]{transition:transform var(--iseo-base) var(--iseo-easing)}
+[data-iseo][data-iseo-unified] .iseo-composition{gap:var(--iseo-space)}
+[data-iseo][data-iseo-unified] .iseo-composition section{gap:var(--iseo-space)}
+@media(prefers-reduced-motion:reduce){[data-iseo][data-iseo-unified] [data-iseo-data] .iseo-data-bar,[data-iseo][data-iseo-unified] [data-dock-item] > [data-dock-icon]{transition:none}}
+
+.studio-head{padding-block:40px 28px}.studio-head h1{font-size:clamp(36px,5vw,66px);letter-spacing:-.065em;line-height:1.08;margin:0 0 12px;font-weight:650}.studio-head p{max-width:730px;color:var(--muted);margin:0}.wide{max-width:1440px}.studio-grid{display:grid;grid-template-columns:minmax(220px,270px) minmax(0,1fr);gap:24px;align-items:start;padding-bottom:40px}.studio-controls{border-top:1px solid var(--line);padding-top:16px;display:grid;gap:14px;min-width:0}.studio-controls h2,.inspect h2{font-size:17px;margin:0}.control-field{display:grid;gap:5px;font-size:13px}.control-field select,.control-field input:not([type=range]){width:100%;padding:7px;min-height:38px;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px}.control-field input[type=color]{padding:3px}.control-field input[type=range]{width:100%;accent-color:var(--green)}.studio-controls .plain{width:100%;text-align:center}.panes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}.pane{background:var(--iseo-background);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);display:grid;align-content:start;gap:var(--iseo-space);min-width:0;overflow-wrap:anywhere}.pane h2,.pane h3,.pane p{margin:0}.pane h2{font-size:1.4em;letter-spacing:-.035em}.pane h3{font-size:1em}.pane .pane-caption{font-size:.85em;color:var(--iseo-muted)}.pane .pane-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pane .pane-head svg{flex:none}.pane .iseo-group{padding:calc(var(--iseo-padding)*.65)}.pane [role=tablist] button{font-size:.85em;min-width:0;flex:1;white-space:normal;overflow-wrap:anywhere;padding:7px 4px}.pane [role=tabpanel]{padding:12px 0 0}.pane .number{font-size:1.8em;font-weight:650;color:var(--iseo-text);letter-spacing:-.04em;min-width:0}.pane .inline{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.pane .iseo-composition section{padding:calc(var(--iseo-padding)*.65)}.pane .iseo-composition h2{font-size:1.1em}.pane .iseo-composition-metric strong{font-size:1.15em}.pane .iseo-series{margin:0}.pane .iseo-series svg{max-height:160px}.inspect{grid-column:2;min-width:0;border-top:1px solid var(--line);padding-top:18px;display:grid;gap:12px}.inspect-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;min-width:0}.inspect table{width:100%;border-collapse:collapse;font-size:12px}.inspect td,.inspect th{border-bottom:1px solid var(--line);padding:7px;text-align:left;overflow-wrap:anywhere}.inspect textarea{width:100%;min-height:180px;resize:vertical;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:10px;font:12px/1.5 ui-monospace,monospace}.inspect .note{font-size:12px;color:var(--muted);margin:0}.pane [hidden]{display:none!important}.pane input[type=checkbox]{accent-color:var(--iseo-accent)}@media(max-width:940px){.studio-grid{grid-template-columns:1fr}.studio-controls{grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}.studio-controls h2,.studio-controls .hint{grid-column:1/-1}.inspect{grid-column:1}}@media(max-width:600px){.wrap.wide{padding-inline:14px}.panes,.inspect-grid{grid-template-columns:1fr}.studio-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.studio-head{padding-block:26px}.pane{padding:var(--iseo-padding)}}
+</style><link href="../shell-foundation.css" rel="stylesheet"/><script src="../ux-rc1-demo.js"></script><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../adaptive54.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../library/patterns/adaptive-pane.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../shell-delivery.css" rel="stylesheet"/><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">跳到正文</a><div class="site47-shell" data-iseo="" data-iseo-drawer-background=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI 首页" class="brand" data-brand-version="orbit-v0.1" href="../index.zh-CN.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="搜索" class="site53-search" href="../search.zh-CN.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="网站导航与偏好设置" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="主导航" class="site-nav" id="site47-nav"><a href="../index.zh-CN.html">首页</a><a href="../docs/index.zh-CN.html">文档</a><a aria-current="page" href="../playground.zh-CN.html">组件</a><a href="../api-reference.zh-CN.html">API</a><a href="../search.zh-CN.html">站内搜索</a><a href="../release-status.zh-CN.html">版本</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="语言" class="preference-pill language-pill"><a aria-current="page" aria-label="简体中文" data-shared-anchors="a-add a-chart a-icon a-kind a-layout a-name a-number a-panel-details a-panel-overview a-status a-summary a-tab-details a-tab-overview accent adaptive53-drawer adaptive53-title appearance appearance-dark appearance-light appearance-system audit b-add b-chart b-icon b-kind b-layout b-name b-number b-panel-details b-panel-overview b-status b-summary b-tab-details b-tab-overview base base-value copy-json copy-result copy-theme export indicator inspect-scope inspect-title main pane-a pane-b panes preset radius radius-value reset site47-nav site47-preferences target theme" href="index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-label="English" data-shared-anchors="a-add a-chart a-icon a-kind a-layout a-name a-number a-panel-details a-panel-overview a-status a-summary a-tab-details a-tab-overview accent adaptive53-drawer adaptive53-title appearance appearance-dark appearance-light appearance-system audit b-add b-chart b-icon b-kind b-layout b-name b-number b-panel-details b-panel-overview b-status b-summary b-tab-details b-tab-overview base base-value copy-json copy-result copy-theme export indicator inspect-scope inspect-title main pane-a pane-b panes preset radius radius-value reset site47-nav site47-preferences target theme" href="index.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="外观" class="preference-pill appearance-pill"><input aria-label="浅色" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="浅色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="深色" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="深色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="跟随系统" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="跟随系统"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame" data-iseo-drawer-background=""><details class="site53-secondary" data-iseo-disclosure-motion="" open=""><summary>关于此演示</summary><p class="site40-demo-note">交互演示 · 可自由调整参数。演示主题与网站主题相互独立。</p><header class="mast wrap wide site40-old-mast"><span class="fine">工作台 / 11</span><button aria-pressed="false" class="plain" data-site40-redundant="true" id="theme" type="button">深色</button></header><p class="site575-demo-version">私有预览 · 在同一界面比较两套设计，尚未公开发布。</p></details><main class="wrap wide" id="main" tabindex="-1"><div class="studio-head"><p class="kicker">设计系统 / 对比工作台</p><h1>同一个界面，两套设计方案</h1><p>使用真实组件对比两套独立主题，调整设计而不丢失现有状态。</p></div><button aria-controls="adaptive53-drawer" aria-expanded="false" class="iseo-adaptive-trigger" data-adaptive53-trigger="" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M3 6h3m4 0h11M3 12h10m4 0h4M3 18h6m4 0h8"></path><circle cx="8" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="11" cy="18" r="2"></circle></svg>调整参数</button><div class="studio-grid" data-adaptive53-workspace=""><aside aria-label="主题设置" class="studio-controls" data-adaptive53-panel=""><h2>设计参数</h2><label class="control-field">编辑范围<select data-iseo-boundary-field="" id="target"><option value="a">方案 A</option><option value="b">方案 B</option></select></label><label class="control-field">外观<select data-iseo-boundary-field="" id="appearance"><option value="light">浅色</option><option value="dark">深色</option><option value="system">跟随系统</option></select></label><label class="control-field">预设<select data-iseo-boundary-field="" id="preset"><option value="precision">标准</option><option value="soft">柔和</option><option value="compact">紧凑</option></select></label><label class="control-field">强调色<input id="accent" type="color" value="#215a47"/></label><label class="control-field">圆角 <output id="radius-value"></output><input data-iseo-boundary-range="" data-site575-range="" id="radius" max="24" min="0" type="range" value="7"/></label><label class="control-field">基础动效时长 <output id="base-value"></output><input data-iseo-boundary-range="" data-site575-range="" id="base" max="400" min="0" step="10" type="range" value="150"/></label><label class="control-field">选中指示器<select data-iseo-boundary-field="" id="indicator"><option value="pill">胶囊</option><option value="underline">底部指示线</option><option value="segment">分段</option></select></label><button class="plain" id="copy-theme" type="button">将设计复制到另一方案</button><button class="plain" id="reset" type="button">重置当前方案</button><p class="fine hint">基础时长控制指示器、数字过渡与桥接样式。系统减少动态效果设置仍优先。</p></aside><div class="panes" id="panes"><article class="pane" data-iseo="" data-iseo-data="" data-iseo-patterns="" data-iseo-unified="" id="pane-a"><div class="pane-head"><div><p class="pane-caption">方案 A</p><h2>工作区</h2><p class="pane-caption" id="a-summary"></p></div><span id="a-icon"></span></div><section class="iseo-group"><div data-iseo-tabs=""><div aria-label="工作区 A" data-pattern-indicator="" role="tablist"><button aria-controls="a-panel-overview" aria-selected="true" id="a-tab-overview" role="tab" type="button">概览</button><button aria-controls="a-panel-details" aria-selected="false" id="a-tab-details" role="tab" type="button">详情</button></div><div aria-labelledby="a-tab-overview" id="a-panel-overview" role="tabpanel"><p class="pane-caption">示例余额</p><div class="number" id="a-number"></div><button class="iseo-button" data-variant="primary" id="a-add" type="button">增加 $12.35</button></div><div aria-labelledby="a-tab-details" hidden="" id="a-panel-details" role="tabpanel"><label>工作区名称<input class="iseo-input" id="a-name" value="Fieldwork"/></label></div></div></section><section class="iseo-group"><div class="inline"><h3>活动</h3><select aria-label="工作区 A 图表类型" class="iseo-select" id="a-kind" style="width:auto"><option value="line">折线</option><option value="bar">柱状</option></select></div><div id="a-chart"></div></section><div id="a-layout"></div><p class="pane-caption" id="a-status" role="status">仅本地演示。</p></article><article class="pane" data-iseo="" data-iseo-data="" data-iseo-patterns="" data-iseo-unified="" id="pane-b"><div class="pane-head"><div><p class="pane-caption">方案 B</p><h2>工作区</h2><p class="pane-caption" id="b-summary"></p></div><span id="b-icon"></span></div><section class="iseo-group"><div data-iseo-tabs=""><div aria-label="工作区 B" data-pattern-indicator="" role="tablist"><button aria-controls="b-panel-overview" aria-selected="true" id="b-tab-overview" role="tab" type="button">概览</button><button aria-controls="b-panel-details" aria-selected="false" id="b-tab-details" role="tab" type="button">详情</button></div><div aria-labelledby="b-tab-overview" id="b-panel-overview" role="tabpanel"><p class="pane-caption">示例余额</p><div class="number" id="b-number"></div><button class="iseo-button" data-variant="primary" id="b-add" type="button">增加 $12.35</button></div><div aria-labelledby="b-tab-details" hidden="" id="b-panel-details" role="tabpanel"><label>工作区名称<input class="iseo-input" id="b-name" value="Fieldwork"/></label></div></div></section><section class="iseo-group"><div class="inline"><h3>活动</h3><select aria-label="工作区 B 图表类型" class="iseo-select" id="b-kind" style="width:auto"><option value="line">折线</option><option value="bar">柱状</option></select></div><div id="b-chart"></div></section><div id="b-layout"></div><p class="pane-caption" id="b-status" role="status">仅本地演示。</p></article></div><section aria-labelledby="inspect-title" class="inspect"><div class="section-heading"><h2 id="inspect-title">检查当前方案</h2><span class="fine" id="inspect-scope"></span></div><div class="inspect-grid"><div><table><caption>语义色对比度检查</caption><thead><tr><th>颜色组合</th><th>对比度</th><th>结果</th></tr></thead><tbody id="audit"></tbody></table><p class="note">仅检查四组颜色变量，不代表完整无障碍审核，也不包含强制颜色模式。</p></div><div><label class="fine" for="export">DTCG 风格设计变量（26 项）</label><textarea data-iseo-boundary-field="" id="export" readonly="" spellcheck="false"></textarea><div class="actions"><button class="plain" id="copy-json" type="button">复制 JSON</button><span class="fine" id="copy-result" role="status"></span></div></div></div></section></div></main><footer class="foot wrap wide site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · 私有预览版<a href="../release-status.zh-CN.html">版本信息</a></footer></div><script>const coreTheme=(()=>{
+// Generated from tokens.json
+const defaults=Object.freeze({"schema":1,"primitive":{"space":[0,4,8,12,16,20,24,32,48],"radius":[0,4,6,8,12,16,24,32],"fontSize":[12,13,14,16,18,20,24,32],"lineHeight":{"tight":1.25,"normal":1.5,"relaxed":1.65},"fontWeight":{"normal":400,"medium":500,"semibold":600},"zIndex":{"base":0,"sticky":10,"popover":20,"modal":30,"toast":40}},"semantic":{"light":{"background":"#ffffff","surface":"#ffffff","subtle":"#f3f4f5","border":"#e2e4e7","control-border":"#858b94","text":"#24272c","muted":"#626a75","accent":"#356ce0","danger":"#b62e3b","success":"#17744f","warning":"#92600b","focus":"#24272c","accent-hover":"#2859c4","disabled":"#f3f4f5","disabled-text":"#626a75"},"dark":{"background":"#17191c","surface":"#1e2126","subtle":"#24272c","border":"#33373d","control-border":"#858b94","text":"#e9ebef","muted":"#a4aab3","accent":"#739bf5","danger":"#eb8690","success":"#6bd5a2","warning":"#e6b66b","focus":"#e9ebef","accent-hover":"#8cabfa","disabled":"#30343b","disabled-text":"#a4aab3"}},"presets":{"precision":{"radius":7,"panel":12,"height":36,"space":12,"padding":20},"soft":{"radius":12,"panel":17,"height":42,"space":18,"padding":24},"compact":{"radius":5,"panel":8,"height":32,"space":8,"padding":14}},"motion":{"base":150,"press":150,"indicator":220,"overlay":200,"navigation":280,"reveal":320,"fade":180,"scale":0.98,"easing":"cubic-bezier(.2,0,0,1)"}});
+
+
+const { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides } = (() => {
+const themeNames = ['light', 'dark', 'system'];
+const presetNames = ['precision', 'soft', 'compact'];
+const themeModes = ['reveal', 'fade', 'instant'];
+const curves = { standard: 'cubic-bezier(.2,0,0,1)', smooth: 'cubic-bezier(.16,1,.3,1)', linear: 'linear' };
+const geometryLimits = { radius: [0, 24], panel: [0, 32], height: [32, 52], space: [4, 36], padding: [8, 36] };
+const fastLimits = { press: [0, 800], indicator: [0, 800], overlay: [0, 800], navigation: [0, 800] };
+const motionLimits = { base: [0, 400], ...fastLimits, reveal: [80, 800], fade: [80, 800] };
+const overrideLimits = {
+  'button-radius': [0, 24], 'button-height': [32, 52], 'input-radius': [0, 24], 'input-height': [32, 52],
+  'tabs-radius': [0, 24], 'switch-width': [32, 64], 'switch-height': [18, 32], 'dialog-radius': [0, 32],
+  'popover-radius': [0, 32], 'overlay-width': [240, 960],
+};
+const ownedTiming = [
+  ...Object.keys(motionLimits), 'scale', 'easing', 'button-transition', 'switch-transition', 'thumb-transition',
+];
+
+function fields(value, allowed) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new Error('Invalid config object');
+  }
+  const entries = [];
+  for (const name of Reflect.ownKeys(value)) {
+    const field = Object.getOwnPropertyDescriptor(value, name);
+    if (!allowed.includes(name) || !field.enumerable || !Object.hasOwn(field, 'value')) {
+      throw new Error('Invalid or unknown config field');
+    }
+    entries.push([name, field.value]);
+  }
+  return Object.fromEntries(entries);
+}
+
+function integer(value, [lower, upper], label) {
+  if (!Number.isInteger(value) || value < lower || value > upper) throw new Error('Invalid ' + label);
+  return value;
+}
+
+function option(value, choices) {
+  if (!choices.includes(value)) throw new Error('Invalid option');
+  return value;
+}
+
+function color(hex) {
+  if (typeof hex !== 'string' || !/^#[0-9a-f]{6}$/iu.test(hex)) throw new Error('Expected hex color');
+  return hex.toLowerCase();
+}
+
+function verifyMotion(input) {
+  const motion = fields(input, [...Object.keys(motionLimits), 'scale', 'curve', 'themeMode']);
+  return Object.fromEntries(Object.entries(motion).map(([key, value]) => {
+    if (key === 'scale') return [key, option(value, [1, 0.98, 0.95])];
+    if (key === 'curve') return [key, option(value, Object.keys(curves))];
+    if (key === 'themeMode') return [key, option(value, themeModes)];
+    return [key, integer(value, motionLimits[key], key)];
+  }));
+}
+
+function checkGeometry(input) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(geometryLimits)))
+    .map(([key, value]) => [key, integer(value, geometryLimits[key], key)]));
+}
+
+function onColor(hex) {
+  const text = color(hex);
+  const weights = [0.2126, 0.7152, 0.0722];
+  const luminance = weights.reduce((total, weight, index) => {
+    const channel = Number.parseInt(text.slice(index * 2 + 1, index * 2 + 3), 16) / 255;
+    return total + weight * (channel <= 0.04045 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4);
+  }, 0);
+  return luminance > 0.179 ? '#000000' : '#ffffff';
+}
+
+function validate(input = { schema: 2 }) {
+  const config = fields(input, ['schema', 'theme', 'preset', 'accent', 'fontSize', 'geometry', 'motion']);
+  if (!Object.hasOwn(config, 'schema') || config.schema !== 2) throw new Error('Unsupported schema');
+  const named = (key, fallback, choices) => Object.hasOwn(config, key) ? option(config[key], choices) : fallback;
+  const result = {
+    schema: 2,
+    theme: named('theme', 'system', themeNames),
+    preset: named('preset', 'precision', presetNames),
+    geometry: Object.hasOwn(config, 'geometry') ? checkGeometry(config.geometry) : {},
+    motion: Object.hasOwn(config, 'motion') ? verifyMotion(config.motion) : {},
+  };
+  if (Object.hasOwn(config, 'accent')) result.accent = color(config.accent);
+  if (Object.hasOwn(config, 'fontSize')) result.fontSize = integer(config.fontSize, [12, 24], 'fontSize');
+  return result;
+}
+
+function migrateGallery(input) {
+  const value = fields(input, ['schema', 'preset', 'accent', 'themeMotion', 'durations', 'tokens', 'curve', 'fontSize', 'motionOverrides']);
+  if (!Object.hasOwn(value, 'schema') || value.schema !== 1) throw new Error('Not a gallery schema 1 configuration');
+  const { motion: base, ...geometry } = fields(value.tokens, [...Object.keys(geometryLimits), 'motion']);
+  const { reveal, fade } = fields(value.durations, ['reveal', 'fade']);
+  const optional = Object.hasOwn(value, 'motionOverrides')
+    ? fields(value.motionOverrides, [...Object.keys(fastLimits), 'scale']) : {};
+  const timings = Object.fromEntries(Object.entries(optional).filter(([, v]) => v !== null));
+  return validate({
+    schema: 2, preset: value.preset, accent: value.accent, fontSize: value.fontSize, geometry,
+    motion: { base, reveal, fade, curve: value.curve, themeMode: value.themeMotion, ...timings },
+  });
+}
+
+function styleEnvironment(scope) {
+  if (!scope?.matches?.('[data-iseo]')) throw new TypeError('Iseo scope required');
+  return scope.style;
+}
+
+function applyTheme(scope, input) {
+  const style = styleEnvironment(scope);
+  const config = validate(input);
+  scope.dataset.iseoTheme = config.theme;
+  scope.dataset.iseoPreset = config.preset;
+  scope.dataset.iseoThemeMotion = config.motion.themeMode ?? 'reveal';
+  const put = (key, value) => style.setProperty('--iseo-' + key, value);
+  for (const key of ['accent', 'on-accent', 'font-size', ...Object.keys(geometryLimits), ...ownedTiming]) {
+    style.removeProperty('--iseo-' + key);
+  }
+  if (config.accent !== undefined) {
+    put('accent', config.accent);
+    put('on-accent', onColor(config.accent));
+  }
+  if (config.fontSize !== undefined) put('font-size', config.fontSize + 'px');
+  for (const [key, value] of Object.entries(config.geometry)) put(key, value + 'px');
+  const { motion } = config;
+  const base = motion.base ?? 150;
+  const effective = {
+    base,
+    press: motion.press ?? base,
+    indicator: motion.indicator ?? Math.round(base * 220 / 150),
+    overlay: motion.overlay ?? Math.round(base * 200 / 150),
+    navigation: motion.navigation ?? 280,
+  };
+  for (const [key, value] of Object.entries(effective)) put(key, (base === 0 ? 0 : value) + 'ms');
+  for (const key of ['reveal', 'fade']) {
+    if (motion[key] !== undefined) put(key, motion[key] + 'ms');
+  }
+  if (base === 0) {
+    put('scale', 1);
+    for (const key of ['button-transition', 'switch-transition', 'thumb-transition']) put(key, 'none');
+  } else if (motion.scale !== undefined) put('scale', motion.scale);
+  if (motion.curve !== undefined) put('easing', curves[motion.curve]);
+  return config;
+}
+
+function validateComponentOverrides(input = {}) {
+  return Object.fromEntries(Object.entries(fields(input, Object.keys(overrideLimits)))
+    .map(([key, value]) => [key, integer(value, overrideLimits[key], 'component override ' + key)]));
+}
+
+function applyComponentOverrides(scope, input) {
+  const style = styleEnvironment(scope);
+  const override = validateComponentOverrides(input);
+  for (const key of Object.keys(overrideLimits)) style.removeProperty('--iseo-' + key);
+  for (const [key, value] of Object.entries(override)) style.setProperty('--iseo-' + key, value + 'px');
+  return override;
+}
+
+return { onColor, validate, migrateGallery, applyTheme, validateComponentOverrides, applyComponentOverrides };
+})();
+
+return {onColor,validate,migrateGallery,applyTheme,validateComponentOverrides,applyComponentOverrides};})();
+const coreTabs=(()=>{
+const { mountTabs } = (() => {
+const tabListOwners = new WeakSet();
+function mountTabs(root) {
+  if (!root?.matches?.('[data-iseo-tabs]') || tabListOwners.has(root)) throw new Error('Expected an unmounted Iseo tabs root');
+  const list = root.querySelector('[role="tablist"]');
+  const tabs = list ? [...list.querySelectorAll('[role="tab"]')].filter(tab => tab.closest('[role="tablist"]') === list) : [];
+  if (!list || !tabs.length) throw new Error('Expected a tablist');
+  const panels = new Map();
+  for (const tab of tabs) {
+    const id = tab.getAttribute('aria-controls');
+    const panel = id ? root.ownerDocument.getElementById(id) : null;
+    if (!id || !panel || panel.getAttribute('role') !== 'tabpanel' || panel.getAttribute('aria-labelledby') !== tab.id) throw new Error('Invalid tab relationship');
+    panels.set(tab, panel);
+  }
+  let disposed = false;
+  const selected = () => tabs.find(tab => tab.getAttribute('aria-selected') === 'true' && !tab.disabled) || tabs[0];
+  function select(id) {
+    if (disposed) return false;
+    const target = tabs.find(tab => tab.id === id);
+    if (!target || target.disabled) return false;
+    for (const tab of tabs) {
+      const active = tab === target;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+      panels.get(tab).hidden = !active;
+    }
+    return true;
+  }
+  function onClick(event) {
+    const tab = event.target.closest?.('[role="tab"]');
+    if (tab && tabs.includes(tab) && select(tab.id)) tab.focus();
+  }
+  function onKey(event) {
+    const tab = event.target.closest?.('[role="tab"]');
+    if (!tab || !tabs.includes(tab)) return;
+    const vertical = list.getAttribute('aria-orientation') === 'vertical';
+    const rtl = root.dir === 'rtl' || root.closest('[dir="rtl"]');
+    const enabled = tabs.filter(item => !item.disabled);
+    const index = enabled.indexOf(tab);
+    if (index < 0) return;
+    let next = index;
+    if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = enabled.length - 1;
+    else if ((vertical && event.key === 'ArrowDown') || (!vertical && ((event.key === 'ArrowRight' && !rtl) || (event.key === 'ArrowLeft' && rtl)))) next = (index + 1) % enabled.length;
+    else if ((vertical && event.key === 'ArrowUp') || (!vertical && ((event.key === 'ArrowLeft' && !rtl) || (event.key === 'ArrowRight' && rtl)))) next = (index - 1 + enabled.length) % enabled.length;
+    else return;
+    event.preventDefault();
+    for (const item of tabs) item.tabIndex = item === enabled[next] ? 0 : -1;
+    enabled[next].focus();
+  }
+  tabs.forEach(tab => tab.addEventListener('click', onClick));
+  list.addEventListener('keydown', onKey);
+  tabListOwners.add(root);
+  select(selected().id);
+  return {
+    select,
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      tabs.forEach(tab => tab.removeEventListener('click', onClick));
+      list.removeEventListener('keydown', onKey);
+      tabListOwners.delete(root);
+    },
+  };
+}
+
+return { mountTabs };
+})();
+
+return {mountTabs};})();
+const nav=(()=>{
+// Experimental Iseo navigation primitives. Host owns routes and content.
+const disclosures=new WeakSet(),indicators=new WeakSet();
+function mountDisclosure(button,panel){
+ if(!button||!panel||button.ownerDocument!==panel.ownerDocument||!panel.id||button.getAttribute('aria-controls')!==panel.id||disclosures.has(button))throw new TypeError('Invalid or mounted disclosure');
+ const doc=button.ownerDocument,life=new doc.defaultView.AbortController();let active=false,disposed=false,openLife=null;
+ disclosures.add(button);
+ function set(open,restore=false){if(disposed)return false;open=!!open;if(active===open)return active;active=open;button.setAttribute('aria-expanded',String(open));panel.hidden=!open;openLife?.abort();openLife=null;
+ if(open){openLife=new doc.defaultView.AbortController();const signal=openLife.signal;
+ doc.addEventListener('pointerdown',e=>{if(!button.contains(e.target)&&!panel.contains(e.target))set(false,panel.contains(doc.activeElement))},{signal});
+ doc.addEventListener('keydown',e=>{if(!e.defaultPrevented&&!e.isComposing&&e.key==='Escape'&&(button.contains(doc.activeElement)||panel.contains(doc.activeElement))){e.preventDefault();set(false,true)}},{signal});}
+ if(restore&&button.isConnected)button.focus({preventScroll:true});return active;}
+ button.setAttribute('aria-expanded','false');panel.hidden=true;
+ button.addEventListener('click',()=>set(!active),{signal:life.signal});
+ panel.addEventListener('click',e=>{if(!e.defaultPrevented&&e.target.closest?.('a[href]'))set(false,true)},{signal:life.signal});
+ return {get open(){return active},set,dispose(){if(disposed)return;set(false,panel.contains(doc.activeElement));disposed=true;life.abort();disclosures.delete(button)}};
+}
+function createNavigationState(ids,initial){
+ if(!Array.isArray(ids)||!ids.length||ids.some(x=>typeof x!=='string'||!x)||new Set(ids).size!==ids.length||!ids.includes(initial))throw new TypeError('Invalid route IDs');
+ const allowed=new Set(ids),listeners=new Set();let current=initial,disposed=false,notifying=false;
+ return {get current(){return current},select(id){if(disposed||notifying||!allowed.has(id))return false;if(id===current)return true;current=id;notifying=true;try{for(const cb of [...listeners])if(listeners.has(cb))cb(id)}finally{notifying=false}return true},subscribe(cb){if(disposed||typeof cb!=='function')throw new TypeError('Invalid subscription');listeners.add(cb);return ()=>listeners.delete(cb)},dispose(){disposed=true;listeners.clear()}};
+}
+// The host positions list relative and styles the generated aria-hidden marker.
+function mountSelectionIndicator(list,{duration=220,variant='pill'}={}){
+ if(!list?.ownerDocument||indicators.has(list)||!Number.isFinite(duration)||duration<0||duration>800||!['pill','underline','segment'].includes(variant))throw new TypeError('Invalid indicator');
+ const doc=list.ownerDocument,w=doc.defaultView,life=new w.AbortController(),media=w.matchMedia('(prefers-reduced-motion: reduce)');
+ const mark=doc.createElement('span');mark.className='iseo-pattern-marker';mark.hidden=true;mark.setAttribute('aria-hidden','true');Object.assign(mark.style,{position:'absolute',pointerEvents:'none',transformOrigin:'0 0'});list.prepend(mark);indicators.add(list);
+ let animation=null,disposed=false,frame=0;
+ function refresh(animate=false){if(disposed)return;const t=list.querySelector('[role=tab][aria-selected=true]');const prev=mark.hidden?null:mark.getBoundingClientRect();animation?.cancel();animation=null;if(!t||!list.getClientRects().length||!t.getClientRects().length){mark.hidden=true;return;}
+ mark.hidden=false;const a=list.getBoundingClientRect(),b=t.getBoundingClientRect(),h=variant==='underline'?3:b.height,y=b.top-a.top-list.clientTop+list.scrollTop+b.height-h,x=b.left-a.left-list.clientLeft+list.scrollLeft;
+ Object.assign(mark.style,{left:x+'px',top:y+'px',width:b.width+'px',height:h+'px'});mark.dataset.variant=variant;
+ if(animate&&prev&&duration&&!media.matches&&b.width&&h&&typeof mark.animate==='function'){const next=mark.getBoundingClientRect();try{animation=mark.animate([{transform:`translate(${prev.left-next.left}px,${prev.top-next.top}px) scale(${prev.width/next.width},${prev.height/next.height})`},{transform:'none'}],{duration,easing:'cubic-bezier(.2,.7,.2,1)'})}catch{animation=null}}
+ }
+ function schedule(){if(!frame)frame=w.requestAnimationFrame(()=>{frame=0;refresh()})}
+ const ro=typeof w.ResizeObserver==='function'?new w.ResizeObserver(schedule):null;function observe(){ro?.disconnect();ro?.observe(list);list.querySelectorAll('[role=tab]').forEach(t=>ro?.observe(t))}observe();
+ const mutation=new w.MutationObserver(records=>{if(records.some(r=>r.type==='childList'))observe();refresh(true)});mutation.observe(list,{subtree:true,childList:true,attributes:true,attributeFilter:['aria-selected']});w.addEventListener('resize',schedule,{signal:life.signal});media.addEventListener?.('change',schedule);refresh();
+ return {refresh(){refresh()},configure(options){if(disposed)return;const d=options.duration??duration,v=options.variant??variant;if(!Number.isFinite(d)||d<0||d>800||!['pill','underline','segment'].includes(v))throw new RangeError('Invalid indicator configuration');duration=d;variant=v;refresh()},dispose(){if(disposed)return;disposed=true;life.abort();mutation.disconnect();ro?.disconnect();media.removeEventListener?.('change',schedule);if(frame)w.cancelAnimationFrame(frame);animation?.cancel();mark.remove();indicators.delete(list)}};
+}
+// Bind native destination buttons to an existing route state; host owns actual routing.
+const adaptiveRoots=new WeakSet();
+function mountAdaptiveNavigation({root,desktop,mobile,toggle,state,breakpoint=640}){
+ const doc=root?.ownerDocument,w=doc?.defaultView;if(!w||adaptiveRoots.has(root)||!root.contains(desktop)||!root.contains(mobile)||desktop===mobile||!desktop.contains(toggle)||!Number.isFinite(breakpoint)||breakpoint<240||breakpoint>1600||!state||typeof state.subscribe!=='function'||typeof state.select!=='function')throw new TypeError('Invalid adaptive navigation');
+ const life=new w.AbortController(),media=w.matchMedia(`(max-width: ${breakpoint}px)`),on=(el,t,f)=>el.addEventListener(t,f,{signal:life.signal});let compact=false,disposed=false;
+ const buttons=container=>[...container.querySelectorAll('button[data-route]')];function sync(id){for(const b of [...buttons(desktop),...buttons(mobile)])if(b.dataset.route===id)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')}
+ function layout(){const small=media.matches,leaving=small?desktop:mobile,entering=small?mobile:desktop,focus=leaving.contains(doc.activeElement);desktop.hidden=small;mobile.hidden=!small;root.dataset.navigationLayout=small?'mobile':'desktop';if(focus)(buttons(entering).find(b=>b.dataset.route===state.current)||buttons(entering)[0])?.focus({preventScroll:true})}
+ function setCompact(value){if(disposed)return false;compact=!!value;root.dataset.navigationCompact=String(compact);toggle.setAttribute('aria-expanded',String(!compact));return true}
+ on(toggle,'click',()=>setCompact(!compact));for(const area of [desktop,mobile])on(area,'click',e=>{const b=e.target.closest('button[data-route]');if(b&&area.contains(b)&&!b.disabled)state.select(b.dataset.route)});on(media,'change',layout);const unsubscribe=state.subscribe(sync);adaptiveRoots.add(root);sync(state.current);setCompact(false);layout();return {get compact(){return compact},setCompact,dispose(){if(disposed)return;disposed=true;life.abort();unsubscribe();adaptiveRoots.delete(root)}};
+}
+
+return {mountDisclosure,createNavigationState,mountSelectionIndicator,mountAdaptiveNavigation};})();
+const motion=(()=>{/* Generated RC1 private adapter; exact package provenance in integration.json. */
+const defs={"src/motion.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.mountTooltipPlacement = exports.mountRangeProgressGroup = exports.mountRangeProgress = exports.mountLineMorph = exports.mountNumberFlow = void 0;
+var number_flow_mjs_1 = require("./number-flow.mjs");
+Object.defineProperty(exports, "mountNumberFlow", { enumerable: true, get: function () { return number_flow_mjs_1.mountNumberFlow; } });
+var motion_rest_mjs_1 = require("./motion-rest.mjs");
+Object.defineProperty(exports, "mountLineMorph", { enumerable: true, get: function () { return motion_rest_mjs_1.mountLineMorph; } });
+Object.defineProperty(exports, "mountRangeProgress", { enumerable: true, get: function () { return motion_rest_mjs_1.mountRangeProgress; } });
+Object.defineProperty(exports, "mountRangeProgressGroup", { enumerable: true, get: function () { return motion_rest_mjs_1.mountRangeProgressGroup; } });
+Object.defineProperty(exports, "mountTooltipPlacement", { enumerable: true, get: function () { return motion_rest_mjs_1.mountTooltipPlacement; } });
+
+},
+"src/number-flow.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.mountNumberFlow = mountNumberFlow;
+// Private candidate: formatting and DOM/WAAPI contract; reviewed legacy.
+const owners = new WeakSet();
+const validDuration = x => Number.isFinite(x) && x >= 0 && x <= 800;
+function mountNumberFlow(root, { initial = 0, locale, format = {}, duration = 180 } = {}) {
+    if (!root?.ownerDocument || owners.has(root) || !Number.isFinite(initial) || !validDuration(duration))
+        throw new TypeError('Invalid NumberFlow');
+    const doc = root.ownerDocument, view = doc.defaultView, fmt = new Intl.NumberFormat(locale, format), media = view.matchMedia('(prefers-reduced-motion: reduce)');
+    let current = initial, displayed = '', disposed = false, effects = new Set();
+    function stop() { const prior = effects; effects = new Set(); for (const animation of prior)
+        animation.cancel(); }
+    function render(next) {
+        const label = fmt.format(next), old = Array.from(displayed), symbols = Array.from(label), direction = next >= current ? 1 : -1;
+        const accessible = doc.createElement('span'), visible = doc.createElement('span');
+        accessible.textContent = label;
+        Object.assign(accessible.style, { position: 'absolute', width: '1px', height: '1px', overflow: 'hidden', clipPath: 'inset(50%)', whiteSpace: 'nowrap' });
+        visible.className = 'iseo-number-visual';
+        visible.setAttribute('aria-hidden', 'true');
+        stop();
+        root.replaceChildren(accessible, visible);
+        current = next;
+        displayed = label;
+        if (view.getComputedStyle(root).direction === 'rtl' || /[\u0590-\u08ff\u200e\u200f\u061c]/u.test(label)) {
+            visible.textContent = label;
+            return;
+        }
+        for (const [i, symbol] of symbols.entries()) {
+            const cell = doc.createElement('span');
+            cell.className = 'iseo-number-slot';
+            cell.textContent = symbol;
+            visible.append(cell);
+            if (duration && !media.matches && symbols.length === old.length && old[i] !== symbol && /\p{Nd}/u.test(symbol) && typeof cell.animate === 'function') {
+                try {
+                    effects.add(cell.animate([{ transform: `translateY(${direction * 65}%)`, opacity: .2 }, { transform: 'none', opacity: 1 }], { duration, easing: 'cubic-bezier(.2,.7,.3,1)' }));
+                }
+                catch { /* static fallback */ }
+            }
+        }
+    }
+    owners.add(root);
+    try {
+        media.addEventListener?.('change', stop);
+        render(initial);
+    }
+    catch (error) {
+        media.removeEventListener?.('change', stop);
+        owners.delete(root);
+        stop();
+        throw error;
+    }
+    return { get value() { return current; }, set(next) { if (disposed)
+            return false; if (!Number.isFinite(next))
+            throw new TypeError('Finite number required'); if (next !== current)
+            render(next); return true; }, setDuration(ms) { if (!validDuration(ms))
+            throw new RangeError('Duration'); duration = ms; stop(); }, dispose() { if (disposed)
+            return; disposed = true; try {
+            stop();
+        }
+        finally {
+            media.removeEventListener?.('change', stop);
+            root.replaceChildren(doc.createTextNode(displayed));
+            owners.delete(root);
+        } } };
+}
+
+},
+"src/motion-rest.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.mountLineMorph = mountLineMorph;
+exports.mountRangeProgress = mountRangeProgress;
+exports.mountRangeProgressGroup = mountRangeProgressGroup;
+exports.mountTooltipPlacement = mountTooltipPlacement;
+// Private, source-aware candidate; see evidence/provenance.json. Not clean-room.
+const lineOwners = new WeakSet(), tipOwners = new WeakSet();
+const coordinateNames = ['x1', 'y1', 'x2', 'y2'];
+const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
+const durationValid = n => Number.isFinite(n) && n >= 0 && n <= 800;
+const snapshotStyles = (el, keys) => keys.map(key => ({ key, value: el.style.getPropertyValue(key), priority: el.style.getPropertyPriority(key) }));
+const restoreStyles = (el, items) => { for (const { key, value, priority } of items)
+    value ? el.style.setProperty(key, value, priority) : el.style.removeProperty(key); };
+const restoreAttr = (el, key, value) => value === null ? el.removeAttribute(key) : el.setAttribute(key, value);
+function mountLineMorph(svg, { from, to, duration = 220 } = {}) {
+    const lines = Array.from(svg?.querySelectorAll?.('line') ?? []);
+    const valid = geometry => Array.isArray(geometry) && geometry.length === lines.length && geometry.every(row => Array.isArray(row) && row.length === 4 && row.every(Number.isFinite));
+    if (!lines.length || lineOwners.has(svg) || !valid(from) || !valid(to) || !durationValid(duration))
+        throw new TypeError('Invalid line morph');
+    const points = [from, to].map(g => g.map(row => Array.from(row))), w = svg.ownerDocument.defaultView, media = w.matchMedia('(prefers-reduced-motion: reduce)');
+    const prior = lines.map(line => coordinateNames.map(key => line.getAttribute(key)));
+    let chosen = 0, pending = null, generation = 0, closed = false;
+    const draw = geometry => geometry.forEach((row, i) => row.forEach((n, j) => lines[i].setAttribute(coordinateNames[j], String(n))));
+    const stop = () => { generation++; if (pending !== null)
+        w.cancelAnimationFrame(pending); pending = null; };
+    const finish = () => { if (closed)
+        return; stop(); draw(points[chosen]); };
+    lineOwners.add(svg);
+    try {
+        media.addEventListener?.('change', finish);
+        draw(points[0]);
+    }
+    catch (error) {
+        stop();
+        media.removeEventListener?.('change', finish);
+        lineOwners.delete(svg);
+        prior.forEach((r, i) => r.forEach((v, j) => restoreAttr(lines[i], coordinateNames[j], v)));
+        throw error;
+    }
+    return {
+        set(next) {
+            if (closed)
+                return false;
+            chosen = next ? 1 : 0;
+            stop();
+            const goal = points[chosen];
+            if (!duration || media.matches) {
+                draw(goal);
+                return true;
+            }
+            const start = lines.map(line => coordinateNames.map(key => Number(line.getAttribute(key)))), began = w.performance.now(), serial = generation;
+            const tick = now => {
+                if (closed || serial !== generation)
+                    return;
+                pending = null;
+                const f = clamp((now - began) / duration, 0, 1), eased = 1 - (1 - f) ** 3;
+                draw(start.map((row, i) => row.map((n, j) => n + (goal[i][j] - n) * eased)));
+                if (f < 1)
+                    pending = w.requestAnimationFrame(tick);
+            };
+            pending = w.requestAnimationFrame(tick);
+            return true;
+        },
+        setDuration(ms) { if (!durationValid(ms))
+            throw new RangeError('Duration'); duration = ms; finish(); },
+        dispose() { if (closed)
+            return; finish(); closed = true; media.removeEventListener?.('change', finish); lineOwners.delete(svg); }
+    };
+}
+const rangeMarker = 'data-iseo-range-progress', rangeQuery = 'input[type=range]';
+const rangeKeys = ['--iseo-range-progress', '--iseo-range-fraction'];
+function mountRangeProgress(input, { trackProgrammatic = false } = {}) {
+    const w = input?.ownerDocument?.defaultView;
+    if (!w || !input.matches(rangeQuery) || input.hasAttribute(rangeMarker))
+        throw new TypeError('Invalid or mounted range');
+    const saved = snapshotStyles(input, rangeKeys), life = new w.AbortController(), patches = new Map();
+    let stopped = false, frame = null, observer;
+    function refresh() {
+        if (stopped)
+            return;
+        const a = input.min === '' ? 0 : Number(input.min), b = input.max === '' ? 100 : Number(input.max), v = input.valueAsNumber;
+        const fraction = [a, b, v].every(Number.isFinite) && b > a ? clamp((v - a) / (b - a), 0, 1) : 0;
+        input.style.setProperty(rangeKeys[0], `${fraction * 100}%`);
+        input.style.setProperty(rangeKeys[1], String(fraction));
+    }
+    function resetSoon(event) { if (event.target !== input.form || frame !== null)
+        return; frame = w.requestAnimationFrame(() => { frame = null; refresh(); }); }
+    function patch(key) {
+        if (Object.hasOwn(input, key))
+            return;
+        const native = Object.getOwnPropertyDescriptor(w.HTMLInputElement.prototype, key);
+        if (!native)
+            return;
+        let desc;
+        if (native.set)
+            desc = { configurable: true, enumerable: native.enumerable, get() { return native.get.call(this); }, set(value) { native.set.call(this, value); if (this === input)
+                    refresh(); } };
+        else if (typeof native.value === 'function')
+            desc = { configurable: true, enumerable: native.enumerable, writable: true, value: function (...args) { const result = native.value.apply(this, args); if (this === input)
+                    refresh(); return result; } };
+        if (desc)
+            try {
+                Object.defineProperty(input, key, desc);
+                patches.set(key, desc);
+            }
+            catch { /* host owns inaccessible descriptor */ }
+    }
+    function dispose() {
+        if (stopped)
+            return;
+        stopped = true;
+        observer?.disconnect();
+        life.abort();
+        if (frame !== null)
+            w.cancelAnimationFrame(frame);
+        for (const [key, old] of patches) {
+            const now = Object.getOwnPropertyDescriptor(input, key);
+            if (now?.configurable && (old.set ? now.set === old.set && now.get === old.get : now.value === old.value))
+                delete input[key];
+        }
+        input.removeAttribute(rangeMarker);
+        restoreStyles(input, saved);
+    }
+    try {
+        if (trackProgrammatic)
+            for (const key of ['value', 'valueAsNumber', 'stepUp', 'stepDown'])
+                patch(key);
+        observer = new w.MutationObserver(refresh);
+        observer.observe(input, { attributes: true, attributeFilter: ['min', 'max', 'step', 'value'] });
+        for (const name of ['input', 'change'])
+            input.addEventListener(name, refresh, { signal: life.signal });
+        input.ownerDocument.addEventListener('reset', resetSoon, { capture: true, signal: life.signal });
+        input.setAttribute(rangeMarker, '');
+        refresh();
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { refresh, dispose };
+}
+function mountRangeProgressGroup(root, { selector = rangeQuery, trackProgrammatic = false } = {}) {
+    const w = root?.ownerDocument?.defaultView;
+    if (!w || typeof root.querySelectorAll !== 'function')
+        throw new TypeError('Invalid range root');
+    root.querySelectorAll(selector);
+    const entries = new Map();
+    let closed = false, observer;
+    const qualifies = e => e.matches?.(selector) && e.matches(rangeQuery);
+    function reconcile() {
+        if (closed)
+            return;
+        for (const [el, handle] of entries)
+            if ((el !== root && !root.contains(el)) || !qualifies(el)) {
+                handle.dispose();
+                entries.delete(el);
+            }
+        if (root.nodeType !== 1)
+            return;
+        for (const el of [root, ...root.querySelectorAll(rangeQuery)])
+            if (qualifies(el) && !entries.has(el) && !el.hasAttribute(rangeMarker))
+                entries.set(el, mountRangeProgress(el, { trackProgrammatic }));
+    }
+    function dispose() { if (closed)
+        return; closed = true; observer?.disconnect(); for (const handle of entries.values())
+        handle.dispose(); entries.clear(); }
+    try {
+        reconcile();
+        observer = new w.MutationObserver(reconcile);
+        observer.observe(root, { childList: true, subtree: true, attributes: true, attributeFilter: ['type', 'class', 'data-iseo-boundaries'] });
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { refresh() { if (closed)
+            return; reconcile(); for (const handle of entries.values())
+            handle.refresh(); }, dispose };
+}
+const clipping = new Set(['hidden', 'clip', 'auto', 'scroll', 'overlay']);
+function dimensions(el, view) { const css = view.getComputedStyle(el); return ['width', 'height'].map((axis, i) => { const n = parseFloat(css[axis]); if (!Number.isFinite(n))
+    return i ? el.offsetHeight : el.offsetWidth; if (css.boxSizing === 'border-box')
+    return n; const edges = i ? ['Top', 'Bottom'] : ['Left', 'Right']; return n + edges.reduce((sum, edge) => sum + (parseFloat(css['padding' + edge]) || 0) + (parseFloat(css['border' + edge + 'Width']) || 0), 0); }); }
+function scales(el, rect, w) { const [width, height] = dimensions(el, w); return [rect.width / width || 1, rect.height / height || 1]; }
+function bounds(parent, doc, w) {
+    const v = w.visualViewport;
+    const left = v?.offsetLeft ?? 0, top = v?.offsetTop ?? 0, pad = 8;
+    const result = [left + pad, top + pad, left + (v?.width ?? w.innerWidth) - pad, top + (v?.height ?? w.innerHeight) - pad];
+    for (let node = parent; node && node !== doc.documentElement && node !== doc.body; node = node.parentElement) {
+        const c = w.getComputedStyle(node);
+        if (!clipping.has(c.overflowX) && !clipping.has(c.overflowY))
+            continue;
+        const r = node.getBoundingClientRect(), [sx, sy] = scales(node, r, w), x = r.left + node.clientLeft * sx, y = r.top + node.clientTop * sy;
+        if (clipping.has(c.overflowX)) {
+            result[0] = Math.max(result[0], x + pad);
+            result[2] = Math.min(result[2], x + node.clientWidth * sx - pad);
+        }
+        if (clipping.has(c.overflowY)) {
+            result[1] = Math.max(result[1], y + pad);
+            result[3] = Math.min(result[3], y + node.clientHeight * sy - pad);
+        }
+    }
+    return result;
+}
+function mountTooltipPlacement(tip) {
+    const doc = tip?.ownerDocument, w = doc?.defaultView;
+    if (!w || tip.getAttribute('role') !== 'tooltip' || tipOwners.has(tip))
+        throw new TypeError('Invalid tooltip');
+    const anchor = tip.parentElement;
+    if (!anchor)
+        throw new TypeError('Tooltip needs an anchor');
+    const life = new w.AbortController(), saved = snapshotStyles(tip, ['left', 'top', 'right', 'bottom']), side = tip.getAttribute('data-iseo-tip-side');
+    let closed = false, frame = null, mutation, resize;
+    function place() {
+        if (frame !== null)
+            w.cancelAnimationFrame(frame);
+        frame = null;
+        if (closed || tip.hidden || !tip.isConnected)
+            return;
+        const parent = tip.offsetParent;
+        if (!parent)
+            return;
+        const a = anchor.getBoundingClientRect(), p = parent.getBoundingClientRect(), [sx, sy] = scales(parent, p, w), [rawWidth, rawHeight] = dimensions(tip, w), width = rawWidth * sx, height = rawHeight * sy, [left, top, right, bottom] = bounds(parent, doc, w);
+        if (right <= left || bottom <= top)
+            return;
+        const rtl = w.getComputedStyle(anchor).direction === 'rtl', above = a.bottom + height > bottom && a.top - top > bottom - a.bottom;
+        const x = clamp(rtl ? a.right - width : a.left, left, right - width), y = clamp(above ? a.top - height : a.bottom, top, bottom - height);
+        Object.assign(tip.style, { left: `${(x - p.left) / sx - parent.clientLeft + parent.scrollLeft}px`, top: `${(y - p.top) / sy - parent.clientTop + parent.scrollTop}px`, right: 'auto', bottom: 'auto' });
+        tip.dataset.iseoTipSide = above ? 'top' : 'bottom';
+    }
+    function schedule() { if (!closed && !tip.hidden && frame === null)
+        frame = w.requestAnimationFrame(() => { frame = null; place(); }); }
+    function dispose() { if (closed)
+        return; closed = true; mutation?.disconnect(); resize?.disconnect(); life.abort(); if (frame !== null)
+        w.cancelAnimationFrame(frame); restoreStyles(tip, saved); restoreAttr(tip, 'data-iseo-tip-side', side); tipOwners.delete(tip); }
+    tipOwners.add(tip);
+    try {
+        mutation = new w.MutationObserver(() => { if (!tip.hidden)
+            place(); });
+        mutation.observe(tip, { attributes: true, attributeFilter: ['hidden'] });
+        w.addEventListener('resize', schedule, { signal: life.signal });
+        doc.addEventListener('scroll', schedule, { capture: true, passive: true, signal: life.signal });
+        w.visualViewport?.addEventListener('resize', schedule, { signal: life.signal });
+        w.visualViewport?.addEventListener('scroll', schedule, { signal: life.signal });
+        if (typeof w.ResizeObserver === 'function') {
+            resize = new w.ResizeObserver(schedule);
+            resize.observe(tip);
+            for (let el = anchor; el && el !== doc.documentElement && el !== doc.body; el = el.parentElement)
+                resize.observe(el);
+        }
+        place();
+    }
+    catch (error) {
+        dispose();
+        throw error;
+    }
+    return { refresh: place, dispose };
+}
+
+}}, maps={"src/motion.mjs":{"./number-flow.mjs":"src/number-flow.mjs","./motion-rest.mjs":"src/motion-rest.mjs"},"src/number-flow.mjs":{},"src/motion-rest.mjs":{}}, externals={}, cache=Object.create(null);
+function load(id){if(Object.hasOwn(cache,id))return cache[id].exports;const module={exports:{}};cache[id]=module;defs[id](module,module.exports,spec=>Object.hasOwn(externals,spec)?externals[spec]:load(maps[id][spec]));return module.exports;}
+const api=load("src/motion.mjs");const keys=["mountNumberFlow","mountLineMorph"];if(!keys.every(k=>Object.hasOwn(api,k)))throw Error('RC1 API mismatch');return Object.fromEntries(keys.map(k=>[k,api[k]]));
+})();
+const series=(()=>{
+const { createSeries, mountSeriesChart } = (() => {
+const { appendValues, chinese, element, nativeTable } = (() => {
+function element(doc, tag, text, attributes = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function nativeTable(doc, caption, headings) {
+  const table = element(doc, 'table', undefined, { class: 'iseo-data-table' });
+  const header = table.createTHead().insertRow();
+  table.createCaption().textContent = caption;
+  for (const text of headings) header.append(element(doc, 'th', text, { scope: 'col' }));
+  return table;
+}
+
+function appendValues(doc, body, records, rowHeading = false) {
+  const content = doc.createDocumentFragment();
+  for (const values of records) {
+    const row = element(doc, 'tr');
+    values.forEach((text, index) => {
+      row.append(rowHeading && index === 0 ? element(doc, 'th', text, { scope: 'row' }) : element(doc, 'td', text));
+    });
+    content.append(row);
+  }
+  body.replaceChildren(content);
+}
+
+function chinese(locale = 'en-US') {
+  return new Intl.NumberFormat(locale).resolvedOptions().locale.toLowerCase().split('-')[0] === 'zh';
+}
+
+return { element, nativeTable, appendValues, chinese };
+})();
+
+const chartOwners = new WeakSet();
+const svgNamespace = 'http://www.w3.org/2000/svg';
+const bounds = { left: 58, width: 278, upper: 12, lower: 154 };
+const svgNode = (doc, tag, attributes, text) => {
+  const node = doc.createElementNS(svgNamespace, tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+};
+
+function createSeries(data) {
+  if (!data || typeof data.label !== 'string' || !data.label.trim() ||
+      (data.unit !== undefined && typeof data.unit !== 'string') ||
+      !Array.isArray(data.points) || data.points.length < 1 || data.points.length > 100) {
+    throw new RangeError('Invalid series');
+  }
+  let min = 0;
+  let max = 0;
+  const points = Array.from(data.points, point => {
+    if (typeof point?.label !== 'string' || !point.label.trim() || !Number.isFinite(point.value) ||
+        Math.abs(point.value) > 1e12) throw new RangeError('Invalid point');
+    min = Math.min(min, point.value);
+    max = Math.max(max, point.value);
+    return Object.freeze({ label: point.label, value: point.value });
+  });
+  return Object.freeze({ label: data.label, unit: data.unit ?? '', points: Object.freeze(points), min, max: min === 0 && max === 0 ? 1 : max });
+}
+
+function graphics(doc, model, kind, format) {
+  const graphic = svgNode(doc, 'svg', { viewBox: '0 0 360 180', 'aria-hidden': true, focusable: false });
+  const { min, max, points } = model;
+  const step = bounds.width / points.length;
+  const x = index => bounds.left + (index + 0.5) * bounds.width / points.length;
+  const y = value => bounds.lower - (value - min) * (bounds.lower - bounds.upper) / (max - min);
+  const label = (text, px, py, anchor) => svgNode(doc, 'text',
+    { x: px, y: py, 'text-anchor': anchor, class: 'iseo-series-label' }, text);
+  const ticks = min < 0 && max > 0 ? [min, 0, max] : [min, max];
+  for (const tick of ticks) {
+    const py = y(tick);
+    graphic.append(svgNode(doc, 'line',
+      { x1: bounds.left, x2: bounds.left + bounds.width, y1: py, y2: py, class: 'iseo-series-axis' }),
+    label(format.format(tick), 53, py + 3, 'end'));
+  }
+
+  if (kind === 'line') {
+    const positions = points.map((point, index) => [x(index), y(point.value)]);
+    graphic.append(svgNode(doc, 'polyline', {
+      points: positions.map(pair => pair.join(',')).join(' '), class: 'iseo-series-line',
+    }));
+    for (const [cx, cy] of positions) graphic.append(svgNode(doc, 'circle', { cx, cy, r: 3, class: 'iseo-series-point' }));
+  } else {
+    const width = Math.min(32, step * 0.68);
+    const baseline = y(0);
+    points.forEach((point, index) => {
+      const end = y(point.value);
+      graphic.append(svgNode(doc, 'rect', {
+        x: x(index) - width / 2, y: Math.min(baseline, end), width, height: Math.abs(baseline - end),
+        rx: 1, class: 'iseo-series-bar',
+      }));
+    });
+  }
+
+  const last = points.length - 1;
+  const indexes = [...new Set([0, Math.floor(last / 2), last])];
+  for (const index of indexes) {
+    const name = points[index].label;
+    graphic.append(label(name.length > 7 ? name.slice(0, 6) + '…' : name, x(index), 171, 'middle'));
+  }
+  return graphic;
+}
+
+function kindValue(value) {
+  if (!['bar', 'line'].includes(value)) throw new TypeError('Invalid chart kind');
+  return value;
+}
+
+function mountSeriesChart(output, data, { kind: initialKind = 'line', locale = 'en-US' } = {}) {
+  const doc = output?.ownerDocument;
+  if (!doc || chartOwners.has(output)) throw new TypeError('Invalid chart host');
+  let model = createSeries(data);
+  let kind = kindValue(initialKind);
+  const zh = chinese(locale);
+  const format = new Intl.NumberFormat(locale, { maximumFractionDigits: 6 });
+  const figure = element(doc, 'figure', undefined, { class: 'iseo-series' });
+  const caption = element(doc, 'figcaption');
+  const details = element(doc, 'details');
+  details.append(element(doc, 'summary', zh ? '查看数据表' : 'View data table'));
+  let chart;
+  let dataTable;
+  let disposed = false;
+  figure.append(caption, details);
+
+  function draw() {
+    const { label, min, max, points, unit } = model;
+    const start = points[0].label;
+    const end = points.at(-1).label;
+    const unitText = unit ? (zh ? '（' + unit + '）' : ' (' + unit + ')') : '';
+    caption.textContent = zh
+      ? label + unitText + '：纵轴范围 ' + format.format(min) + ' 至 ' + format.format(max) + '；' + start + '至' + end + '，各类别等距排列。'
+      : label + unitText + ' — scale ' + format.format(min) + ' to ' + format.format(max) + '; ' + start + ' to ' + end + '. Equal category spacing.';
+    const next = graphics(doc, model, kind, format);
+    if (chart) chart.replaceWith(next);
+    else figure.insertBefore(next, details);
+    chart = next;
+    const table = nativeTable(doc, label, [zh ? '类别' : 'Category', (zh ? '数值' : 'Value') + unitText]);
+    appendValues(doc, table.createTBody(), points.map(point => [point.label, format.format(point.value)]), true);
+    if (dataTable) dataTable.replaceWith(table);
+    else details.append(table);
+    dataTable = table;
+  }
+
+  const active = () => { if (disposed) throw new Error('Series disposed'); };
+  draw();
+  output.replaceChildren(figure);
+  chartOwners.add(output);
+  return {
+    get kind() { return kind; },
+    setKind(next) { active(); kind = kindValue(next); draw(); },
+    update(next) { active(); model = createSeries(next); draw(); },
+    dispose() { if (!disposed) { disposed = true; figure.remove(); chartOwners.delete(output); } },
+  };
+}
+
+return { createSeries, mountSeriesChart };
+})();
+
+return {createSeries,mountSeriesChart};})();
+const layout=(()=>{
+const { validateLayout, mountLayout } = (() => {
+const liveTargets = new WeakSet();
+const fieldNames = {
+  text: ['text'],
+  metric: ['source', 'label', 'suffix'],
+  range: ['id', 'label', 'min', 'max', 'step', 'value'],
+  select: ['id', 'label', 'options', 'value'],
+  toggle: ['id', 'label', 'value'],
+  action: ['id', 'label'],
+};
+let sequence = 0;
+
+function record(value, keys) {
+  if (!value || typeof value !== 'object' || ![null, Object.prototype].includes(Object.getPrototypeOf(value))) {
+    throw new TypeError('Expected plain object');
+  }
+  const result = Object.create(null);
+  for (const key of Reflect.ownKeys(value)) {
+    const descriptor = Object.getOwnPropertyDescriptor(value, key);
+    if (!keys.includes(key) || !descriptor.enumerable || !Object.hasOwn(descriptor, 'value')) {
+      throw new TypeError('Unknown or unsafe field: ' + String(key));
+    }
+    result[key] = descriptor.value;
+  }
+  return result;
+}
+
+function dense(value, limit) {
+  if (!Array.isArray(value) || value.length < 1 || value.length > limit) throw new TypeError('Invalid array length');
+  if (Object.getPrototypeOf(value) !== Array.prototype || Reflect.ownKeys(value).length !== value.length + 1) {
+    throw new TypeError('Invalid array');
+  }
+  return Array.from({ length: value.length }, (_, index) => {
+    const descriptor = Object.getOwnPropertyDescriptor(value, index);
+    if (!descriptor?.enumerable || !Object.hasOwn(descriptor, 'value')) throw new TypeError('Invalid array');
+    return descriptor.value;
+  });
+}
+
+function text(value, limit = 240, empty = false) {
+  if (typeof value !== 'string' || value.length > limit || (!empty && !value.trim())) throw new TypeError('Invalid text');
+  return value;
+}
+
+function identifier(value) {
+  if (typeof value !== 'string' || !/^[a-z][a-z0-9_-]{0,39}$/u.test(value) ||
+      ['prototype', 'constructor'].includes(value)) throw new TypeError('Invalid ID');
+  return value;
+}
+
+function verifyValue(control, value) {
+  if (control.type === 'range') {
+    if (!Number.isInteger(value) || value < control.min || value > control.max ||
+        (value - control.min) % control.step !== 0) throw new TypeError('Value outside range');
+  } else if (control.type === 'select') {
+    if (!control.options.some(item => item.value === value)) throw new TypeError('Unknown option');
+  } else if (typeof value !== 'boolean') throw new TypeError('Invalid control value');
+  return value;
+}
+
+function blockModel(block, ids) {
+  const descriptor = block && Object.getOwnPropertyDescriptor(block, 'type');
+  const type = descriptor && Object.hasOwn(descriptor, 'value') ? descriptor.value : undefined;
+  if (!Object.hasOwn(fieldNames, type)) throw new TypeError('Unknown block type');
+  const input = record(block, ['type', ...fieldNames[type]]);
+  if (type === 'text') return { type, text: text(input.text, 1600) };
+  const label = text(input.label);
+  if (type === 'metric') return { type, label, source: identifier(input.source), suffix: text(input.suffix ?? '', 32, true) };
+  const id = identifier(input.id);
+  if (ids.has(id)) throw new TypeError('Duplicate ID');
+  ids.set(id, type);
+  if (type === 'action') return { type, id, label };
+  let control = { type, id, label };
+  if (type === 'range') {
+    const { min, max, step } = input;
+    if (![min, max, step].every(item => Number.isInteger(item) && Math.abs(item) <= 1000000) ||
+        min >= max || step <= 0 || (max - min) % step !== 0) throw new TypeError('Invalid range');
+    control = { ...control, min, max, step };
+  }
+  if (type === 'select') {
+    const values = new Set();
+    const options = dense(input.options, 30).map(raw => {
+      const item = record(raw, ['value', 'label']);
+      const value = text(item.value, 80);
+      if (values.has(value)) throw new TypeError('Duplicate option');
+      values.add(value);
+      return Object.freeze({ value, label: text(item.label) });
+    });
+    control.options = Object.freeze(options);
+  }
+  control.value = verifyValue(control, input.value);
+  return control;
+}
+
+function validateLayout(input) {
+  const top = record(input, ['schema', 'title', 'sections']);
+  if (top.schema !== 1) throw new TypeError('Unsupported schema');
+  const title = text(top.title);
+  const ids = new Map();
+  let total = 0;
+  const sections = dense(top.sections, 12).map(item => {
+    const section = record(item, ['title', 'blocks']);
+    const heading = text(section.title);
+    const blocks = dense(section.blocks, 30).map(block => Object.freeze(blockModel(block, ids)));
+    total += blocks.length;
+    if (total > 100) throw new TypeError('Too many blocks');
+    return Object.freeze({ title: heading, blocks: Object.freeze(blocks) });
+  });
+  for (const { blocks } of sections) {
+    for (const block of blocks) {
+      if (block.type === 'metric' && (!ids.has(block.source) || ids.get(block.source) === 'action')) {
+        throw new TypeError('Unknown metric source');
+      }
+    }
+  }
+  return Object.freeze({ schema: 1, title, sections: Object.freeze(sections) });
+}
+
+function element(doc, tag, content, attrs = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attrs)) node.setAttribute(name, String(value));
+  if (content !== undefined) node.textContent = content;
+  return node;
+}
+
+function controlId(doc) {
+  let value;
+  do value = 'iseo-composition-control-' + (++sequence);
+  while (doc.getElementById(value));
+  return value;
+}
+
+function mountLayout(output, input, { onChange, onAction } = {}) {
+  const doc = output?.ownerDocument;
+  if (!doc?.defaultView || output.nodeType !== 1 || liveTargets.has(output) ||
+      [onChange, onAction].some(cb => cb !== undefined && typeof cb !== 'function')) throw new TypeError('Invalid mount');
+  const data = validateLayout(input);
+  const life = new doc.defaultView.AbortController();
+  const layers = new Map();
+  const values = new Map();
+  const projections = new Map();
+  const box = element(doc, 'div', undefined, { class: 'iseo-composition' });
+  box.append(element(doc, 'h2', data.title));
+  let disposed = false;
+  let notifying = false;
+
+  function snapshot() { return Object.freeze(Object.fromEntries(values)); }
+  function call(fn, ...args) {
+    if (!fn) return;
+    notifying = true;
+    try { fn(...args, snapshot()); } finally { notifying = false; }
+  }
+
+  function sync(key) {
+    const { control, block } = layers.get(key);
+    const value = values.get(key);
+    if (block.type === 'toggle') control.checked = value;
+    else control.value = String(value);
+    for (const { node, suffix } of projections.get(key) ?? []) {
+      const display = typeof value === 'boolean' ? (value ? 'On' : 'Off') : String(value);
+      node.textContent = suffix ? display + ' ' + suffix : display;
+    }
+  }
+
+  function createField(block) {
+    const id = controlId(doc);
+    const container = element(doc, 'div', undefined, { class: 'iseo-composition-field' });
+    const label = element(doc, 'label', block.label, { for: id });
+    let control;
+    if (block.type === 'range') {
+      const { min, max, step } = block;
+      control = element(doc, 'input', undefined, { id, type: 'range', class: 'iseo-range', min, max, step, 'data-control': block.id });
+    } else if (block.type === 'select') {
+      control = element(doc, 'select', undefined, { id, class: 'iseo-select', 'data-control': block.id });
+      for (const item of block.options) control.append(element(doc, 'option', item.label, { value: item.value }));
+    } else {
+      control = element(doc, 'input', undefined, { id, type: 'checkbox', class: 'iseo-check', 'data-control': block.id });
+    }
+    container.append(label, control);
+    values.set(block.id, block.value);
+    layers.set(block.id, { control, block });
+    control.addEventListener(block.type === 'range' ? 'input' : 'change', () => {
+      const value = block.type === 'toggle' ? control.checked : block.type === 'range' ? control.valueAsNumber : control.value;
+      values.set(block.id, verifyValue(block, value));
+      sync(block.id);
+      call(onChange, block.id, value);
+    }, { signal: life.signal });
+    return container;
+  }
+
+  function createBlock(block) {
+    if (block.type === 'text') return element(doc, 'p', block.text);
+    if (block.type === 'metric') {
+      const parent = element(doc, 'div', undefined, { class: 'iseo-composition-metric' });
+      const node = element(doc, 'strong');
+      if (!projections.has(block.source)) projections.set(block.source, []);
+      projections.get(block.source).push({ node, suffix: block.suffix });
+      parent.append(element(doc, 'span', block.label), node);
+      return parent;
+    }
+    if (block.type === 'action') {
+      const button = element(doc, 'button', block.label, { type: 'button', class: 'iseo-button' });
+      button.disabled = !onAction;
+      button.addEventListener('click', () => call(onAction, block.id), { signal: life.signal });
+      return button;
+    }
+    return createField(block);
+  }
+
+  for (const section of data.sections) {
+    const parent = element(doc, 'section');
+    parent.append(element(doc, 'h3', section.title));
+    for (const block of section.blocks) parent.append(createBlock(block));
+    box.append(parent);
+  }
+  for (const key of values.keys()) sync(key);
+  output.append(box);
+  liveTargets.add(output);
+  return Object.freeze({
+    snapshot,
+    setValue(key, value) {
+      if (disposed || notifying) throw new TypeError('Layout unavailable');
+      const entry = layers.get(key);
+      if (!entry) throw new TypeError('Unknown control');
+      values.set(key, verifyValue(entry.block, value));
+      sync(key);
+    },
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      life.abort();
+      box.remove();
+      liveTargets.delete(output);
+    },
+  });
+}
+
+return { validateLayout, mountLayout };
+})();
+
+return {validateLayout,mountLayout};})();
+const icons=(()=>{/* Generated RC1 private adapter; exact package provenance in integration.json. */
+const defs={"src/icons.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.iconNames = void 0;
+exports.createIcon = createIcon;
+// Alternative adapter: exact Feather v4.29.2 shapes, local Iseo API contract.
+// MIT notice for the shapes: ../third-party/feather-4.29.2/LICENSE.
+const feather_geometry_mjs_1 = require("./feather-geometry.mjs");
+const namespace = 'http://www.w3.org/2000/svg';
+exports.iconNames = Object.freeze(Object.keys(feather_geometry_mjs_1.featherGeometry));
+function createIcon(doc, name, options = {}) {
+    if (typeof doc?.createElementNS !== 'function' || typeof name !== 'string' || !exports.iconNames.includes(name))
+        throw new TypeError('Unknown icon');
+    const { size = 24, strokeWidth = 1.75, label } = options;
+    const between = (v, a, b) => Number.isFinite(v) && a <= v && v <= b;
+    if (!between(size, 12, 96) || !between(strokeWidth, 1, 3) || (label !== undefined && (typeof label !== 'string' || !label.trim() || label.length > 160)))
+        throw new RangeError('Invalid icon options');
+    function node(tag, attributes) {
+        const n = doc.createElementNS(namespace, tag);
+        for (const key of Object.keys(attributes))
+            n.setAttribute(key, String(attributes[key]));
+        return n;
+    }
+    const svg = node('svg', { 'viewBox': '0 0 24 24', 'width': size, 'height': size, 'fill': 'none', 'stroke': 'currentColor', 'stroke-width': strokeWidth, 'stroke-linecap': 'round', 'stroke-linejoin': 'round', 'focusable': 'false' });
+    if (label === undefined)
+        svg.setAttribute('aria-hidden', 'true');
+    else {
+        svg.setAttribute('role', 'img');
+        svg.setAttribute('aria-label', label);
+    }
+    for (const [tag, attrs] of feather_geometry_mjs_1.featherGeometry[name])
+        svg.append(node(tag, attrs));
+    return svg;
+}
+
+},
+"src/feather-geometry.mjs":function(module,exports,require){
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.featherGeometry = void 0;
+// Geometry derived from Feather v4.29.2 (MIT, Cole Bemis). See third-party/feather-4.29.2/LICENSE.
+exports.featherGeometry = {
+    "search": [
+        [
+            "circle",
+            {
+                "cx": "11",
+                "cy": "11",
+                "r": "8"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "21",
+                "y1": "21",
+                "x2": "16.65",
+                "y2": "16.65"
+            }
+        ]
+    ],
+    "menu": [
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "12",
+                "x2": "21",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "6",
+                "x2": "21",
+                "y2": "6"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "18",
+                "x2": "21",
+                "y2": "18"
+            }
+        ]
+    ],
+    "close": [
+        [
+            "line",
+            {
+                "x1": "18",
+                "y1": "6",
+                "x2": "6",
+                "y2": "18"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "6",
+                "y1": "6",
+                "x2": "18",
+                "y2": "18"
+            }
+        ]
+    ],
+    "check": [
+        [
+            "polyline",
+            {
+                "points": "20 6 9 17 4 12"
+            }
+        ]
+    ],
+    "plus": [
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "5",
+                "x2": "12",
+                "y2": "19"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "5",
+                "y1": "12",
+                "x2": "19",
+                "y2": "12"
+            }
+        ]
+    ],
+    "minus": [
+        [
+            "line",
+            {
+                "x1": "5",
+                "y1": "12",
+                "x2": "19",
+                "y2": "12"
+            }
+        ]
+    ],
+    "chevron": [
+        [
+            "polyline",
+            {
+                "points": "6 9 12 15 18 9"
+            }
+        ]
+    ],
+    "arrow": [
+        [
+            "line",
+            {
+                "x1": "5",
+                "y1": "12",
+                "x2": "19",
+                "y2": "12"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "12 5 19 12 12 19"
+            }
+        ]
+    ],
+    "panel": [
+        [
+            "rect",
+            {
+                "x": "3",
+                "y": "3",
+                "width": "18",
+                "height": "18",
+                "rx": "2",
+                "ry": "2"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "9",
+                "y1": "3",
+                "x2": "9",
+                "y2": "21"
+            }
+        ]
+    ],
+    "grid": [
+        [
+            "rect",
+            {
+                "x": "3",
+                "y": "3",
+                "width": "7",
+                "height": "7"
+            }
+        ],
+        [
+            "rect",
+            {
+                "x": "14",
+                "y": "3",
+                "width": "7",
+                "height": "7"
+            }
+        ],
+        [
+            "rect",
+            {
+                "x": "14",
+                "y": "14",
+                "width": "7",
+                "height": "7"
+            }
+        ],
+        [
+            "rect",
+            {
+                "x": "3",
+                "y": "14",
+                "width": "7",
+                "height": "7"
+            }
+        ]
+    ],
+    "list": [
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "6",
+                "x2": "21",
+                "y2": "6"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "12",
+                "x2": "21",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "18",
+                "x2": "21",
+                "y2": "18"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "6",
+                "x2": "3.01",
+                "y2": "6"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "12",
+                "x2": "3.01",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "3",
+                "y1": "18",
+                "x2": "3.01",
+                "y2": "18"
+            }
+        ]
+    ],
+    "chart": [
+        [
+            "polyline",
+            {
+                "points": "23 6 13.5 15.5 8.5 10.5 1 18"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "17 6 23 6 23 12"
+            }
+        ]
+    ],
+    "folder": [
+        [
+            "path",
+            {
+                "d": "M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"
+            }
+        ]
+    ],
+    "document": [
+        [
+            "path",
+            {
+                "d": "M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "14 2 14 8 20 8"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "16",
+                "y1": "13",
+                "x2": "8",
+                "y2": "13"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "16",
+                "y1": "17",
+                "x2": "8",
+                "y2": "17"
+            }
+        ],
+        [
+            "polyline",
+            {
+                "points": "10 9 9 9 8 9"
+            }
+        ]
+    ],
+    "settings": [
+        [
+            "line",
+            {
+                "x1": "4",
+                "y1": "21",
+                "x2": "4",
+                "y2": "14"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "4",
+                "y1": "10",
+                "x2": "4",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "21",
+                "x2": "12",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "8",
+                "x2": "12",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "20",
+                "y1": "21",
+                "x2": "20",
+                "y2": "16"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "20",
+                "y1": "12",
+                "x2": "20",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "1",
+                "y1": "14",
+                "x2": "7",
+                "y2": "14"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "9",
+                "y1": "8",
+                "x2": "15",
+                "y2": "8"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "17",
+                "y1": "16",
+                "x2": "23",
+                "y2": "16"
+            }
+        ]
+    ],
+    "info": [
+        [
+            "circle",
+            {
+                "cx": "12",
+                "cy": "12",
+                "r": "10"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "16",
+                "x2": "12",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "8",
+                "x2": "12.01",
+                "y2": "8"
+            }
+        ]
+    ],
+    "sun": [
+        [
+            "circle",
+            {
+                "cx": "12",
+                "cy": "12",
+                "r": "5"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "1",
+                "x2": "12",
+                "y2": "3"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "21",
+                "x2": "12",
+                "y2": "23"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "4.22",
+                "y1": "4.22",
+                "x2": "5.64",
+                "y2": "5.64"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "18.36",
+                "y1": "18.36",
+                "x2": "19.78",
+                "y2": "19.78"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "1",
+                "y1": "12",
+                "x2": "3",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "21",
+                "y1": "12",
+                "x2": "23",
+                "y2": "12"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "4.22",
+                "y1": "19.78",
+                "x2": "5.64",
+                "y2": "18.36"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "18.36",
+                "y1": "5.64",
+                "x2": "19.78",
+                "y2": "4.22"
+            }
+        ]
+    ],
+    "monitor": [
+        [
+            "rect",
+            {
+                "x": "2",
+                "y": "3",
+                "width": "20",
+                "height": "14",
+                "rx": "2",
+                "ry": "2"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "8",
+                "y1": "21",
+                "x2": "16",
+                "y2": "21"
+            }
+        ],
+        [
+            "line",
+            {
+                "x1": "12",
+                "y1": "17",
+                "x2": "12",
+                "y2": "21"
+            }
+        ]
+    ],
+    "chevronRight": [
+        [
+            "polyline",
+            {
+                "points": "9 18 15 12 9 6"
+            }
+        ]
+    ],
+    "moon": [
+        [
+            "path",
+            {
+                "d": "M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
+            }
+        ]
+    ]
+};
+
+}}, maps={"src/icons.mjs":{"./feather-geometry.mjs":"src/feather-geometry.mjs"},"src/feather-geometry.mjs":{}}, externals={}, cache=Object.create(null);
+function load(id){if(Object.hasOwn(cache,id))return cache[id].exports;const module={exports:{}};cache[id]=module;defs[id](module,module.exports,spec=>Object.hasOwn(externals,spec)?externals[spec]:load(maps[id][spec]));return module.exports;}
+const api=load("src/icons.mjs");const names=Object.freeze(["search","menu","close","check","plus","minus","chevron","arrow","panel","grid","list","chart","folder","document","settings","info","sun","moon"]);if(!names.every(n=>api.iconNames.includes(n)))throw Error('Missing RC1 icon');return {iconNames:names,createIcon(doc,name,options){if(!names.includes(name))throw new TypeError('Unknown icon');return api.createIcon(doc,name,options)}};
+})();
+const tokens=(()=>{
+// Resolved, explicitly bounded token subset. No runtime dependencies.
+const colors=['background','surface','subtle','border','control-border','text','muted','accent','on-accent','focus','danger','success','warning'];
+const dimensions=['radius','panel','height','space','padding','font-size'];
+const durations=['base','press','indicator','overlay','navigation','reveal','fade'];
+const keys=[...colors,...dimensions,...durations];
+function readColor(v){if(typeof v!=='string'||!/^#[0-9a-f]{6}$/i.test(v))throw new TypeError('Expected a six-digit hex color');return v.toLowerCase().slice(1).match(/../g).map(x=>parseInt(x,16)/255)}
+function readUnit(v,unit){if(typeof v!=='string'||!new RegExp('^\\d+(?:\\.\\d+)?'+unit+'$').test(v))throw new TypeError('Expected '+unit);const n=Number(v.slice(0,-unit.length));if(!Number.isFinite(n)||n>10000)throw new RangeError('Token outside bounds');return n}
+function readTokens(scope){if(!scope?.isConnected||!scope.matches('[data-iseo][data-iseo-unified]'))throw new TypeError('Expected a connected unified scope');const css=scope.ownerDocument.defaultView.getComputedStyle(scope);return Object.freeze(Object.fromEntries(keys.map(k=>[k,css.getPropertyValue('--iseo-'+k).trim()])))}
+function exportTokens(values){const out={color:{},dimension:{},duration:{}};for(const k of colors)out.color[k]={$type:'color',$value:{colorSpace:'srgb',components:readColor(values[k]),alpha:1}};for(const k of dimensions)out.dimension[k]={$type:'dimension',$value:{value:readUnit(values[k],'px'),unit:'px'}};for(const k of durations)out.duration[k]={$type:'duration',$value:{value:readUnit(values[k],'ms'),unit:'ms'}};return out}
+function luminance(hex){const [r,g,b]=readColor(hex).map(v=>v<=.04045?v/12.92:((v+.055)/1.055)**2.4);return .2126*r+.7152*g+.0722*b}
+function contrastRatio(foreground,background){const a=luminance(foreground),b=luminance(background);return (Math.max(a,b)+.05)/(Math.min(a,b)+.05)}
+function auditTokens(values){return [['text','surface',4.5],['muted','surface',4.5],['on-accent','accent',4.5],['focus','surface',3]].map(([foreground,background,minimum])=>{const ratio=contrastRatio(values[foreground],values[background]);return {foreground,background,minimum,ratio,pass:ratio>=minimum}})}
+
+return {readTokens,exportTokens,contrastRatio,auditTokens};})();
+const q=id=>document.getElementById(id);
+const defaultsFor=id=>id==='a'?{schema:2,theme:'light',preset:'precision',accent:'#215a47',geometry:{radius:7},motion:{base:150}}:{schema:2,theme:'dark',preset:'soft',accent:'#9ad3b4',geometry:{radius:12},motion:{base:220}};
+const configs={a:defaultsFor('a'),b:defaultsFor('b')},variants={a:'pill',b:'underline'},handles={};
+const samples={label:'月度活动',unit:'次',points:[{label:'1月',value:4},{label:'2月',value:-2},{label:'3月',value:5},{label:'4月',value:8},{label:'5月',value:3},{label:'6月',value:6}]};
+const schema={schema:1,title:'偏好设置',sections:[{title:'工作区',blocks:[{type:'toggle',id:'notifications',label:'通知',value:true},{type:'range',id:'limit',label:'刷新间隔',min:1,max:10,step:1,value:5},{type:'metric',label:'间隔',source:'limit',suffix:'秒'},{type:'action',id:'review',label:'查看设置'}]}]};
+function mount(id){const root=q('pane-'+id),tabs=root.querySelector('[data-iseo-tabs]'),list=tabs.querySelector('[role=tablist]');const tabHandle=coreTabs.mountTabs(tabs),indicator=nav.mountSelectionIndicator(list,{variant:variants[id],duration:0}),flow=motion.mountNumberFlow(q(id+'-number'),{initial:1284.5,locale:'en-US',format:{style:'currency',currency:'USD'}}),chart=series.mountSeriesChart(q(id+'-chart'),samples,{locale:'zh-CN'}),layoutHandle=layout.mountLayout(q(id+'-layout'),schema,{onAction:(name,state)=>q(id+'-status').textContent='当前设置：'+state.limit+'秒；通知'+(state.notifications?'开启':'关闭')});q(id+'-icon').append(icons.createIcon(document,'chart',{size:22}));q(id+'-add').onclick=()=>flow.set(Math.round((flow.value+12.35)*100)/100);q(id+'-kind').onchange=()=>chart.setKind(q(id+'-kind').value);return {tabHandle,indicator,flow,chart,layoutHandle,dispose(){tabHandle.dispose();indicator.dispose();flow.dispose();chart.dispose();layoutHandle.dispose();q(id+'-add').onclick=null;q(id+'-kind').onchange=null}}}
+function apply(id){const c=configs[id],root=q('pane-'+id),h=handles[id];coreTheme.applyTheme(root,c);const d=tokens.readTokens(root);h.indicator.configure({variant:variants[id],duration:Number.parseFloat(d.indicator)});h.flow.setDuration(Number.parseFloat(d.base));q(id+'-summary').textContent=({precision:'标准',soft:'柔和',compact:'紧凑'}[c.preset]||c.preset)+' / '+({light:'浅色',dark:'深色',system:'跟随系统'}[c.theme]||c.theme);}
+function inspect(){const id=q('target').value;let d=tokens.readTokens(q('pane-'+id));q('inspect-scope').textContent='方案 '+id.toUpperCase();q('export').value=JSON.stringify(tokens.exportTokens(d),null,2);q('audit').replaceChildren(...tokens.auditTokens(d).map(a=>{const tr=document.createElement('tr');for(const s of [a.foreground+' / '+a.background,a.ratio.toFixed(2)+':1',a.pass?'通过':'需检查']){const td=document.createElement('td');td.textContent=s;tr.append(td)}return tr}));}
+function sync(){const id=q('target').value,c=configs[id];for(const [field,value] of [['appearance',c.theme],['preset',c.preset],['accent',c.accent],['radius',c.geometry.radius],['base',c.motion.base],['indicator',variants[id]]])q(field).value=value;q('radius-value').textContent=c.geometry.radius+'px';q('base-value').textContent=c.motion.base+'ms';inspect()}
+const pendingPanes=new Set(),themeJob=iseoRC1Refine.createFrameJob(()=>{for(const id of pendingPanes)apply(id);pendingPanes.clear();sync()});
+function finishEdits(){return themeJob.flush()}
+function edit(e){const id=q('target').value,c=configs[id];if(e.target.id==='preset'){c.preset=q('preset').value;c.geometry.radius={precision:7,soft:12,compact:5}[c.preset]}else if(e.target.id==='appearance')c.theme=q('appearance').value;else if(e.target.id==='accent')c.accent=q('accent').value;else if(e.target.id==='radius')c.geometry.radius=Number(q('radius').value);else if(e.target.id==='base')c.motion.base=Number(q('base').value);else if(e.target.id==='indicator')variants[id]=q('indicator').value;pendingPanes.add(id);themeJob.schedule();if(!['accent','radius','base'].includes(e.target.id))finishEdits();else{q('radius-value').textContent=c.geometry.radius+'px';q('base-value').textContent=c.motion.base+' ms'}}
+for(const id of ['a','b']){coreTheme.applyTheme(q('pane-'+id),configs[id]);handles[id]=mount(id);apply(id)}
+q('target').onchange=()=>{if(!finishEdits())sync()};for(const id of ['appearance','preset','accent','radius','base','indicator'])q(id).oninput=edit;for(const id of ['accent','radius','base'])q(id).onchange=finishEdits;q('copy-theme').onclick=()=>{finishEdits();const from=q('target').value,to=from==='a'?'b':'a';configs[to]=structuredClone(configs[from]);variants[to]=variants[from];apply(to);sync()};q('reset').onclick=()=>{finishEdits();const id=q('target').value;configs[id]=defaultsFor(id);variants[id]=id==='a'?'pill':'underline';apply(id);sync()};q('theme').onclick=()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';q('theme').textContent=dark?'浅色':'深色';q('theme').setAttribute('aria-pressed',String(dark))};q('copy-json').onclick=async()=>{finishEdits();try{await navigator.clipboard.writeText(q('export').value);q('copy-result').textContent='复制请求已完成，请粘贴确认'}catch{q('export').focus();q('export').select();q('copy-result').textContent='已选中 JSON，请手动复制。'}};const media=matchMedia('(prefers-color-scheme:dark)');const onSystem=()=>{if(!finishEdits())inspect()};const onHide=e=>{if(e.persisted)finishEdits();else{themeJob.clear();pendingPanes.clear()}};media.addEventListener('change',onSystem);window.addEventListener('pagehide',onHide);sync();window.compareStudio={handles,configs,variants,inspect:()=>{if(!finishEdits())inspect()},dispose(){themeJob.dispose();pendingPanes.clear();window.removeEventListener('pagehide',onHide);media.removeEventListener('change',onSystem);for(const h of Object.values(handles))h.dispose();for(const id of ['target','appearance','preset','accent','radius','base','indicator','copy-theme','reset','theme','copy-json']){q(id).oninput=null;q(id).onchange=null;q(id).onclick=null}}};
+</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script><div class="adaptive53-layer" data-iseo=""><dialog aria-labelledby="adaptive53-title" class="iseo-dialog iseo-sheet iseo-responsive-drawer" data-iseo-drawer-content-blur="" id="adaptive53-drawer"><div class="iseo-responsive-drawer-head"><h2 id="adaptive53-title">参数设置</h2><button aria-label="关闭设置" autofocus="" class="iseo-adaptive-trigger" data-iseo-close="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="iseo-responsive-drawer-scroll iseo-adaptive-slot"></div></dialog></div><script src="../adaptive53.mjs" type="module"></script><script src="../range574.mjs" type="module"></script></body></html>

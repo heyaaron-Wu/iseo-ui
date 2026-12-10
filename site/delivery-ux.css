@@ -1,0 +1,34 @@
+/* Site consumer presentation only: no changes to Core or demo-selected tokens. */
+.rc1-workspace-nav{display:flex;align-items:stretch;flex-wrap:wrap;gap:6px;margin:12px 0 20px;padding:4px;border:1px solid var(--orbit-line);border-radius:10px;background:var(--orbit-surface);width:fit-content;max-width:100%;box-sizing:border-box}
+.rc1-workspace-nav a{display:flex;align-items:center;justify-content:center;min-height:36px;padding:7px 13px;border-radius:7px;color:var(--orbit-muted);font-size:13px;line-height:1.45;text-decoration:none!important;text-align:center;transition:background-color 140ms,color 140ms;min-width:0}
+.rc1-workspace-nav a[aria-current=page]{background:var(--orbit-hover);color:var(--orbit-ink);font-weight:600}
+.rc1-workspace-nav a:hover{color:var(--orbit-ink);background:var(--orbit-hover)}
+.rc1-workspace-nav a:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+html:lang(zh-CN) :is(.site47-shell,.rc1-workspace-nav,footer[data-site575-footer]){letter-spacing:normal}
+@media(max-width:600px){.rc1-workspace-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;gap:4px}.rc1-workspace-nav a{min-height:44px;padding:6px;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.rc1-workspace-nav a{transition:none}}
+@media(forced-colors:active){.rc1-workspace-nav a[aria-current=page]{outline:1px solid Highlight;color:Highlight}}
+.rc1-workspace-entry{display:inline-flex;align-items:center;min-height:36px;padding:7px 12px;margin-block:8px 0;border:1px solid var(--orbit-line);border-radius:8px;color:var(--orbit-ink);text-decoration:none!important;font-size:14px;line-height:1.45}
+.rc1-workspace-entry:hover{background:var(--orbit-hover)}
+.rc1-workspace-entry:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+@media(pointer:coarse){.rc1-workspace-entry{min-height:44px}}
+/* Workspace consumer polish: use the local demo scope, not global Core tokens. */
+.rc1-demo-feedback,.rc1-config-scope{font-size:13px;line-height:1.55;overflow-wrap:anywhere;color:var(--iseo-muted,var(--orbit-muted));letter-spacing:normal}
+.rc1-demo-feedback{margin:8px 0 0;min-block-size:1.55em}
+.rc1-config-scope{display:block;flex-basis:100%;margin-block:4px}
+#rc1-name-error:empty{display:none}
+#workspace[aria-invalid=true]{border-color:var(--iseo-danger)}
+#rc1-reset-demo,#rc1-toggle-loading{margin-block-start:10px}
+#studio40-section-7 :is(#rc1-empty,#rc1-loading,#rc1-skeleton)[hidden],#rc1-material-description[hidden]{display:none!important}
+html:lang(zh-CN) :is(.docs46-heading h1,.site40-frame .intro h1,.site40-frame .data-head h1,.site40-frame main>section>h2){letter-spacing:normal;line-height:1.35}
+html:lang(zh-CN) .site40-frame main>section>h2{font-weight:600}
+@media(max-width:1023px){
+ .adaptive53-layer .iseo-responsive-drawer-scroll{overscroll-behavior-y:contain;min-block-size:0}
+ html[data-site55-demo] #main dialog :is(input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]),textarea,select){font-size:16px;max-inline-size:100%}
+ html[data-site55-demo] #main dialog{overscroll-behavior-y:contain;max-inline-size:100%}
+}
+@media(max-width:600px){
+ body>.site47-shell[data-rc1-mobile] .rc1-mobile-menu{max-block-size:min(70dvh,calc(100dvh - var(--site47-bar-height,60px) - env(safe-area-inset-bottom)));overscroll-behavior-y:contain}
+ html[data-site55-demo="studio-index"] #studio40-section-0 .line{flex-wrap:wrap}
+}
+@media(pointer:coarse){#rc1-reset-demo,#rc1-toggle-loading,#rc1-material-details{min-block-size:44px}}

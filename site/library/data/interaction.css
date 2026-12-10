@@ -1,0 +1,13 @@
+/* Data controls preserve native semantics while making keyboard and touch targets explicit. */
+[data-iseo-data] .iseo-grid :is(input,button){box-sizing:border-box;min-inline-size:0;max-inline-size:100%}
+[data-iseo-data] :is(.iseo-data-table,.iseo-grid-footer){font-variant-numeric:tabular-nums}
+[data-iseo-data] .iseo-grid :is(input,button,.iseo-grid-scroll):focus-visible{outline:2px solid var(--iseo-focus,var(--iseo-accent,#215a47));outline-offset:2px}
+[data-iseo-data] .iseo-grid button:not(:disabled){transition:background-color 140ms ease-out,border-color 140ms ease-out}
+@media (hover:hover){[data-iseo-data] .iseo-grid button:not(:disabled):hover{background:var(--iseo-subtle,#eceeea)}}
+@media (pointer:coarse){[data-iseo-data] .iseo-grid :is(input,button){min-block-size:44px}[data-iseo-data] .iseo-grid input{font-size:16px}[data-iseo-data] .iseo-grid-footer button{min-inline-size:44px}}
+@media (prefers-reduced-motion:reduce),(forced-colors:active){[data-iseo-data] .iseo-grid button:not(:disabled){transition:none}}
+[data-iseo-data] [data-iseo-grid-layout=stable] .iseo-grid .iseo-data-table{table-layout:fixed;min-inline-size:var(--iseo-grid-min-inline-size,0px)}
+[data-iseo-data] [data-iseo-grid-layout=stable] .iseo-grid th button{display:inline-grid;grid-template-columns:minmax(0,1fr) 1em;gap:2px;align-items:center;max-inline-size:100%;padding-inline:5px;text-align:start;overflow-wrap:anywhere}
+[data-iseo-data] [data-iseo-grid-layout=stable] .iseo-grid th button::after{content:'↑';inline-size:1em;text-align:center;visibility:hidden;line-height:1}
+[data-iseo-data] [data-iseo-grid-layout=stable] .iseo-grid th[aria-sort=ascending] button::after{visibility:visible}[data-iseo-data] [data-iseo-grid-layout=stable] .iseo-grid th[aria-sort=descending] button::after{content:'↓';visibility:visible}
+[data-iseo-data] [data-iseo-grid-layout=stable] .iseo-grid-scroll :is(button):focus-visible{outline-offset:-2px}

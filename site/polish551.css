@@ -1,0 +1,127 @@
+/* Consumer polish only: preserve Orbit colors, widths, layouts, and comparison scopes. */
+html{--site551-motion:220ms;--site551-ease:cubic-bezier(.2,.65,.3,1)}
+body>.site47-shell[data-site551-drawer]{transition:transform var(--site551-motion) var(--site551-ease)}
+body>.site47-shell[data-header-hidden]{transform:translateY(-100%);pointer-events:none}
+body>.site47-shell:focus-within{pointer-events:auto}
+.site551-nav-layer[data-iseo]{--iseo-surface:var(--orbit-surface);--iseo-text:var(--orbit-ink);--iseo-border:var(--orbit-line);--iseo-focus:var(--orbit-focus);--iseo-overlay:260ms;--iseo-base:150ms;--iseo-easing:var(--site551-ease);--iseo-drawer-width:360px;color:var(--orbit-ink)}
+.site551-nav-layer .iseo-responsive-drawer-head h2{font:600 16px/1.4 system-ui,sans-serif;margin:0}
+.site551-close{display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:8px;color:var(--orbit-ink);background:transparent;cursor:pointer}
+.site551-close:hover{background:var(--orbit-hover)}.site551-close:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+.site551-nav-layer .site-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:10px 0;margin:0}
+.site551-nav-layer .site-nav a{display:flex;align-items:center;min-height:44px;padding:8px 12px;color:var(--orbit-ink);text-decoration:none;border-radius:8px;font-size:14px;line-height:1.4}
+.site551-nav-layer .site-nav a:hover,.site551-nav-layer .site-nav a[aria-current=page]{background:var(--orbit-hover);color:var(--orbit-accent)}
+.site551-nav-layer .site-preferences{padding:12px 0 8px;border-top:1px solid var(--orbit-line);justify-content:space-between;gap:8px;flex-wrap:wrap;margin:0}
+.site551-nav-layer .preference-pill{--segment:44px}.site551-nav-layer .language-pill a{text-decoration:none}
+.site47-shell .site-nav a:hover,.site47-shell .site-nav a:focus-visible,.site47-shell .language-pill a:hover,.site40-old-mast nav a:hover{text-decoration:none}
+html:lang(zh-CN) :is(.home45-hero h1,.docs46-heading h1,.site40-frame .hero h1,.site40-frame .data-head h1){letter-spacing:-.018em;line-height:1.22;font-weight:600}
+html:lang(en) :is(.home45-hero h1,.docs46-heading h1,.site40-frame .hero h1,.site40-frame .data-head h1){letter-spacing:-.035em;font-weight:600}
+.site43-logo{flex-shrink:0}.site551-demo-symbol{display:inline-grid;grid-template:1fr/1fr;width:24px;height:24px;flex:none}.site551-demo-symbol img{grid-area:1/1;width:100%;height:100%;object-fit:contain}.site551-demo-symbol img:nth-child(2){opacity:0}#demo[data-iseo-theme=dark] .site551-demo-symbol img:first-child{opacity:0}#demo[data-iseo-theme=dark] .site551-demo-symbol img:nth-child(2){opacity:1}
+#siteTheme[hidden]{display:none!important}.site551-local-control{white-space:normal}
+html[data-site-theme-changing=true] :is(.site47-glass,.site551-nav-layer dialog,.site551-nav-layer .site-nav a,.site551-nav-layer .preference-pill,.site551-nav-layer .preference-pill label,.site40-frame,.docs46-content,.docs46-rail,.docs46-toc,.site40-frame .panel,.site40-frame .card,.site40-frame .pane,.site40-frame .field,.site40-frame .settings,.site40-frame input:not([data-iseo] *),.site40-frame select:not([data-iseo] *),.site40-frame textarea:not([data-iseo] *),.site40-frame pre){transition-property:background-color,color,border-color,box-shadow;transition-duration:var(--site-theme-duration,240ms);transition-timing-function:var(--site551-ease)}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){body>.site47-shell[data-site551-drawer],html[data-site-theme-changing=true] :is(.site551-nav-layer,.site551-nav-layer *,.site40-frame,.site40-frame *){transition-duration:0s!important}}
+
+html[data-site-layout="39"]:lang(zh-CN) .home45-hero h1,html[data-site40-legacy]:lang(zh-CN) .site40-frame .hero h1{letter-spacing:-.018em;font-weight:600;line-height:1.22}
+html[data-site-layout="39"]:lang(en) .home45-hero h1,html[data-site40-legacy]:lang(en) .site40-frame .hero h1{letter-spacing:-.035em;font-weight:600}
+
+/* Website 55.2: one action remains after redundant brand caption removal. */
+.home45-demo-foot{justify-content:flex-end}
+
+/* Website 55.3: sticky documentation rails use the actual header visibility.
+   Keep the original anchor scroll padding so keyboard/hash navigation stays clear. */
+@media (min-width:900px) and (min-height:421px){
+ html:has(body>.site47-shell[data-header-hidden]) .docs46-rail{top:18px;max-height:calc(100vh - 36px)}
+ .docs46-rail{transition:top var(--site-header-motion,260ms) var(--site551-ease),max-height var(--site-header-motion,260ms) var(--site551-ease)}
+}
+@media (min-width:1150px) and (min-height:421px){
+ html:has(body>.site47-shell[data-header-hidden]) .docs46-toc{top:20px;max-height:calc(100vh - 40px)}
+ .docs46-toc{transition:top var(--site-header-motion,260ms) var(--site551-ease),max-height var(--site-header-motion,260ms) var(--site551-ease)}
+}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.docs46-rail,.docs46-toc{transition:none!important}}
+
+/* Website 55.4: Chinese prose rhythm; keep authored type sizes and brand. */
+html:lang(zh-CN) .docs46-content :is(p,li){line-height:1.75;letter-spacing:normal}
+html[data-site-layout="39"]:lang(zh-CN) .docs46-content>.section>h2{letter-spacing:normal;line-height:1.4}
+html:lang(zh-CN) .docs46-heading .lede{line-height:1.65;letter-spacing:normal}
+.docs46-content :is(p,li) :not(pre)>code{overflow-wrap:anywhere}
+/* Transition consumer surfaces only; don't replace Core's transform/press transitions. */
+html[data-site-theme-changing=true] :is(.docs46-code,.docs46-code .doc-code,.docs46-code .code-tools,.docs46-content .sample[data-site42-palette=site],.home45-demo,.home45-demo-foot,.docs46-toc a,.docs46-nav a){transition-property:background-color,color,border-color,box-shadow;transition-duration:var(--site-theme-duration,240ms);transition-timing-function:var(--site551-ease)}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){html[data-site-theme-changing=true] :is(.docs46-code,.docs46-code .doc-code,.docs46-code .code-tools,.docs46-content .sample,.home45-demo,.home45-demo-foot,.docs46-toc a,.docs46-nav a){transition-duration:0s!important}}
+
+/* Website 55.5 — consumer-level refinements, not a new visual system. */
+/* Reserve space for the larger example at standard text sizes. A minimum,
+   not a fixed height: longer content may grow, and hidden panels stay hidden. */
+.home45-panel{min-block-size:16rem}
+.home45-demo[data-iseo-preset=soft] .home45-panel{min-block-size:17rem}
+@media(max-width:599px){.home45-panel{min-block-size:17.5rem}.home45-demo[data-iseo-preset=soft] .home45-panel{min-block-size:18.75rem}}
+@media(max-width:599px) and (pointer:coarse){.home45-panel{min-block-size:18rem}}
+/* Keep mobile native input text comfortably legible, without modifying Core. */
+@media(max-width:599px){[data-iseo] .home45-setting select{font-size:16px}.home45-setting strong{line-height:1.45}.home45-setting small{line-height:1.55}}
+/* Search: a compact heading, stronger result rhythm and clear keyboard state. */
+html[data-site-layout="39"] main.site555-search>.data-head{padding-block-end:14px}
+html[data-site-layout="39"] main.site555-search>section[role=search]{padding-block-start:16px}
+.site555-search #site-query{border-color:var(--orbit-control-border)}
+html[data-site-layout="39"] .site555-search .search-list li{padding:10px 14px;border:0;border-radius:0;border-block-end:1px solid var(--orbit-line);transition:background-color 140ms var(--site551-ease)}
+.site555-search .search-list li>a{display:flex;align-items:center;min-block-size:28px;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+.site555-search .search-list li>small{line-height:1.55;margin-top:2px}
+html[data-site-layout="39"] .site555-search .search-list li:is(:hover,:focus-within){background:var(--orbit-hover)}
+.site555-search .search-list li>a:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px;border-radius:2px}
+.site555-search .search-list li>a:hover{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:767px){html[data-site-layout="39"] main.site555-search>.data-head{padding-block-end:8px}html[data-site-layout="39"] main.site555-search>section[role=search]{padding-block-start:12px}html[data-site-layout="39"] .site555-search .search-list li{padding-inline:2px}.site555-search .search-list li>a{min-block-size:36px}}
+/* Feedback on site chrome only; leave component demo motion intact. */
+.site47-shell :is(.site-nav a,.site53-search,.site47-menu),.site551-nav-layer .site-nav a,.docs46-nav a,.docs46-toc a,.docs48-open,.docs48-close,.site40-expand,.home45-actions a,.home45-demo-foot a{transition:background-color 140ms var(--site551-ease),color 140ms var(--site551-ease),border-color 140ms var(--site551-ease)}
+@media(hover:hover){.site47-shell .site47-menu:hover,.docs48-open:hover,.site40-expand:hover{background-color:var(--orbit-hover);color:var(--orbit-ink)}}
+.site47-shell :is(.site53-search,.site47-menu):active,.docs48-open:active,.site40-expand:active,.home45-actions .home45-secondary:active{background-color:var(--orbit-subtle)}
+@media(pointer:coarse){.docs46-code .code-tools button{min-block-size:44px}.docs48-open,.docs48-close,.site40-expand{min-block-size:44px}}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){.site47-shell :is(.site-nav a,.site53-search,.site47-menu),.site551-nav-layer .site-nav a,.docs46-nav a,.docs46-toc a,.docs48-open,.docs48-close,.site40-expand,.home45-actions a,.home45-demo-foot a,.site555-search .search-list li{transition:none!important}}
+
+/* Website 55.6: improve document chapter targets on touch screens only.
+   Maintain the same navigation hierarchy and avoid changing desktop rails. */
+@media(max-width:899px) and (pointer:coarse){
+ .docs46-toc ul{gap:6px}
+ .docs46-toc a{display:flex;align-items:center;min-block-size:36px;line-height:1.45;overflow-wrap:anywhere}
+ .docs48-scroll .docs46-nav a{display:flex;align-items:center;min-block-size:44px}
+ .docs48-close{min-inline-size:44px}
+}
+/* Website 55.6: remove legacy fixed colors from the advanced study shell.
+   This is a consumer palette adapter, not a Core or Patterns theme change. */
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) .well{background:var(--iseo-subtle);border-color:var(--iseo-border);color:var(--iseo-text)}
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) .workspace-tabs button{background:var(--iseo-surface);border-color:var(--iseo-border);color:var(--iseo-text)}
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) .workspace-tabs button[aria-selected=true]{background:var(--iseo-subtle);border-color:var(--iseo-accent);color:var(--iseo-accent)}
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) :is(.target,.doc-row){border-color:var(--iseo-border)}
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) .doc-row input{accent-color:var(--iseo-accent)}
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) .kicker{color:var(--iseo-muted)}
+html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) :is(.well,.workspace-tabs button,.target,.doc-row){transition:background-color var(--site-theme-duration,240ms) var(--site551-ease),color var(--site-theme-duration,240ms) var(--site551-ease),border-color var(--site-theme-duration,240ms) var(--site551-ease)}
+@media(prefers-reduced-motion:reduce),(forced-colors:active){html[data-site40-legacy] .site40-frame[data-site40-pattern] main:has(#crumbs) :is(.well,.workspace-tabs button,.target,.doc-row){transition:none!important}}
+/* The dark accent is marginally below 4.5:1 on the subtle surface; use the existing lighter token for text. */
+html[data-site40-legacy][data-theme=dark] .site40-frame[data-site40-pattern] main:has(#crumbs) :is(#crumbs a[href],.workspace-tabs button[aria-selected=true]){color:var(--iseo-accent-hover)}
+
+/* Website 55.7: data pages use the existing Orbit data scope; no change to independent demo themes. */
+html[data-site55-demo="data-workbench"] main[data-iseo-data],html[data-site55-demo="data-index"] main[data-iseo-data]{--iseo-accent:var(--orbit-accent);--iseo-border:var(--orbit-line);--iseo-subtle:var(--orbit-subtle);--iseo-focus:var(--orbit-focus);--iseo-control-border:var(--orbit-control-border)}
+html:is([data-site55-demo="data-workbench"],[data-site55-demo="data-index"]) :is(main,.site55-layer) :is(.field,fieldset,output){min-inline-size:0;overflow-wrap:anywhere}
+html:is([data-site55-demo="data-workbench"],[data-site55-demo="data-index"]) :is(main,.site55-layer) .field label{line-height:1.5}
+html:is([data-site55-demo="data-workbench"],[data-site55-demo="data-index"]):lang(zh-CN) :is(main,.site55-layer) :is(.panel>p,.field label){letter-spacing:normal;line-height:1.65}
+html:is([data-site55-demo="data-workbench"],[data-site55-demo="data-index"]) :is(main,.site55-layer) :is(output,.iseo-grid-footer){font-variant-numeric:tabular-nums}
+html[data-site55-demo="data-workbench"] :is(main,.site55-layer) #form-output{white-space:pre-wrap;overflow-wrap:anywhere}
+html[data-site55-demo="data-workbench"] main .iseo-grid input{border-color:var(--orbit-control-border)}
+html[data-site55-demo="data-workbench"] main .iseo-grid button{border-color:var(--orbit-control-border)}
+@media(pointer:coarse){html:is([data-site55-demo="data-workbench"],[data-site55-demo="data-index"]) :is(main,.site55-layer) :is(.actions button,form>button){min-block-size:44px;min-inline-size:44px}}
+
+/* 55.7: keep the frozen Core semantic colors consistent in website-controlled dark previews. */
+html[data-theme=dark] .docs46-content .sample[data-site42-palette=site]{--iseo-success:#6bd5a2;--iseo-warning:#e6b66b;--iseo-danger:#eb8690}
+html[data-theme=dark] .docs46-content .sample[data-site42-palette=site] .iseo-nav a[aria-current=page]{color:var(--iseo-accent-hover)}
+/* Composition is an independent preview: text must use its own theme, not the site shell's muted color. */
+html[data-site40-legacy] .site40-frame main:has(.studio-shell) #scope .iseo-composition p{color:var(--iseo-muted,currentColor)}
+
+/* Website 55.8: consumer column proportions, no fixed pixel width. */
+#grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th:first-child{width:38%}
+#grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th:nth-child(2){width:32%}
+#grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th:nth-child(3){width:30%}
+/* Narrow English labels must remain intact instead of wrapping mid-word. */
+@media(max-width:479px){
+ #grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th{padding-inline:3px}
+ #grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th:first-child{width:40%}
+ #grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th:nth-child(2){width:32%}
+ #grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th:nth-child(3){width:28%}
+ #grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th button{grid-template-columns:minmax(0,1fr) .8em;gap:1px;padding-inline:3px}
+ #grid-output[data-iseo-grid-layout="stable"] .iseo-data-table th button::after{inline-size:.8em}
+}

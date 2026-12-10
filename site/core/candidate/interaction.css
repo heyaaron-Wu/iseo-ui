@@ -1,0 +1,76 @@
+/* Mounts own geometry; style keeps marker and text in separate painting order. */
+[data-iseo] :is(.iseo-segmented[data-iseo-indicator], .iseo-tablist[data-iseo-tab-indicator]) {
+  position: relative;
+}
+[data-iseo] .iseo-segmented[data-iseo-indicator] { isolation: isolate; }
+[data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment { z-index: 1; }
+
+[data-iseo] :is(.iseo-indicator, .iseo-tab-indicator) {
+  position: absolute;
+  pointer-events: none;
+}
+
+[data-iseo] .iseo-indicator {
+  transform-origin: top left;
+  border-radius: var(--iseo-radius);
+  background-color: var(--iseo-surface);
+  box-shadow: 0 1px 3px #0002;
+  z-index: 0;
+}
+
+[data-iseo] .iseo-tab-indicator {
+  block-size: 2px;
+  border-radius: 1px;
+  background-color: var(--iseo-accent);
+  transform-origin: left center;
+}
+
+[data-iseo] :is(.iseo-indicator, .iseo-tab-indicator)[hidden] { display: none; }
+[data-iseo] .iseo-tablist[data-iseo-tab-indicator] .iseo-tab[aria-selected="true"] { border-block-end-color: transparent; }
+
+@supports selector(:has(> input:checked)) {
+  [data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment:has(> input:checked) > span {
+    background-color: transparent;
+    box-shadow: none;
+  }
+  @media (forced-colors: active) {
+    [data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment:has(> input:checked) > span {
+      outline: 2px solid Highlight;
+      outline-offset: -2px;
+    }
+  }
+}
+
+@supports not selector(:has(> input:checked)) {
+  [data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment input:checked + span {
+    background-color: transparent;
+    box-shadow: none;
+  }
+  @media (forced-colors: active) {
+    [data-iseo] .iseo-segmented[data-iseo-indicator] .iseo-segment input:checked + span {
+      outline: 2px solid Highlight;
+      outline-offset: -2px;
+    }
+  }
+}
+
+[data-iseo] .iseo-material { background-color: var(--iseo-surface); }
+
+@supports (backdrop-filter: blur(1px)) and (background: color-mix(in srgb, white, transparent)) {
+  [data-iseo] .iseo-material[data-iseo-material="frosted"] {
+    background-color: color-mix(in srgb, var(--iseo-surface) 92%, transparent);
+    backdrop-filter: blur(var(--iseo-material-blur, 12px));
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  [data-iseo] .iseo-material[data-iseo-material="frosted"] {
+    background-color: var(--iseo-surface);
+    backdrop-filter: none;
+  }
+}
+
+@media (forced-colors: active) {
+  [data-iseo] :is(.iseo-indicator, .iseo-tab-indicator) { display: none; }
+  [data-iseo] .iseo-tablist[data-iseo-tab-indicator] .iseo-tab[aria-selected="true"] { border-block-end-color: Highlight; }
+}

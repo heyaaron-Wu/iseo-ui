@@ -1,0 +1,20 @@
+{
+  "brand": {
+    "lake-blue": "#3459D4",
+    "lake-teal": "#159D90",
+    "ink": "#101828",
+    "mineral-gray": "#667085",
+    "light-gray": "#E4E7EC",
+    "mist": "#F7F8FA"
+  },
+  "dark-brand": {
+    "lake-blue": "#7492FF",
+    "lake-teal": "#3DC9B6"
+  },
+  "semantic-example": {
+    "primary": "#3459D4",
+    "primary-foreground": "#FFFFFF",
+    "accent-teal-text-light": "#08766D",
+    "accent-teal-text-dark": "#3DC9B6"
+  }
+}

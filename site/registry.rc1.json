@@ -1,0 +1,1317 @@
+{
+  "schema": 1,
+  "status": "Phase III private candidate. Public distribution is on hold.",
+  "packages": [
+    {
+      "name": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "archive": "iseo-ui-0.1.0-alpha.1-diag.2.tgz",
+      "bytes": 36503,
+      "sha256": "f3c2105c0278a5c99b5e244fec40c3162093821a6a2f2892d3881d6183315697",
+      "peers": {},
+      "private": true
+    },
+    {
+      "name": "iseo-ui-bridge",
+      "version": "0.1.0-lab.2",
+      "archive": "iseo-ui-bridge-0.1.0-lab.2.tgz",
+      "bytes": 1877,
+      "sha256": "80f85c7fc99693596b895b8e4ae4bfefb61bd1653a731c6dd6d8c93c51a12dd8",
+      "peers": {
+        "iseo-ui": "0.1.0-alpha.1-diag.2"
+      },
+      "private": true
+    },
+    {
+      "name": "iseo-ui-composition",
+      "version": "0.1.0-lab.4",
+      "archive": "iseo-ui-composition-0.1.0-lab.4.tgz",
+      "bytes": 11352,
+      "sha256": "562aba4f8c312239b7e33c0837eaf5ce454286dea532e462c0553fb30406288d",
+      "peers": {},
+      "private": true
+    },
+    {
+      "name": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "archive": "iseo-ui-data-0.1.0-lab.7.tgz",
+      "bytes": 13856,
+      "sha256": "5b933388a6f062d5ed24e6fdb6c7a7afacf05207174f7d4fd0e98de6761216cc",
+      "peers": {},
+      "private": true
+    },
+    {
+      "name": "iseo-ui-motion-tools",
+      "version": "0.1.0-lab.5",
+      "archive": "iseo-ui-motion-tools-0.1.0-lab.5.tgz",
+      "bytes": 9869,
+      "sha256": "05466713f363c2c497c8300512043f6c2e18cbb51dd01fae91966eb8246063b6",
+      "peers": {
+        "iseo-ui": "0.1.0-alpha.1-diag.2"
+      },
+      "private": true
+    },
+    {
+      "name": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "archive": "iseo-ui-patterns-0.1.0-lab.18.tgz",
+      "bytes": 38646,
+      "sha256": "4f0ea1cfb61116997884e9c8c711d90e93ad042dfbfa53c3b7196186975aa1b7",
+      "peers": {},
+      "private": true
+    }
+  ],
+  "entries": [
+    {
+      "id": "iseo-ui/foundation.css",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "css",
+      "source": "dist/foundation.css",
+      "sha256": "39f2b52fbcec57d7b941b882c51a42e48775d03192547f687ee147a74789e16a",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/foundation.css",
+          "sha256": "39f2b52fbcec57d7b941b882c51a42e48775d03192547f687ee147a74789e16a",
+          "gzipBytes": 3595
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/foundation-flat.css",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "css",
+      "source": "dist/foundation-flat.css",
+      "sha256": "5fc6a43c29a0e2b21c6ff5daefd8a9bdf0602e370bdbbff7156a0be65e439c61",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/foundation-flat.css",
+          "sha256": "5fc6a43c29a0e2b21c6ff5daefd8a9bdf0602e370bdbbff7156a0be65e439c61",
+          "gzipBytes": 3641
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/tokens.css",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "css",
+      "source": "dist/tokens.css",
+      "sha256": "16182de76f8a2e92e76a56f2bf41880a1bac8df866c74b16de1a99bf85065380",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/tokens.css",
+          "sha256": "16182de76f8a2e92e76a56f2bf41880a1bac8df866c74b16de1a99bf85065380",
+          "gzipBytes": 927
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/config",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/config.mjs",
+      "sha256": "bc1875e425a1c0c375350d03f4cccd21510c173d35cf1aeeaae9b763eed06b54",
+      "types": "dist/config.d.mts",
+      "symbols": [
+        "applyComponentOverrides",
+        "applyTheme",
+        "migrateGallery",
+        "onColor",
+        "validate",
+        "validateComponentOverrides"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/config.mjs",
+          "sha256": "bc1875e425a1c0c375350d03f4cccd21510c173d35cf1aeeaae9b763eed06b54",
+          "gzipBytes": 2351
+        },
+        {
+          "id": "iseo-ui/dist/defaults.mjs",
+          "sha256": "0b33e8eae9f3d6f09c4b1d1e8beb6ec8222540cfa4f92850df8c46f8f58440e0",
+          "gzipBytes": 702
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/tabs",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/tabs.mjs",
+      "sha256": "d037d887b8304d0854cfee0f057902d10f82565f79ec89eb88cb6b18e56408cd",
+      "types": "dist/tabs.d.mts",
+      "symbols": [
+        "mountTabs"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/tabs.mjs",
+          "sha256": "d037d887b8304d0854cfee0f057902d10f82565f79ec89eb88cb6b18e56408cd",
+          "gzipBytes": 1076
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/token-manifest.json",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "json",
+      "source": "dist/token-manifest.json",
+      "sha256": "6c0c7ff669247f545fc9f67cdd98a7ad224f5f7c79774d9f50381063dd9a16ee",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/token-manifest.json",
+          "sha256": "6c0c7ff669247f545fc9f67cdd98a7ad224f5f7c79774d9f50381063dd9a16ee",
+          "gzipBytes": 467
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/overlays",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/overlays.mjs",
+      "sha256": "da2fe9ef40a19e80306b20bdc46da4206d3e7f8b89dec367d7caa9c32a421f77",
+      "types": "dist/overlays.d.mts",
+      "symbols": [
+        "mountDialog",
+        "mountPopover",
+        "mountTooltip"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/overlays.mjs",
+          "sha256": "da2fe9ef40a19e80306b20bdc46da4206d3e7f8b89dec367d7caa9c32a421f77",
+          "gzipBytes": 3643
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/feedback",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/feedback.mjs",
+      "sha256": "44f76b127e75f0183e345c0d7ec2741bd94441ae19aee5e18d69c73fc3caa334",
+      "types": "dist/feedback.d.mts",
+      "symbols": [
+        "createToast"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/feedback.mjs",
+          "sha256": "44f76b127e75f0183e345c0d7ec2741bd94441ae19aee5e18d69c73fc3caa334",
+          "gzipBytes": 306
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/motion",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/motion.mjs",
+      "sha256": "94ebfe4add0faa7f03e05e82a5cc26970d6b5b0037af1664007f47fe3f700ade",
+      "types": "dist/motion.d.mts",
+      "symbols": [
+        "transitionTheme"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/motion.mjs",
+          "sha256": "94ebfe4add0faa7f03e05e82a5cc26970d6b5b0037af1664007f47fe3f700ade",
+          "gzipBytes": 1133
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/motion.css",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "css",
+      "source": "dist/motion.css",
+      "sha256": "9acb8946557256b8b58d2c80d1a495f1722b71ecad64ff44751d2cc7468730ad",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/motion.css",
+          "sha256": "9acb8946557256b8b58d2c80d1a495f1722b71ecad64ff44751d2cc7468730ad",
+          "gzipBytes": 187
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/interaction",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/interaction.mjs",
+      "sha256": "c3b0bc7c95427bdb5d6e5261f71caa90d7e0c6c192ca3f9718854f7e4866db23",
+      "types": "dist/interaction.d.mts",
+      "symbols": [
+        "animateNavigation",
+        "mountIndicator",
+        "mountTabIndicator"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/interaction.mjs",
+          "sha256": "c3b0bc7c95427bdb5d6e5261f71caa90d7e0c6c192ca3f9718854f7e4866db23",
+          "gzipBytes": 2497
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/interaction.css",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "css",
+      "source": "dist/interaction.css",
+      "sha256": "61dcd87d0195e7d6110b34b1ec309d96d0508bcd6853a081cce5d912c17891e8",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/interaction.css",
+          "sha256": "61dcd87d0195e7d6110b34b1ec309d96d0508bcd6853a081cce5d912c17891e8",
+          "gzipBytes": 711
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/api-manifest.json",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "json",
+      "source": "dist/api-manifest.json",
+      "sha256": "db8ccdf6c69f532ef04eae9398fadf4bb8512bf62dbec6c65ba1ff3029e796e9",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/api-manifest.json",
+          "sha256": "db8ccdf6c69f532ef04eae9398fadf4bb8512bf62dbec6c65ba1ff3029e796e9",
+          "gzipBytes": 435
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui/vue",
+      "package": "iseo-ui",
+      "version": "0.1.0-alpha.1-diag.2",
+      "kind": "js",
+      "source": "dist/vue.mjs",
+      "sha256": "5c4ba666cb377840a21918bfc6af1ac2ca12170e953d65ed872b3c55479f58a7",
+      "types": "dist/vue.d.mts",
+      "symbols": [
+        "createVueBindings"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui/dist/vue.mjs",
+          "sha256": "5c4ba666cb377840a21918bfc6af1ac2ca12170e953d65ed872b3c55479f58a7",
+          "gzipBytes": 347
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-bridge/theme",
+      "package": "iseo-ui-bridge",
+      "version": "0.1.0-lab.2",
+      "kind": "js",
+      "source": "src/theme.mjs",
+      "sha256": "9e20d7734d6eb720d0b42bbf3df5cf1042eacdfb2d03abf8523cbb8c5c1b9c26",
+      "types": "src/theme.d.mts",
+      "symbols": [
+        "applyUnifiedTheme",
+        "readUnifiedMotion"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-bridge/src/theme.mjs",
+          "sha256": "9e20d7734d6eb720d0b42bbf3df5cf1042eacdfb2d03abf8523cbb8c5c1b9c26",
+          "gzipBytes": 620
+        },
+        {
+          "id": "iseo-ui/dist/config.mjs",
+          "sha256": "bc1875e425a1c0c375350d03f4cccd21510c173d35cf1aeeaae9b763eed06b54",
+          "gzipBytes": 2351
+        },
+        {
+          "id": "iseo-ui/dist/defaults.mjs",
+          "sha256": "0b33e8eae9f3d6f09c4b1d1e8beb6ec8222540cfa4f92850df8c46f8f58440e0",
+          "gzipBytes": 702
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-bridge/styles.css",
+      "package": "iseo-ui-bridge",
+      "version": "0.1.0-lab.2",
+      "kind": "css",
+      "source": "src/styles.css",
+      "sha256": "a072450c7cfb19b825d18d208d0ece5e6c78da59437a168d6987228690afd660",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-bridge/src/styles.css",
+          "sha256": "a072450c7cfb19b825d18d208d0ece5e6c78da59437a168d6987228690afd660",
+          "gzipBytes": 422
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-composition/layout",
+      "package": "iseo-ui-composition",
+      "version": "0.1.0-lab.4",
+      "kind": "js",
+      "source": "src/layout.mjs",
+      "sha256": "8dabe95e27839142b5db14b50b70757db67bf148e10b4ed5b8723035ef3ee0bb",
+      "types": "src/layout.d.mts",
+      "symbols": [
+        "mountLayout",
+        "validateLayout"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-composition/src/layout.mjs",
+          "sha256": "8dabe95e27839142b5db14b50b70757db67bf148e10b4ed5b8723035ef3ee0bb",
+          "gzipBytes": 2947
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-composition/icons",
+      "package": "iseo-ui-composition",
+      "version": "0.1.0-lab.4",
+      "kind": "js",
+      "source": "src/icons.mjs",
+      "sha256": "3fc0f7ff1b6a3f5730f45123d197237a373cd803d0ce5cfe1308e42b15255d8c",
+      "types": "src/icons.d.mts",
+      "symbols": [
+        "createIcon",
+        "iconNames"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-composition/src/feather-geometry.mjs",
+          "sha256": "58fe84b15cf37656e1b02a8bf4ae67821a4302667226ef062db49b0ac337a146",
+          "gzipBytes": 961
+        },
+        {
+          "id": "iseo-ui-composition/src/icons.mjs",
+          "sha256": "3fc0f7ff1b6a3f5730f45123d197237a373cd803d0ce5cfe1308e42b15255d8c",
+          "gzipBytes": 770
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-composition/styles.css",
+      "package": "iseo-ui-composition",
+      "version": "0.1.0-lab.4",
+      "kind": "css",
+      "source": "src/styles.css",
+      "sha256": "4bce62aacd5db00e977f3a6ed223bf2b1484fc96c078fccab2e692dc5d187124",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-composition/src/styles.css",
+          "sha256": "4bce62aacd5db00e977f3a6ed223bf2b1484fc96c078fccab2e692dc5d187124",
+          "gzipBytes": 566
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-composition/workspace.css",
+      "package": "iseo-ui-composition",
+      "version": "0.1.0-lab.4",
+      "kind": "css",
+      "source": "src/workspace.css",
+      "sha256": "93e4c52e6e1770ae3829589d31cc34b4af37ae4775c850a57407609bbe87ace3",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-composition/src/workspace.css",
+          "sha256": "93e4c52e6e1770ae3829589d31cc34b4af37ae4775c850a57407609bbe87ace3",
+          "gzipBytes": 268
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/comparison",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "js",
+      "source": "src/comparison.mjs",
+      "sha256": "fd013de8468664e5f83f1eebadddfc768cec420a1d8c95b8a7d4a54fb2b15ae9",
+      "types": "src/comparison.d.mts",
+      "symbols": [
+        "createComparison",
+        "mountComparison"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/comparison.mjs",
+          "sha256": "fd013de8468664e5f83f1eebadddfc768cec420a1d8c95b8a7d4a54fb2b15ae9",
+          "gzipBytes": 1731
+        },
+        {
+          "id": "iseo-ui-data/src/data-dom.mjs",
+          "sha256": "0c55af7b4b356f96c32c93c606fd9fde72071571300b28109e942a082fd2d371",
+          "gzipBytes": 566
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/estimate",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "js",
+      "source": "src/estimate.mjs",
+      "sha256": "73edf0dadb01ac555de0cfde98eb56f1685af3c030ecebc5695010541619ffcc",
+      "types": "src/estimate.d.mts",
+      "symbols": [
+        "estimatePayload",
+        "mountPayloadEstimator"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/estimate.mjs",
+          "sha256": "73edf0dadb01ac555de0cfde98eb56f1685af3c030ecebc5695010541619ffcc",
+          "gzipBytes": 1018
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/styles.css",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "css",
+      "source": "src/styles.css",
+      "sha256": "5873f3efce5bc4743b275f5baef864e3876ba9b8c5dfc28f81665b851e278c04",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/styles.css",
+          "sha256": "5873f3efce5bc4743b275f5baef864e3876ba9b8c5dfc28f81665b851e278c04",
+          "gzipBytes": 1095
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/series",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "js",
+      "source": "src/series.mjs",
+      "sha256": "e154893cbb6a3e5fc79009e9d73292372a44b42686f5854d408037b5380d5831",
+      "types": "src/series.d.mts",
+      "symbols": [
+        "createSeries",
+        "mountSeriesChart"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/data-dom.mjs",
+          "sha256": "0c55af7b4b356f96c32c93c606fd9fde72071571300b28109e942a082fd2d371",
+          "gzipBytes": 566
+        },
+        {
+          "id": "iseo-ui-data/src/series.mjs",
+          "sha256": "e154893cbb6a3e5fc79009e9d73292372a44b42686f5854d408037b5380d5831",
+          "gzipBytes": 2284
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/grid",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "js",
+      "source": "src/grid.mjs",
+      "sha256": "9a8216ec81859fe7220080a36b3f23180ef5238da698e76bdfa6cc26ef29140c",
+      "types": "src/grid.d.mts",
+      "symbols": [
+        "createGrid",
+        "mountGrid"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/data-dom.mjs",
+          "sha256": "0c55af7b4b356f96c32c93c606fd9fde72071571300b28109e942a082fd2d371",
+          "gzipBytes": 566
+        },
+        {
+          "id": "iseo-ui-data/src/grid.mjs",
+          "sha256": "9a8216ec81859fe7220080a36b3f23180ef5238da698e76bdfa6cc26ef29140c",
+          "gzipBytes": 2484
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/form",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "js",
+      "source": "src/form.mjs",
+      "sha256": "ebfb7b9235a167f459ec1d22145341661a143feee965832b64be892776c6cbcd",
+      "types": "src/form.d.mts",
+      "symbols": [
+        "mountConditionalForm"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/form.mjs",
+          "sha256": "ebfb7b9235a167f459ec1d22145341661a143feee965832b64be892776c6cbcd",
+          "gzipBytes": 1013
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/tasks",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "js",
+      "source": "src/tasks.mjs",
+      "sha256": "4216ce8fff79cfb10b3ce493de5eb9c5933f6a1ded73ed36338e9817b3433a28",
+      "types": "src/tasks.d.mts",
+      "symbols": [
+        "createTaskState",
+        "mountTaskList"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/data-dom.mjs",
+          "sha256": "0c55af7b4b356f96c32c93c606fd9fde72071571300b28109e942a082fd2d371",
+          "gzipBytes": 566
+        },
+        {
+          "id": "iseo-ui-data/src/tasks.mjs",
+          "sha256": "4216ce8fff79cfb10b3ce493de5eb9c5933f6a1ded73ed36338e9817b3433a28",
+          "gzipBytes": 1514
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-data/interaction.css",
+      "package": "iseo-ui-data",
+      "version": "0.1.0-lab.7",
+      "kind": "css",
+      "source": "src/interaction.css",
+      "sha256": "46dc2be6fea35b176c479dc515f49e82240f3076bb35eb7bb5f756eb9a6ddd06",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-data/src/interaction.css",
+          "sha256": "46dc2be6fea35b176c479dc515f49e82240f3076bb35eb7bb5f756eb9a6ddd06",
+          "gzipBytes": 706
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-motion-tools/dna",
+      "package": "iseo-ui-motion-tools",
+      "version": "0.1.0-lab.5",
+      "kind": "js",
+      "source": "dist/dna.mjs",
+      "sha256": "787d4b52fbaf74fb1beb16b16ae7c74729f569adc353a87205eedcbe58dbd2d3",
+      "types": "dist/dna.d.mts",
+      "symbols": [
+        "fromGallery",
+        "mountDNA",
+        "parseDNA",
+        "resolveDNA",
+        "serializeDNA",
+        "validateDNA"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-motion-tools/dist/dna.mjs",
+          "sha256": "787d4b52fbaf74fb1beb16b16ae7c74729f569adc353a87205eedcbe58dbd2d3",
+          "gzipBytes": 1918
+        },
+        {
+          "id": "iseo-ui/dist/config.mjs",
+          "sha256": "bc1875e425a1c0c375350d03f4cccd21510c173d35cf1aeeaae9b763eed06b54",
+          "gzipBytes": 2351
+        },
+        {
+          "id": "iseo-ui/dist/defaults.mjs",
+          "sha256": "0b33e8eae9f3d6f09c4b1d1e8beb6ec8222540cfa4f92850df8c46f8f58440e0",
+          "gzipBytes": 702
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-motion-tools/easing",
+      "package": "iseo-ui-motion-tools",
+      "version": "0.1.0-lab.5",
+      "kind": "js",
+      "source": "dist/easing.mjs",
+      "sha256": "5853d9020332f5198acc02e6f2ca9f4f0339041b380408d4fb5e490192e3bbc8",
+      "types": "dist/easing.d.mts",
+      "symbols": [
+        "curveCSS",
+        "easingPresets",
+        "effectiveDuration",
+        "mountEasingPreview",
+        "parseEasing",
+        "sampleCurve",
+        "validateCurve",
+        "validateEasing"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-motion-tools/dist/easing.mjs",
+          "sha256": "5853d9020332f5198acc02e6f2ca9f4f0339041b380408d4fb5e490192e3bbc8",
+          "gzipBytes": 2178
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-motion-tools/shared-motion",
+      "package": "iseo-ui-motion-tools",
+      "version": "0.1.0-lab.5",
+      "kind": "js",
+      "source": "dist/shared-motion.mjs",
+      "sha256": "74a8e4ab631bde699ba5745368fd818e66fb5212c429dfc048d79e1869b4bef1",
+      "types": "dist/shared-motion.d.mts",
+      "symbols": [
+        "createMotionController",
+        "defaultMotion",
+        "resolveMotion",
+        "springResponse",
+        "springSamples",
+        "validateMotion"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-motion-tools/dist/easing.mjs",
+          "sha256": "5853d9020332f5198acc02e6f2ca9f4f0339041b380408d4fb5e490192e3bbc8",
+          "gzipBytes": 2178
+        },
+        {
+          "id": "iseo-ui-motion-tools/dist/shared-motion.mjs",
+          "sha256": "74a8e4ab631bde699ba5745368fd818e66fb5212c429dfc048d79e1869b4bef1",
+          "gzipBytes": 2626
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-motion-tools/overlay-motion",
+      "package": "iseo-ui-motion-tools",
+      "version": "0.1.0-lab.5",
+      "kind": "js",
+      "source": "dist/overlay-motion.mjs",
+      "sha256": "cf743404513fbbd25df986c0ccdc33a3fb79cc8904c3def6fce95b70ecb0477a",
+      "types": "dist/overlay-motion.d.mts",
+      "symbols": [
+        "createOverlayMotionBridge",
+        "overlayTiming"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-motion-tools/dist/easing.mjs",
+          "sha256": "5853d9020332f5198acc02e6f2ca9f4f0339041b380408d4fb5e490192e3bbc8",
+          "gzipBytes": 2178
+        },
+        {
+          "id": "iseo-ui-motion-tools/dist/overlay-motion.mjs",
+          "sha256": "cf743404513fbbd25df986c0ccdc33a3fb79cc8904c3def6fce95b70ecb0477a",
+          "gzipBytes": 1033
+        },
+        {
+          "id": "iseo-ui-motion-tools/dist/shared-motion.mjs",
+          "sha256": "74a8e4ab631bde699ba5745368fd818e66fb5212c429dfc048d79e1869b4bef1",
+          "gzipBytes": 2626
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-motion-tools/motion-contract",
+      "package": "iseo-ui-motion-tools",
+      "version": "0.1.0-lab.5",
+      "kind": "js",
+      "source": "dist/motion-contract.mjs",
+      "sha256": "3f4df69c07473da84125bb8e00eecb805904eddf51f1b0568c1f121c2ca641bb",
+      "types": "dist/motion-contract.d.mts",
+      "symbols": [
+        "applyEasingToMotion",
+        "projectDesignMotion"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-motion-tools/dist/dna.mjs",
+          "sha256": "787d4b52fbaf74fb1beb16b16ae7c74729f569adc353a87205eedcbe58dbd2d3",
+          "gzipBytes": 1918
+        },
+        {
+          "id": "iseo-ui-motion-tools/dist/easing.mjs",
+          "sha256": "5853d9020332f5198acc02e6f2ca9f4f0339041b380408d4fb5e490192e3bbc8",
+          "gzipBytes": 2178
+        },
+        {
+          "id": "iseo-ui-motion-tools/dist/motion-contract.mjs",
+          "sha256": "3f4df69c07473da84125bb8e00eecb805904eddf51f1b0568c1f121c2ca641bb",
+          "gzipBytes": 915
+        },
+        {
+          "id": "iseo-ui-motion-tools/dist/shared-motion.mjs",
+          "sha256": "74a8e4ab631bde699ba5745368fd818e66fb5212c429dfc048d79e1869b4bef1",
+          "gzipBytes": 2626
+        },
+        {
+          "id": "iseo-ui/dist/config.mjs",
+          "sha256": "bc1875e425a1c0c375350d03f4cccd21510c173d35cf1aeeaae9b763eed06b54",
+          "gzipBytes": 2351
+        },
+        {
+          "id": "iseo-ui/dist/defaults.mjs",
+          "sha256": "0b33e8eae9f3d6f09c4b1d1e8beb6ec8222540cfa4f92850df8c46f8f58440e0",
+          "gzipBytes": 702
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/menu-aim",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/menu-aim.mjs",
+      "sha256": "ffd06c0b68b2efd6032a32b1ddcf2e4c1f17d45dfb4455d46d2651ed364d5bcc",
+      "types": "src/menu-aim.d.mts",
+      "symbols": [
+        "allowsAim",
+        "containsPoint",
+        "createMenuAim",
+        "safeTriangle"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/menu-aim.mjs",
+          "sha256": "ffd06c0b68b2efd6032a32b1ddcf2e4c1f17d45dfb4455d46d2651ed364d5bcc",
+          "gzipBytes": 1362
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/navigation",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/navigation.mjs",
+      "sha256": "93ba36e4b89fabab4be380e86a5725a122c9a234a8a67a83b8ea222f6c0f3f7c",
+      "types": "src/navigation.d.mts",
+      "symbols": [
+        "createNavigationState",
+        "mountAdaptiveNavigation",
+        "mountDisclosure",
+        "mountSelectionIndicator"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/navigation.mjs",
+          "sha256": "93ba36e4b89fabab4be380e86a5725a122c9a234a8a67a83b8ea222f6c0f3f7c",
+          "gzipBytes": 2291
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/command",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/command.mjs",
+      "sha256": "a32e836351b02d04f4196721e3e1044b59905c062f5bfbc821dac95d6e9a2f11",
+      "types": "src/command.d.mts",
+      "symbols": [
+        "mountCommandPalette"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/command.mjs",
+          "sha256": "a32e836351b02d04f4196721e3e1044b59905c062f5bfbc821dac95d6e9a2f11",
+          "gzipBytes": 1274
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/motion",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/motion.mjs",
+      "sha256": "0a41083883937b465faead7795dc07cbbb67220df603539d49f18d64935fc0f1",
+      "types": "src/motion.d.mts",
+      "symbols": [
+        "mountLineMorph",
+        "mountNumberFlow",
+        "mountRangeProgress",
+        "mountRangeProgressGroup",
+        "mountTooltipPlacement"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/motion-rest.mjs",
+          "sha256": "c7854a2e5b8b0c7f6834a0ee5641ce80504b9051dd970fc8d51bafdc9bc2ea30",
+          "gzipBytes": 3526
+        },
+        {
+          "id": "iseo-ui-patterns/src/motion.mjs",
+          "sha256": "0a41083883937b465faead7795dc07cbbb67220df603539d49f18d64935fc0f1",
+          "gzipBytes": 135
+        },
+        {
+          "id": "iseo-ui-patterns/src/number-flow.mjs",
+          "sha256": "4330312a3e6a1cd47dc0c29a063a3c4f7c6b6385e01fbe54c8e140239e940195",
+          "gzipBytes": 1172
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/approval",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/approval.mjs",
+      "sha256": "c07b260d2597a00ef082537b2dabc4ebf9d0e44f1a621683f8e70bac67770695",
+      "types": "src/approval.d.mts",
+      "symbols": [
+        "createApprovalState",
+        "renderDiff"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/approval.mjs",
+          "sha256": "c07b260d2597a00ef082537b2dabc4ebf9d0e44f1a621683f8e70bac67770695",
+          "gzipBytes": 646
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/styles.css",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "css",
+      "source": "src/styles.css",
+      "sha256": "dc543a84bfe13887b2cef55e4a86f4e55da809bdbcf766773065621482975623",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/styles.css",
+          "sha256": "dc543a84bfe13887b2cef55e4a86f4e55da809bdbcf766773065621482975623",
+          "gzipBytes": 1191
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/context-menu",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/context-menu.mjs",
+      "sha256": "d1b01de24e6d85cfd129da87aac007f4db07ccaa9e8d0aa719a854f97faf0d8f",
+      "types": "src/context-menu.d.mts",
+      "symbols": [
+        "mountContextMenu"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/context-menu.mjs",
+          "sha256": "d1b01de24e6d85cfd129da87aac007f4db07ccaa9e8d0aa719a854f97faf0d8f",
+          "gzipBytes": 1409
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/workspace",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/workspace.mjs",
+      "sha256": "8317dba8dd6938b2629c08d1861b1645414c4eeb06a5bfd817a114e68f4a7acf",
+      "types": "src/workspace.d.mts",
+      "symbols": [
+        "mountBreadcrumb",
+        "mountSelectionToolbar",
+        "mountWorkspaceTabs"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/workspace.mjs",
+          "sha256": "8317dba8dd6938b2629c08d1861b1645414c4eeb06a5bfd817a114e68f4a7acf",
+          "gzipBytes": 2299
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/surfaces",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/surfaces.mjs",
+      "sha256": "71050d9e14e46049852dae2af21562803f1bff11cb34461e413fb6f86be293c8",
+      "types": "src/surfaces.d.mts",
+      "symbols": [
+        "mountDock",
+        "mountMorphSurface"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/dock.mjs",
+          "sha256": "6ef954e58749ebddbc15adf4d49d995eeb545c026f7341f6ab02f232bb82c0f5",
+          "gzipBytes": 867
+        },
+        {
+          "id": "iseo-ui-patterns/src/morph-surface.mjs",
+          "sha256": "8c9c7f796e8ff941fada3cb95699f9d116f09471bb8864208bf98e3885e893b3",
+          "gzipBytes": 1308
+        },
+        {
+          "id": "iseo-ui-patterns/src/surfaces.mjs",
+          "sha256": "71050d9e14e46049852dae2af21562803f1bff11cb34461e413fb6f86be293c8",
+          "gzipBytes": 1724
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/responsive-drawer",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/responsive-drawer.mjs",
+      "sha256": "f4b680fdaa149232632fca19b86297ee1cc7c7d38f731841b917b2dc8ef9a7cb",
+      "types": "src/responsive-drawer.d.mts",
+      "symbols": [
+        "mountResponsiveDrawer"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/responsive-drawer.mjs",
+          "sha256": "f4b680fdaa149232632fca19b86297ee1cc7c7d38f731841b917b2dc8ef9a7cb",
+          "gzipBytes": 1370
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/responsive-drawer.css",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "css",
+      "source": "src/responsive-drawer.css",
+      "sha256": "c359e7a91bf39322d99e4f6be59fe4ee995faf31782a8d5a41183fd9ba3f0e6f",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/responsive-drawer.css",
+          "sha256": "c359e7a91bf39322d99e4f6be59fe4ee995faf31782a8d5a41183fd9ba3f0e6f",
+          "gzipBytes": 811
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/responsive-disclosure",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/responsive-disclosure.mjs",
+      "sha256": "2b14cb854653491c5bd1f7d714e1f0bf6414853d57d5193896eba645a233986b",
+      "types": "src/responsive-disclosure.d.mts",
+      "symbols": [
+        "mountResponsiveDisclosure"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/responsive-disclosure.mjs",
+          "sha256": "2b14cb854653491c5bd1f7d714e1f0bf6414853d57d5193896eba645a233986b",
+          "gzipBytes": 1339
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/code-copy",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/code-copy.mjs",
+      "sha256": "183b03bad6e6dd5cca43165538593737c968015faed19e94a53a4f12b9c814a9",
+      "types": "src/code-copy.d.mts",
+      "symbols": [
+        "codeCopyLabels",
+        "copyTextBySelection",
+        "mountCodeCopy"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/code-copy.mjs",
+          "sha256": "183b03bad6e6dd5cca43165538593737c968015faed19e94a53a4f12b9c814a9",
+          "gzipBytes": 2049
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/code-copy.css",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "css",
+      "source": "src/code-copy.css",
+      "sha256": "fb9e7b8c3b452ba4894abbbe0fbef7813c57dc66ba4fad04a8e754c5754b834d",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/code-copy.css",
+          "sha256": "fb9e7b8c3b452ba4894abbbe0fbef7813c57dc66ba4fad04a8e754c5754b834d",
+          "gzipBytes": 405
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/filter-list",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/filter-list.mjs",
+      "sha256": "d97d24515d2f663c324fb6aeb9094125100bb5ca3c1f21d0a841042dde3173c7",
+      "types": "src/filter-list.d.mts",
+      "symbols": [
+        "mountFilterList",
+        "normalizeSearch"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/filter-list.mjs",
+          "sha256": "d97d24515d2f663c324fb6aeb9094125100bb5ca3c1f21d0a841042dde3173c7",
+          "gzipBytes": 941
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/list-expansion",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/list-expansion.mjs",
+      "sha256": "3f056f0f0b6184ab1b7c5a388938a35da907a61bdf4b5cb84b602bfd6e7f14c7",
+      "types": "src/list-expansion.d.mts",
+      "symbols": [
+        "mountListExpansion"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/list-expansion.mjs",
+          "sha256": "3f056f0f0b6184ab1b7c5a388938a35da907a61bdf4b5cb84b602bfd6e7f14c7",
+          "gzipBytes": 830
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/preferences",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/preferences.mjs",
+      "sha256": "9374f6ef1d4503cd1894a294c233e0d1edfd85ebe8a1dec423d260276e63cab8",
+      "types": "src/preferences.d.mts",
+      "symbols": [
+        "mountPreferences"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/preferences.mjs",
+          "sha256": "9374f6ef1d4503cd1894a294c233e0d1edfd85ebe8a1dec423d260276e63cab8",
+          "gzipBytes": 1960
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/preferences-init.js",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/preferences-init.js",
+      "sha256": "8a6bb15a453b1c23a9c945ac3d08bf497a595219a61ebc15d79a311ce25a45dd",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/preferences-init.js",
+          "sha256": "8a6bb15a453b1c23a9c945ac3d08bf497a595219a61ebc15d79a311ce25a45dd",
+          "gzipBytes": 623
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/adaptive-pane",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/adaptive-pane.mjs",
+      "sha256": "e4756d3f7a4720c91631596ae95bebd1c56d04bab13f1eaac7716bb7da739209",
+      "types": "src/adaptive-pane.d.mts",
+      "symbols": [
+        "mountAdaptivePane"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/adaptive-pane.mjs",
+          "sha256": "e4756d3f7a4720c91631596ae95bebd1c56d04bab13f1eaac7716bb7da739209",
+          "gzipBytes": 766
+        },
+        {
+          "id": "iseo-ui-patterns/src/responsive-drawer.mjs",
+          "sha256": "f4b680fdaa149232632fca19b86297ee1cc7c7d38f731841b917b2dc8ef9a7cb",
+          "gzipBytes": 1370
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/adaptive-pane.css",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "css",
+      "source": "src/adaptive-pane.css",
+      "sha256": "85d26430ae7bf26de4324bf33451da91eb5c824c91042bff5a64f6c0aaa1d987",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/adaptive-pane.css",
+          "sha256": "85d26430ae7bf26de4324bf33451da91eb5c824c91042bff5a64f6c0aaa1d987",
+          "gzipBytes": 400
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/adaptive-header",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "js",
+      "source": "src/adaptive-header.mjs",
+      "sha256": "9a32dbf5516535ad40a7c3dbc97021108f77b31e7b19b1c83941a1c72cdcd471",
+      "types": "src/adaptive-header.d.mts",
+      "symbols": [
+        "createHeaderState",
+        "mountAdaptiveHeader"
+      ],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/adaptive-header.mjs",
+          "sha256": "9a32dbf5516535ad40a7c3dbc97021108f77b31e7b19b1c83941a1c72cdcd471",
+          "gzipBytes": 1084
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/breadcrumb.css",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "css",
+      "source": "src/breadcrumb.css",
+      "sha256": "48ef76366c32d4b45230202e90a7d8f2faf09271abeaff261ce6639e78813033",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/breadcrumb.css",
+          "sha256": "48ef76366c32d4b45230202e90a7d8f2faf09271abeaff261ce6639e78813033",
+          "gzipBytes": 550
+        }
+      ]
+    },
+    {
+      "id": "iseo-ui-patterns/boundaries.css",
+      "package": "iseo-ui-patterns",
+      "version": "0.1.0-lab.18",
+      "kind": "css",
+      "source": "src/boundaries.css",
+      "sha256": "b66c65b4b4f2a6dd36a9fb69260e26db041f05f8e1416b6badf51b514913327d",
+      "types": null,
+      "symbols": [],
+      "status": "Phase III private candidate",
+      "runtimeFiles": [
+        {
+          "id": "iseo-ui-patterns/src/boundaries.css",
+          "sha256": "b66c65b4b4f2a6dd36a9fb69260e26db041f05f8e1416b6badf51b514913327d",
+          "gzipBytes": 2757
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html data-iseo="" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-site40-follow="true" data-site40-legacy="true" data-site42-palette="local" lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Iseo UI · AlertDialog</title><style>/* Generated from the checked Iseo design data. */
+@layer iseo.tokens {
+  [data-iseo] {
+    color-scheme: light;
+    --iseo-background: #ffffff;
+    --iseo-surface: #ffffff;
+    --iseo-subtle: #f3f4f5;
+    --iseo-border: #e2e4e7;
+    --iseo-control-border: #858b94;
+    --iseo-text: #24272c;
+    --iseo-muted: #626a75;
+    --iseo-accent: #356ce0;
+    --iseo-danger: #b62e3b;
+    --iseo-success: #17744f;
+    --iseo-warning: #92600b;
+    --iseo-focus: #24272c;
+    --iseo-accent-hover: #2859c4;
+    --iseo-disabled: #f3f4f5;
+    --iseo-disabled-text: #626a75;
+    --iseo-on-accent: #ffffff;
+    --iseo-space-0: 0px;
+    --iseo-space-4: 4px;
+    --iseo-space-8: 8px;
+    --iseo-space-12: 12px;
+    --iseo-space-16: 16px;
+    --iseo-space-20: 20px;
+    --iseo-space-24: 24px;
+    --iseo-space-32: 32px;
+    --iseo-space-48: 48px;
+    --iseo-radius-0: 0px;
+    --iseo-radius-4: 4px;
+    --iseo-radius-6: 6px;
+    --iseo-radius-8: 8px;
+    --iseo-radius-12: 12px;
+    --iseo-radius-16: 16px;
+    --iseo-radius-24: 24px;
+    --iseo-radius-32: 32px;
+    --iseo-font-size-12: 12px;
+    --iseo-font-size-13: 13px;
+    --iseo-font-size-14: 14px;
+    --iseo-font-size-16: 16px;
+    --iseo-font-size-18: 18px;
+    --iseo-font-size-20: 20px;
+    --iseo-font-size-24: 24px;
+    --iseo-font-size-32: 32px;
+    --iseo-line-height-tight: 1.25;
+    --iseo-line-height-normal: 1.5;
+    --iseo-line-height-relaxed: 1.65;
+    --iseo-font-weight-normal: 400;
+    --iseo-font-weight-medium: 500;
+    --iseo-font-weight-semibold: 600;
+    --iseo-z-index-base: 0;
+    --iseo-z-index-sticky: 10;
+    --iseo-z-index-popover: 20;
+    --iseo-z-index-modal: 30;
+    --iseo-z-index-toast: 40;
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+    --iseo-base: 150ms;
+    --iseo-press: 150ms;
+    --iseo-indicator: 220ms;
+    --iseo-overlay: 200ms;
+    --iseo-navigation: 280ms;
+    --iseo-reveal: 320ms;
+    --iseo-fade: 180ms;
+    --iseo-scale: 0.98;
+    --iseo-easing: cubic-bezier(.2,0,0,1);
+    --iseo-font-size: 14px;
+    --iseo-font: system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    --iseo-touch: 44px;
+  }
+
+  [data-iseo][data-iseo-theme="dark"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+
+  @media (prefers-color-scheme: dark) {
+  [data-iseo][data-iseo-theme="system"] {
+    color-scheme: dark;
+    --iseo-background: #17191c;
+    --iseo-surface: #1e2126;
+    --iseo-subtle: #24272c;
+    --iseo-border: #33373d;
+    --iseo-control-border: #858b94;
+    --iseo-text: #e9ebef;
+    --iseo-muted: #a4aab3;
+    --iseo-accent: #739bf5;
+    --iseo-danger: #eb8690;
+    --iseo-success: #6bd5a2;
+    --iseo-warning: #e6b66b;
+    --iseo-focus: #e9ebef;
+    --iseo-accent-hover: #8cabfa;
+    --iseo-disabled: #30343b;
+    --iseo-disabled-text: #a4aab3;
+    --iseo-on-accent: #000000;
+  }
+  }
+
+  [data-iseo][data-iseo-preset="precision"] {
+    --iseo-radius: 7px;
+    --iseo-panel: 12px;
+    --iseo-height: 36px;
+    --iseo-space: 12px;
+    --iseo-padding: 20px;
+  }
+
+  [data-iseo][data-iseo-preset="soft"] {
+    --iseo-radius: 12px;
+    --iseo-panel: 17px;
+    --iseo-height: 42px;
+    --iseo-space: 18px;
+    --iseo-padding: 24px;
+  }
+
+  [data-iseo][data-iseo-preset="compact"] {
+    --iseo-radius: 5px;
+    --iseo-panel: 8px;
+    --iseo-height: 32px;
+    --iseo-space: 8px;
+    --iseo-padding: 14px;
+  }
+}
+/* Opt-in, scoped styles: no global resets or unprefixed class selectors. */
+@layer iseo.base,iseo.components;
+@layer iseo.base{
+[data-iseo]{--iseo-button-transition:initial;--iseo-switch-transition:initial;--iseo-thumb-transition:initial;}
+[data-iseo].iseo-surface,[data-iseo] .iseo-surface{background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-muted{color:var(--iseo-muted)}
+[data-iseo] .iseo-number{font-variant-numeric:tabular-nums}
+[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-check):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+}
+@layer iseo.components{
+[data-iseo] .iseo-button,[data-iseo] .iseo-input,[data-iseo] .iseo-select{box-sizing:border-box;min-block-size:var(--iseo-height);font:var(--iseo-font-size)/1.4 var(--iseo-font);border:1px solid var(--iseo-control-border);border-radius:var(--iseo-radius);color:var(--iseo-text);background:var(--iseo-surface);padding:.45em .8em;max-inline-size:100%;}
+[data-iseo] .iseo-button{cursor:pointer;--_press:var(--iseo-press);--_scale:var(--iseo-scale);transition:var(--iseo-button-transition,transform var(--_press) var(--iseo-easing),background-color var(--iseo-base) var(--iseo-easing));font-weight:550}
+[data-iseo] .iseo-button[data-variant="primary"]{background:var(--iseo-accent);color:var(--iseo-on-accent);border-color:transparent}
+[data-iseo] .iseo-button:active:not(:disabled){transform:scale(var(--_scale))}
+[data-iseo] .iseo-button:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-input,[data-iseo] .iseo-select{inline-size:100%;min-inline-size:0}
+[data-iseo] .iseo-input[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] .iseo-check{accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-group{display:grid;gap:var(--iseo-space);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);min-inline-size:0;overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select){min-block-size:max(var(--iseo-touch),var(--iseo-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-button{transition:none;--_scale:1}}
+@media(forced-colors:active){[data-iseo] .iseo-button[data-variant="primary"]{border-color:ButtonText}[data-iseo] .iseo-button:focus-visible{outline-color:Highlight}}
+}
+
+/* First native component batch. Overrides resolve at the control, not via extra JS. */
+@layer iseo.components{
+[data-iseo]{--iseo-button-radius:var(--iseo-radius);--iseo-button-height:var(--iseo-height);--iseo-input-radius:var(--iseo-radius);--iseo-input-height:var(--iseo-height);--iseo-tabs-radius:var(--iseo-radius);--iseo-switch-width:38px;--iseo-switch-height:22px;}
+[data-iseo] .iseo-button{min-block-size:var(--iseo-button-height);border-radius:var(--iseo-button-radius);display:inline-flex;align-items:center;justify-content:center;gap:6px;vertical-align:middle;line-height:1.4}
+[data-iseo] .iseo-button[data-variant="secondary"]{background:var(--iseo-subtle);border-color:transparent}
+[data-iseo] .iseo-button[data-variant="ghost"]{background:transparent;border-color:transparent}
+[data-iseo] .iseo-button[data-variant="danger"]{color:var(--iseo-danger);border-color:currentColor}
+[data-iseo] .iseo-button[data-icon-only]{padding:.3em;min-inline-size:var(--iseo-button-height)}
+@media(hover:hover){[data-iseo] .iseo-button:not(:disabled):not([data-variant="primary"]):hover{background:var(--iseo-subtle)}}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){border-radius:var(--iseo-input-radius);min-block-size:var(--iseo-input-height)}
+[data-iseo] .iseo-textarea{box-sizing:border-box;width:100%;max-width:100%;resize:vertical;min-height:5em;padding:.6em .8em;font:var(--iseo-font-size)/1.5 var(--iseo-font);color:var(--iseo-text);background:var(--iseo-surface);border:1px solid var(--iseo-control-border)}
+[data-iseo] :is(.iseo-textarea,.iseo-select)[aria-invalid="true"]{border-color:var(--iseo-danger)}
+[data-iseo] :is(.iseo-textarea,.iseo-switch,.iseo-tab,.iseo-range,.iseo-radio):focus-visible{outline:2px solid var(--iseo-focus);outline-offset:3px}
+[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea):disabled{background:var(--iseo-disabled);color:var(--iseo-disabled-text);cursor:not-allowed}
+[data-iseo] :is(.iseo-radio,.iseo-range,.iseo-progress){accent-color:var(--iseo-accent)}
+[data-iseo] .iseo-range{max-width:100%}
+[data-iseo] .iseo-switch{appearance:none;box-sizing:border-box;position:relative;display:inline-block;vertical-align:middle;margin:0;width:var(--iseo-switch-width);height:var(--iseo-switch-height);border:1px solid var(--iseo-control-border);border-radius:999px;background:var(--iseo-subtle);cursor:pointer;transition:var(--iseo-switch-transition,background-color var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch::before{content:"";position:absolute;inset-block-start:2px;inset-inline-start:2px;width:calc(var(--iseo-switch-height) - 6px);height:calc(var(--iseo-switch-height) - 6px);border-radius:50%;background:var(--iseo-muted);transition:var(--iseo-thumb-transition,inset-inline-start var(--iseo-base) var(--iseo-easing))}
+[data-iseo] .iseo-switch:checked{background:var(--iseo-accent);border-color:var(--iseo-accent)}
+[data-iseo] .iseo-switch:checked::before{inset-inline-start:calc(var(--iseo-switch-width) - var(--iseo-switch-height) + 2px);background:var(--iseo-on-accent)}
+[data-iseo] .iseo-switch:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-field{display:grid;align-content:start;gap:6px;min-inline-size:0}
+[data-iseo] .iseo-choice{display:flex;align-items:center;gap:8px;min-block-size:var(--iseo-height)}
+[data-iseo] .iseo-stack{display:flex;flex-direction:column;gap:var(--iseo-space);min-inline-size:0}
+[data-iseo] .iseo-inline{display:flex;flex-wrap:wrap;align-items:center;gap:var(--iseo-space)}
+[data-iseo] .iseo-grid{display:grid;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--iseo-space)}
+[data-iseo] .iseo-divider{border:0;border-block-start:1px solid var(--iseo-border);margin:0}
+[data-iseo] .iseo-status{display:inline-flex;align-items:center;gap:6px;font-size:var(--iseo-font-size);color:var(--iseo-muted)}
+[data-iseo] .iseo-status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+[data-iseo] .iseo-status[data-state="success"]{color:var(--iseo-success)}
+[data-iseo] .iseo-status[data-state="warning"]{color:var(--iseo-warning)}
+[data-iseo] .iseo-status[data-state="danger"]{color:var(--iseo-danger)}
+[data-iseo] .iseo-table-wrap{max-inline-size:100%;overflow:auto}
+[data-iseo] .iseo-table{border-collapse:collapse;width:100%;text-align:start;font-variant-numeric:tabular-nums}
+[data-iseo] .iseo-table :is(th,td){padding:8px 10px;text-align:start;border-block-end:1px solid var(--iseo-border);white-space:nowrap}
+[data-iseo] .iseo-table th{font-weight:600;color:var(--iseo-muted)}
+[data-iseo] .iseo-tablist{display:flex;gap:4px;flex-wrap:wrap;border-block-end:1px solid var(--iseo-border)}
+[data-iseo] .iseo-tab{font:inherit;min-block-size:var(--iseo-height);border:0;border-block-end:2px solid transparent;border-radius:var(--iseo-tabs-radius) var(--iseo-tabs-radius) 0 0;background:transparent;color:var(--iseo-muted);padding:6px 12px;cursor:pointer}
+[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:var(--iseo-accent);color:var(--iseo-text);font-weight:600}
+[data-iseo] .iseo-tab:disabled{opacity:.5;cursor:not-allowed}
+[data-iseo] [role="tabpanel"][hidden]{display:none!important}
+@media(pointer:coarse){[data-iseo] :is(.iseo-button,.iseo-input,.iseo-select,.iseo-textarea,.iseo-choice,.iseo-tab){min-block-size:max(var(--iseo-touch),var(--iseo-height))}[data-iseo] .iseo-button{min-block-size:max(var(--iseo-touch),var(--iseo-button-height))}[data-iseo] :is(.iseo-input,.iseo-select,.iseo-textarea){min-block-size:max(var(--iseo-touch),var(--iseo-input-height))}[data-iseo] .iseo-button[data-icon-only]{min-inline-size:max(var(--iseo-touch),var(--iseo-button-height))}}
+@media(prefers-reduced-motion:reduce){[data-iseo] .iseo-switch,[data-iseo] .iseo-switch::before{transition:none}}
+@media(forced-colors:active){[data-iseo] .iseo-switch{appearance:auto;width:auto;height:auto}[data-iseo] .iseo-switch::before{display:none}[data-iseo] .iseo-tab[aria-selected="true"]{border-block-end-color:Highlight}}
+}
+@layer iseo.components{
+[data-iseo]{--iseo-dialog-radius:var(--iseo-panel);--iseo-popover-radius:var(--iseo-radius);--iseo-overlay-width:420px;}
+[data-iseo] .iseo-dialog{box-sizing:border-box;width:min(var(--iseo-overlay-width),calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;border:1px solid var(--iseo-border);border-radius:var(--iseo-dialog-radius);padding:var(--iseo-padding);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);}
+[data-iseo] .iseo-dialog::backdrop{background:rgb(0 0 0 / .42)}
+[data-iseo] .iseo-sheet{margin:0 0 0 auto;height:100%;max-height:100%;border-radius:var(--iseo-dialog-radius) 0 0 var(--iseo-dialog-radius);}
+@media(max-width:600px){[data-iseo] .iseo-sheet{margin:auto 0 0;width:100%;max-width:100%;height:auto;max-height:85%;border-radius:var(--iseo-dialog-radius) var(--iseo-dialog-radius) 0 0}}
+[data-iseo] .iseo-popover{box-sizing:border-box;position:fixed;inset:auto;margin:0;z-index:var(--iseo-z-index-popover);max-width:calc(100% - 16px);max-height:calc(100% - 16px);overflow:auto;padding:8px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font);box-shadow:0 5px 18px #0002;}
+[data-iseo] .iseo-popover[data-iseo-exiting]{pointer-events:none;}
+[data-iseo] .iseo-popover[hidden],[data-iseo] .iseo-tooltip[hidden]{display:none!important}
+[data-iseo] .iseo-menuitem{display:block;width:100%;text-align:start;border:0;background:transparent;color:inherit;font:inherit;padding:8px 12px;border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-menuitem:is(:hover,:focus-visible){background:var(--iseo-subtle);outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-menuitem:disabled{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-tooltip-anchor{position:relative;display:inline-flex}
+[data-iseo] .iseo-tooltip{position:absolute;z-index:var(--iseo-z-index-popover);inset-block-start:100%;inset-inline-start:0;width:max-content;max-width:min(240px,70vw);padding:6px 10px;border:1px solid var(--iseo-border);border-radius:var(--iseo-popover-radius);background:var(--iseo-surface);color:var(--iseo-text);font:var(--iseo-font-size)/1.4 var(--iseo-font);}
+[data-iseo] .iseo-segmented{display:inline-flex;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-subtle)}
+[data-iseo] .iseo-segment{position:relative;display:inline-flex;align-items:center;min-height:var(--iseo-height);border-radius:var(--iseo-radius);cursor:pointer;}
+[data-iseo] .iseo-segment input{position:absolute;opacity:0;width:1px;height:1px;}
+[data-iseo] .iseo-segment span{display:flex;align-items:center;align-self:stretch;padding:0 12px;border-radius:inherit;}
+[data-iseo] .iseo-segment input:checked+span{background:var(--iseo-surface);color:var(--iseo-text);box-shadow:0 1px 3px #0002}
+[data-iseo] .iseo-segment input:focus-visible+span{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-segment input:disabled+span{opacity:.55;cursor:not-allowed}
+[data-iseo] .iseo-nav{display:flex;gap:4px;flex-wrap:wrap;}
+[data-iseo] .iseo-nav[data-orientation=vertical]{flex-direction:column;align-items:stretch;}
+[data-iseo] .iseo-nav a{display:flex;align-items:center;min-height:var(--iseo-height);padding:0 12px;color:var(--iseo-muted);text-decoration:none;border-radius:var(--iseo-radius);}
+[data-iseo] .iseo-nav a[aria-current=page]{background:var(--iseo-subtle);color:var(--iseo-text);font-weight:600;}
+[data-iseo] .iseo-nav a:focus-visible{outline:2px solid var(--iseo-focus);outline-offset:-2px}
+[data-iseo] .iseo-toast:not(:empty){padding:10px 14px;border:1px solid var(--iseo-border);border-radius:var(--iseo-radius);background:var(--iseo-surface);color:var(--iseo-text);overflow-wrap:anywhere;}
+@media(pointer:coarse){[data-iseo] :is(.iseo-menuitem,.iseo-segment,.iseo-nav a){min-height:max(var(--iseo-touch),var(--iseo-height))}}
+}
+@layer iseo.components {
+[data-iseo] .iseo-card{box-sizing:border-box;min-inline-size:0;background:var(--iseo-surface);border:1px solid var(--iseo-border);border-radius:var(--iseo-panel);padding:var(--iseo-padding)}
+[data-iseo] .iseo-container{box-sizing:border-box;width:100%;max-inline-size:var(--iseo-container-width,72rem);margin-inline:auto;padding-inline:var(--iseo-padding)}
+[data-iseo] .iseo-settings-row{display:flex;align-items:center;justify-content:space-between;gap:var(--iseo-space);padding-block:var(--iseo-space);min-inline-size:0;overflow-wrap:anywhere}
+[data-iseo] .iseo-settings-row+.iseo-settings-row{border-block-start:1px solid var(--iseo-border)}
+[data-iseo] .iseo-empty{text-align:center;padding:var(--iseo-padding);color:var(--iseo-muted);overflow-wrap:anywhere}
+[data-iseo] .iseo-skeleton{display:block;min-block-size:1em;background:var(--iseo-subtle);border-radius:var(--iseo-radius)}
+[data-iseo] .iseo-loading{display:inline-flex;align-items:center;gap:8px;color:var(--iseo-muted)}
+[data-iseo] .iseo-loading::before{content:"";width:.8em;height:.8em;border:2px solid currentColor;border-inline-end-color:transparent;border-radius:50%}
+}
+
+body{margin:24px;background:var(--iseo-background);color:var(--iseo-text);font:var(--iseo-font-size)/1.5 var(--iseo-font)}main{max-width:480px;margin:auto}dialog h2{font-size:18px;margin:0 0 8px}dialog p{margin:0 0 20px}</style><link href="../shell-foundation.css" rel="stylesheet"/><script src="../preferences-init.js"></script><link href="../polish42.css" rel="stylesheet"/><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../shell-delivery.css" rel="stylesheet"/><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">跳到正文</a><div class="site47-shell" data-iseo=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI 首页" class="brand" data-brand-version="orbit-v0.1" href="../index.zh-CN.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="搜索" class="site53-search" href="../search.zh-CN.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="网站导航与偏好设置" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="主导航" class="site-nav" id="site47-nav"><a href="../index.zh-CN.html">首页</a><a href="../docs/index.zh-CN.html">文档</a><a aria-current="page" href="../playground.zh-CN.html">组件</a><a href="../api-reference.zh-CN.html">API</a><a href="../search.zh-CN.html">站内搜索</a><a href="../release-status.zh-CN.html">版本</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="语言" class="preference-pill language-pill"><a aria-current="page" aria-label="简体中文" data-shared-anchors="alert appearance-dark appearance-light appearance-system confirm description main result safe site47-nav site47-preferences title trigger" href="alert-dialog.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-label="English" data-shared-anchors="alert appearance-dark appearance-light appearance-system confirm description main result safe site47-nav site47-preferences title trigger" href="alert-dialog.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="外观" class="preference-pill appearance-pill"><input aria-label="浅色" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="浅色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="深色" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="深色"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="跟随系统" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="跟随系统"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame"><p class="site40-demo-note">交互演示 · 可自由调整参数。演示主题与网站主题相互独立。</p><main id="main" tabindex="-1"><h1>AlertDialog</h1><p>原生确认对话框，打开后将焦点放在安全选项上。仅供演示。</p><button class="iseo-button" data-variant="danger" id="trigger" type="button">移除示例</button><p id="result" role="status"></p></main><footer class="wrap foot site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · 私有预览版<a href="../release-status.zh-CN.html">版本信息</a></footer><dialog aria-describedby="description" aria-labelledby="title" aria-modal="true" class="iseo-dialog" id="alert" role="alertdialog"><h2 id="title">确定移除示例？</h2><p id="description">此操作仅影响当前演示。</p><div class="iseo-inline"><button autofocus="" class="iseo-button" data-iseo-close="" id="safe" type="button">取消</button><button class="iseo-button" data-variant="danger" id="confirm" type="button">移除</button></div></dialog></div><script>// Explicit mounts; no document listeners while closed. Native dialog is required for modality.
+const mounts=new WeakSet();
+const popoverTriggers=new WeakSet();
+// The most recently opened owner handles focusless Escape (e.g. WebKit pointer input).
+// Keep only open owners, scoped by document; no permanent document listeners.
+const openPopoverOwners=new WeakMap();
+function addPopoverOwner(doc,panel){let owners=openPopoverOwners.get(doc);if(!owners){owners=new Set();openPopoverOwners.set(doc,owners)}owners.add(panel);}
+function removePopoverOwner(doc,panel){const owners=openPopoverOwners.get(doc);if(!owners)return;owners.delete(panel);if(!owners.size)openPopoverOwners.delete(doc);}
+function ownsFocuslessEscape(doc,panel,trigger){const focused=doc.activeElement;if(focused!==doc.body&&focused!==doc.documentElement&&focused!==null)return false;const owners=openPopoverOwners.get(doc);if(!owners||[...owners].pop()!==panel)return false;
+ // Do not steal Escape from an unrelated open dialog, even when focus is BODY.
+ // Conservative on engines without :modal: treat open dialogs as potential modals.
+ let dialogs;try{dialogs=doc.querySelectorAll('dialog:modal')}catch{dialogs=doc.querySelectorAll('dialog[open]')}
+ return [...dialogs].every(d=>d.contains(panel)&&d.contains(trigger));
+}
+function own(el,fn){if(!el?.closest?.('[data-iseo]')||mounts.has(el))throw Error('Invalid or mounted overlay');mounts.add(el);return ()=>{mounts.delete(el);fn()};}
+// Motion is opt-in to preserve the synchronous default close contract.
+function mountDialog(dialog,{motion=false}={}){
+ if(dialog?.tagName!=='DIALOG'||typeof dialog.showModal!=='function')throw Error('Native modal dialog unavailable');
+ if(!dialog.hasAttribute('aria-label')&&!dialog.hasAttribute('aria-labelledby'))throw Error('Dialog needs an accessible name');
+ if(dialog.open)throw Error('Mount a closed dialog');
+ const life=new AbortController(),win=dialog.ownerDocument.defaultView,media=win.matchMedia('(prefers-reduced-motion: reduce)');let disposed=false,returnTo=null,animation=null,closing=false,pendingValue='';
+ const release=own(dialog,()=>life.abort());
+ function restore(){const t=returnTo;returnTo=null;if(t?.isConnected)t.focus({preventScroll:true});}
+ function cancel(){const a=animation;animation=null;a?.cancel();}
+ function finishClose(value){cancel();closing=false;if(dialog.open)dialog.close(String(value));restore();}
+ function timing(){const c=win.getComputedStyle(dialog),v=c.getPropertyValue('--iseo-overlay').trim();return {duration:motion&&!media.matches&&parseFloat(c.getPropertyValue('--iseo-base'))!==0&&/^\d+(\.\d+)?ms$/.test(v)&&typeof dialog.animate==='function'?Math.min(800,parseFloat(v)):0,easing:c.getPropertyValue('--iseo-easing').trim()||'ease'};}
+ function hiddenFrame(){const sheet=dialog.classList.contains('iseo-sheet');return {opacity:0,transform:sheet?(win.innerWidth<=600?'translateY(24px)':'translateX(24px)'):'translateY(6px) scale(.98)'};}
+ function run(exit,from){const t=timing();cancel();if(!t.duration){if(exit)finishClose(pendingValue);return;}let a;try{a=dialog.animate([from,exit?hiddenFrame():{opacity:1,transform:'none'}],{...t,fill:'both'})}catch{if(exit)finishClose(pendingValue);return;}animation=a;a.finished.then(()=>{if(animation!==a)return;if(exit)finishClose(pendingValue);else cancel()}).catch(()=>{});}
+ function current(){const c=win.getComputedStyle(dialog);return {opacity:c.opacity,transform:c.transform};}
+ function close(value=''){if(disposed||!dialog.open||closing)return false;pendingValue=value;closing=true;run(true,current());return true;}
+ function onReduced(){if(media.matches)settleMotion();}
+ function settleMotion(){if(closing)finishClose(pendingValue);else cancel();}
+ if(motion){media.addEventListener?.('change',onReduced);dialog.addEventListener('cancel',e=>{e.preventDefault();close()},{signal:life.signal});}
+ dialog.addEventListener('close',()=>{if(!dialog.open){closing=false;cancel();restore()}},{signal:life.signal});
+ dialog.addEventListener('click',e=>{if(e.target.closest('[data-iseo-close]')?.closest('dialog')===dialog)close()},{signal:life.signal});
+ return {open(trigger=dialog.ownerDocument.activeElement){if(disposed)return false;if(dialog.open){if(!closing)return false;const from=current();closing=false;run(false,from);return true;}returnTo=trigger;dialog.returnValue='';try{dialog.showModal()}catch(e){returnTo=null;throw e}if(motion)run(false,hiddenFrame());return true;},close,settleMotion,dispose(){if(disposed)return;disposed=true;finishClose(closing?pendingValue:'');media.removeEventListener?.('change',onReduced);release()}};
+}
+// Popover and menu share positioning; top layer when available, fixed fallback otherwise.
+// Consumer must avoid transformed/clipping ancestors on fallback.
+function mountPopover(trigger,panel,{menu=false,forceFallback=false,motion=false}={}){
+ if(!trigger?.matches('button')||popoverTriggers.has(trigger)||!panel?.id||trigger.ownerDocument.getElementById(panel.id)!==panel||trigger.closest('[data-iseo]')!==panel.closest('[data-iseo]')||panel.contains(trigger))throw Error('Invalid popover relationship');
+ if(menu&&panel.getAttribute('role')!=='menu')throw Error('Menu requires role=menu');
+ const doc=panel.ownerDocument,win=doc.defaultView,life=new AbortController(),media=win.matchMedia('(prefers-reduced-motion: reduce)');let active=null,raf=0,disposed=false,opened=false,closing=false,animation=null,search='',searchAt=0;
+ const release=own(panel,()=>{life.abort();popoverTriggers.delete(trigger)});popoverTriggers.add(trigger);const native=!forceFallback&&typeof panel.showPopover==='function';
+ if(native)panel.setAttribute('popover','manual');else panel.removeAttribute('popover');panel.hidden=true;
+ trigger.setAttribute('aria-controls',panel.id);trigger.setAttribute('aria-expanded','false');if(menu)trigger.setAttribute('aria-haspopup','menu');
+ const items=()=>[...panel.querySelectorAll('[role=menuitem]')].filter(x=>!x.disabled&&x.getAttribute('aria-disabled')!=='true'&&!x.closest('[hidden]'));
+ if(menu)panel.querySelectorAll('[role=menuitem]').forEach(x=>x.tabIndex=-1);
+ function position(){raf=0;if(!opened)return;const a=trigger.getBoundingClientRect(),width=panel.offsetWidth,height=panel.offsetHeight,pad=8,gap=6,w=win.innerWidth,h=win.innerHeight;const rtl=win.getComputedStyle(trigger).direction==='rtl';const below=a.bottom+gap+height<=h-pad||a.top-gap-height<pad;panel.style.left=Math.max(pad,Math.min(rtl?a.right-width:a.left,w-pad-width))+'px';panel.style.top=Math.max(pad,Math.min(below?a.bottom+gap:a.top-gap-height,h-pad-height))+'px';panel.dataset.iseoSide=below?'bottom':'top';}
+ function schedule(){if(opened&&!raf)raf=win.requestAnimationFrame(position)}
+ function stopActive(){active?.abort();active=null;if(raf){win.cancelAnimationFrame(raf);raf=0;}}
+ function cancel(){const a=animation;animation=null;a?.cancel();}
+ function finishClose(){cancel();closing=false;if(native&&panel.matches(':popover-open'))panel.hidePopover();panel.hidden=true;if(motion&&'inert' in panel)panel.inert=false;panel.removeAttribute('data-iseo-exiting');}
+ function timing(){const c=win.getComputedStyle(panel),v=c.getPropertyValue('--iseo-overlay').trim();return {duration:motion&&!media.matches&&'inert' in panel&&parseFloat(c.getPropertyValue('--iseo-base'))!==0&&/^\d+(\.\d+)?ms$/.test(v)&&typeof panel.animate==='function'?Math.min(800,parseFloat(v)):0,easing:c.getPropertyValue('--iseo-easing').trim()||'ease'};}
+ function hiddenFrame(){return {opacity:0,transform:panel.dataset.iseoSide==='top'?'translateY(4px)':'translateY(-4px)'};}
+ function current(){const c=win.getComputedStyle(panel);return {opacity:c.opacity,transform:c.transform};}
+ function run(exit,from){const t=timing();cancel();if(!t.duration){if(exit)finishClose();return;}let a;try{a=panel.animate([from,exit?hiddenFrame():{opacity:1,transform:'none'}],{...t,fill:'both'})}catch{if(exit)finishClose();return;}animation=a;a.finished.then(()=>{if(animation!==a)return;if(exit)finishClose();else cancel()}).catch(()=>{});}
+ function settleMotion(){if(closing)finishClose();else cancel();}
+ function onReduced(){if(media.matches)settleMotion();}
+ if(motion)media.addEventListener?.('change',onReduced);
+ function close({restore=false}={}){if(!opened)return false;const from=motion?current():null;opened=false;removePopoverOwner(doc,panel);stopActive();trigger.setAttribute('aria-expanded','false');if((restore||(motion&&panel.contains(doc.activeElement)))&&trigger.isConnected)trigger.focus({preventScroll:true});closing=true;if(motion&&'inert' in panel){panel.inert=true;panel.setAttribute('data-iseo-exiting','');}run(true,from);return true;}
+ function open(last=false){if(disposed||opened||trigger.disabled)return false;const reversing=closing,from=reversing?current():null;closing=false;opened=true;search='';searchAt=0;panel.hidden=false;if(motion&&'inert' in panel)panel.inert=false;panel.removeAttribute('data-iseo-exiting');if(native&&!panel.matches(':popover-open')){try{panel.showPopover()}catch(e){opened=false;finishClose();throw e}}trigger.setAttribute('aria-expanded','true');addPopoverOwner(doc,panel);position();active=new AbortController();const opt={signal:active.signal};doc.addEventListener('pointerdown',e=>{if(!panel.contains(e.target)&&!trigger.contains(e.target))close()},{...opt,capture:true});doc.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.defaultPrevented&&!e.isComposing&&(panel.contains(doc.activeElement)||doc.activeElement===trigger||ownsFocuslessEscape(doc,panel,trigger))){e.preventDefault();close({restore:true})}},opt);doc.addEventListener('focusin',e=>{if(!panel.contains(e.target)&&!trigger.contains(e.target))close()},opt);win.addEventListener('resize',schedule,opt);doc.addEventListener('scroll',schedule,{...opt,capture:true,passive:true});if(motion)run(false,from||hiddenFrame());if(menu){const list=items();(last?list[list.length-1]:list[0])?.focus({preventScroll:true})}return true;}
+ trigger.addEventListener('click',()=>opened?close({restore:true}):open(),{signal:life.signal});
+ if(menu){trigger.addEventListener('keydown',e=>{if(['ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();open(e.key==='ArrowUp')}},{signal:life.signal});panel.addEventListener('keydown',e=>{if(!opened)return;const list=items(),i=list.indexOf(doc.activeElement);if(e.key==='Tab'){close({restore:true});return}if(!list.length)return;let n;if(e.key==='Home')n=0;else if(e.key==='End')n=list.length-1;else if(e.key==='ArrowDown')n=(i+1)%list.length;else if(e.key==='ArrowUp')n=i<0?list.length-1:(i-1+list.length)%list.length;else if(e.key.length===1&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.isComposing&&e.key!==' '){const now=win.performance.now(),key=e.key.toLocaleLowerCase();search=now-searchAt>500?key:search+key;searchAt=now;const q=[...search].every(c=>c===key)?key:search;const ordered=list.slice(i+1).concat(list.slice(0,i+1));const match=ordered.find(x=>(x.getAttribute('aria-label')||x.textContent||'').trim().toLocaleLowerCase().startsWith(q));if(match){e.preventDefault();match.focus({preventScroll:true})}return}else return;e.preventDefault();list[n]?.focus({preventScroll:true})},{signal:life.signal});panel.addEventListener('click',e=>{const item=e.target.closest('[role=menuitem]');if(item&&items().includes(item))close({restore:true})},{signal:life.signal});}
+ if(native)panel.addEventListener('toggle',()=>{if(!panel.matches(':popover-open')){if(opened)close();if(closing)finishClose()}},{signal:life.signal});
+ return {open,close,settleMotion,dispose(){if(disposed)return;disposed=true;close({restore:panel.contains(doc.activeElement)});finishClose();stopActive();media.removeEventListener?.('change',onReduced);release()}};
+}
+// Non-interactive tooltip. Description is author-supplied and must not contain controls.
+function mountTooltip(trigger,tip){
+ if(!tip?.id||tip.ownerDocument.getElementById(tip.id)!==tip||trigger?.ownerDocument!==tip.ownerDocument||tip.getAttribute('role')!=='tooltip'||!trigger?.closest('[data-iseo]')||trigger.closest('[data-iseo]')!==tip.closest('[data-iseo]')||tip.querySelector('button,a,input,select,textarea,[tabindex]'))throw Error('Invalid tooltip');
+ const life=new AbortController();const release=own(tip,()=>life.abort());let hovered=false,focused=false,tipHover=false,dismissed=false,timer=0,active=null,disposed=false;
+ const doc=tip.ownerDocument,win=doc.defaultView;const old=trigger.getAttribute('aria-describedby'),originalIds=(old||'').split(/\s+/).filter(Boolean),ownedId=tip.id,added=!originalIds.includes(ownedId);trigger.setAttribute('aria-describedby',[...new Set(originalIds.concat(ownedId))].join(' '));tip.hidden=true;
+ function hide(){clearTimeout(timer);timer=0;tip.hidden=true;active?.abort();active=null;}
+ function show(){clearTimeout(timer);if(dismissed||!tip.hidden)return;tip.hidden=false;active=new AbortController();doc.addEventListener('keydown',e=>{if(e.key==='Escape'){dismissed=true;hide()}},{signal:active.signal});}
+ function update(){if(hovered||focused||tipHover){if(!dismissed)show()}else{dismissed=false;clearTimeout(timer);timer=setTimeout(hide,100)}}
+ const on=(el,type,fn)=>el.addEventListener(type,fn,{signal:life.signal});on(trigger,'pointerenter',()=>{hovered=true;update()});on(trigger,'pointerleave',()=>{hovered=false;update()});on(trigger,'focus',()=>{focused=true;update()});on(trigger,'blur',()=>{focused=false;update()});on(tip,'pointerenter',()=>{tipHover=true;update()});on(tip,'pointerleave',()=>{tipHover=false;update()});
+ return {dispose(){if(disposed)return;disposed=true;hide();release();if(added){const ids=(trigger.getAttribute('aria-describedby')||'').split(/\s+/).filter(x=>x&&x!==ownedId);if(ids.length)trigger.setAttribute('aria-describedby',ids.join(' '));else trigger.removeAttribute('aria-describedby')}}};
+}
+
+const alertPanel=document.getElementById('alert'),trigger=document.getElementById('trigger'),result=document.getElementById('result');const api=mountDialog(alertPanel);trigger.onclick=()=>api.open(trigger);document.getElementById('confirm').onclick=()=>api.close('confirmed');alertPanel.addEventListener('close',()=>{result.textContent=alertPanel.returnValue==='confirmed'?'示例已移除。':'已取消。'});window.alertApi=api;</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script></body></html>

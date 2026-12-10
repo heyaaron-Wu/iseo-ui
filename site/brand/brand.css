@@ -1,0 +1,12 @@
+:root {
+  --iseo-brand-lake-blue: #3459D4;
+  --iseo-brand-lake-teal: #159D90;
+  --iseo-brand-ink: #101828;
+  --iseo-brand-mineral-gray: #667085;
+  --iseo-brand-light-gray: #E4E7EC;
+  --iseo-brand-mist: #F7F8FA;
+}
+[data-theme="dark"] {
+  --iseo-brand-lake-blue: #7492FF;
+  --iseo-brand-lake-teal: #3DC9B6;
+}

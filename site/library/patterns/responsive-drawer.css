@@ -1,0 +1,89 @@
+/* Native dialog provides modality; this stylesheet provides only geometry and material. */
+html[data-iseo-drawer-open] { overflow: hidden; }
+
+[data-iseo] .iseo-responsive-drawer {
+  box-sizing: border-box;
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  inline-size: min(var(--iseo-drawer-width, 340px), calc(100% - 24px));
+  block-size: 100dvh;
+  max-inline-size: 100%;
+  max-block-size: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-left: 1px solid var(--iseo-border, #d9dde1);
+  border-radius: var(--iseo-drawer-radius, 12px) 0 0 var(--iseo-drawer-radius, 12px);
+  background-color: var(--iseo-surface, Canvas);
+  color: var(--iseo-text, CanvasText);
+  font: inherit;
+}
+
+.iseo-responsive-drawer[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.iseo-responsive-drawer-head {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 18px 12px;
+  border-block-end: 1px solid var(--iseo-border, #d9dde1);
+}
+
+.iseo-responsive-drawer-scroll {
+  flex: 1;
+  min-block-size: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px 12px 16px;
+}
+
+[data-iseo] .iseo-responsive-drawer::backdrop {
+  background-color: var(--iseo-drawer-shade, rgb(16 24 40 / 28%));
+  backdrop-filter: var(--iseo-drawer-filter, blur(var(--iseo-drawer-blur, 6px)));
+}
+
+[data-iseo] .iseo-responsive-drawer[data-iseo-drawer-content-blur]::backdrop { backdrop-filter: none; }
+
+html[data-iseo-drawer-open]:not([data-iseo-drawer-material="solid"]) [data-iseo-drawer-background] {
+  filter: blur(var(--iseo-drawer-blur, 6px));
+}
+
+[data-iseo-drawer-material="solid"] .iseo-responsive-drawer::backdrop {
+  background-color: var(--iseo-drawer-solid-shade, rgb(16 24 40 / 56%));
+  backdrop-filter: none;
+}
+
+@media (max-width: 600px) {
+  [data-iseo] .iseo-responsive-drawer {
+    inset: auto 0 0;
+    inline-size: 100%;
+    block-size: auto;
+    max-block-size: 85dvh;
+    border: 1px solid var(--iseo-border, #d9dde1);
+    border-radius: var(--iseo-drawer-mobile-radius, 16px) var(--iseo-drawer-mobile-radius, 16px) 0 0;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  [data-iseo] .iseo-responsive-drawer::backdrop {
+    background-color: var(--iseo-drawer-solid-shade, rgb(16 24 40 / 56%));
+    backdrop-filter: none;
+  }
+}
+
+@media (forced-colors: active) {
+  [data-iseo] .iseo-responsive-drawer::backdrop {
+    background-color: Canvas;
+    backdrop-filter: none;
+  }
+}
+
+@media (forced-colors: active), (prefers-reduced-transparency: reduce) {
+  html[data-iseo-drawer-open] [data-iseo-drawer-background] { filter: none; }
+}

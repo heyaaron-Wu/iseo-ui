@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+
+<html data-adaptive53-capable="" data-iseo-ambience="neutral" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-rc1-advanced="" data-site40-legacy="true" data-site55-demo="data-workbench" data-theme="light" lang="en"><head><script src="../preferences-init.js"></script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Iseo UI · Data &amp; interaction workbench</title><style>:root{color-scheme:light;--paper:#f6f7f3;--ink:#1b2d25;--muted:#54665d;--line:#d6ded6;--green:#215a47;--surface:#fff}
+:root[data-theme=dark]{color-scheme:dark;--paper:#151d19;--ink:#e9f0eb;--muted:#a7b9ad;--line:#35453b;--green:#9ad3b4;--surface:#1e2922}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:4px}button:disabled{cursor:not-allowed}.wrap{max-width:1100px;margin:auto;padding-inline:28px}.mast{display:flex;align-items:center;gap:20px;justify-content:space-between;min-height:72px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:21px;font-weight:700;letter-spacing:-.055em;text-decoration:none}.brand svg{width:25px;height:25px;color:var(--green)}.mast nav{display:flex;gap:22px;align-items:center}.mast nav a{font-size:14px;color:var(--ink);text-decoration:none}.mast nav a:hover{text-decoration:underline}.plain{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 12px;border-radius:7px}.hero{padding-block:64px 56px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:48px}.kicker{font-size:11px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:0 0 14px}.hero h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.07em;line-height:1.04;font-weight:650;margin:0 0 20px}.lede{max-width:530px;color:var(--muted);font-size:18px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.primary{display:inline-block;padding:11px 17px;background:var(--green);color:var(--paper);text-decoration:none;border-radius:8px;font-weight:650;font-size:14px}.hero-art{border:1px solid var(--line);background:var(--surface);padding:24px;border-radius:14px}.art-top{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.art-big{font-size:clamp(38px,6vw,62px);line-height:1.2;letter-spacing:-.06em;font-weight:650;margin:20px 0 4px;color:var(--green)}.art-line{height:5px;background:var(--line);border-radius:3px;margin:14px 0}.art-line i{display:block;height:100%;width:66%;background:var(--green);border-radius:3px}.fine{font-size:12px;color:var(--muted)}.section{border-top:1px solid var(--line);padding-block:34px 48px}.section h2{font-size:clamp(26px,4vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;margin:0 0 12px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.section-heading p{margin:0;color:var(--muted)}.filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0}.filter label{font-size:13px}.filter input,.filter select,.field input,.field select{min-height:40px;border:1px solid var(--line);border-radius:7px;padding:8px 10px;background:var(--surface);color:var(--ink);min-width:0}.filter input{flex:1;min-width:150px}.directory{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.directory li{border-bottom:1px solid var(--line);min-width:0}.directory li[hidden]{display:none}.directory a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:var(--ink);padding:13px 0;align-items:center}.directory a:hover .name{text-decoration:underline}.directory .name{font-weight:600;font-size:15px}.directory small{display:block;font-size:12px;color:var(--muted);margin-top:2px}.directory .arrow{color:var(--green)}.foot{padding-block:22px 40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.skip{position:absolute;left:10px;top:-70px;background:var(--surface);padding:10px;z-index:10}.skip:focus{top:10px}.data-head{padding-block:42px 30px}.data-head h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.055em;line-height:1.12;margin:0 0 10px}.data-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding-bottom:48px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0;--iseo-accent:var(--green);--iseo-subtle:var(--paper);--iseo-border:var(--line)}.panel h2{margin:0 0 8px;font-size:24px;letter-spacing:-.035em}.panel p{color:var(--muted)}.field{display:grid;gap:6px;margin:16px 0;font-size:14px}.field input,.field select{width:100%}.result{display:block;border-top:1px solid var(--line);margin:22px 0;padding:18px 0;font-size:18px;overflow-wrap:anywhere}.result strong{display:block;font-size:30px;letter-spacing:-.05em;color:var(--green)}.result span{font-size:13px;color:var(--muted)}.result[data-invalid]{font-size:14px;color:var(--ink)}.back{font-size:14px}.muted{color:var(--muted)}
+@media(max-width:750px){.wrap{padding-inline:18px}.mast{gap:10px;min-height:64px}.mast nav{gap:12px}.mast nav a{font-size:12px}.hero{grid-template-columns:1fr;gap:25px;padding-block:45px 35px}.hero h1{font-size:clamp(44px,10vw,64px)}.data-grid{grid-template-columns:1fr;gap:16px}.section{padding-block:26px 36px}.panel{padding:16px}.directory{grid-template-columns:1fr}.hero-art{padding:20px}}
+@media(max-width:380px){.mast nav{gap:8px}.mast nav a{font-size:11px}.brand{font-size:18px;gap:6px}.brand svg{width:20px;height:20px}.mast .plain{font-size:12px;padding:6px 8px}.panel{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+</style><style>/* Independent data presentation primitives. */
+[data-iseo-data] .iseo-data-chart{display:grid;gap:14px;margin-block:20px}
+[data-iseo-data] .iseo-data-row{display:grid;grid-template-columns:minmax(64px,1fr) minmax(40px,2fr) minmax(62px,auto);gap:10px;align-items:center;font-size:14px}
+[data-iseo-data] .iseo-data-track{block-size:12px;overflow:hidden;border:1px solid var(--iseo-border,#d8ded9);border-radius:3px;background:var(--iseo-subtle,#eceeea)}
+[data-iseo-data] .iseo-data-bar{block-size:100%;background:var(--iseo-accent,#215a47);transition:width 160ms ease-out}
+[data-iseo-data] .iseo-data-number,[data-iseo-data] output{font-variant-numeric:tabular-nums}
+[data-iseo-data] .iseo-data-table{inline-size:100%;border-collapse:collapse;font-size:13px;text-align:start}
+[data-iseo-data] .iseo-data-table caption{text-align:start;font-weight:600;padding-block:12px}
+[data-iseo-data] .iseo-data-table :is(th,td){padding:9px 6px;border-block-end:1px solid var(--iseo-border,#d8ded9);text-align:start;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-data-table :is(th:last-child,td:last-child){text-align:end}
+[data-iseo-data] .iseo-series{min-inline-size:0;margin-block:16px;margin-inline:0}
+[data-iseo-data] .iseo-series svg{display:block;inline-size:100%;block-size:auto;max-block-size:240px}
+[data-iseo-data] .iseo-series figcaption{font-size:13px;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-series summary{font-size:13px;padding-block:8px;cursor:pointer}
+[data-iseo-data] .iseo-series-label{font:9px system-ui,sans-serif;fill:currentColor}
+[data-iseo-data] .iseo-series-axis{stroke:currentColor;stroke-opacity:.35;stroke-width:1}
+[data-iseo-data] .iseo-series-line{fill:none;stroke:var(--iseo-accent,#215a47);stroke-width:2;stroke-linejoin:round}
+[data-iseo-data] :is(.iseo-series-point,.iseo-series-bar){fill:var(--iseo-accent,#215a47)}
+[data-iseo-data] .iseo-grid label{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+[data-iseo-data] .iseo-grid input{flex:1;min-inline-size:0;max-inline-size:100%;padding:8px;border:1px solid var(--iseo-border,#d8ded9);border-radius:6px;background:transparent;color:inherit;font:inherit}
+[data-iseo-data] .iseo-grid-scroll{max-inline-size:100%;overflow:auto;margin-block:12px}
+[data-iseo-data] .iseo-grid button{padding:6px 9px;border:1px solid var(--iseo-border,#d8ded9);border-radius:5px;background:transparent;color:inherit;font:inherit}
+[data-iseo-data] .iseo-grid th[aria-sort=ascending] button::after{content:' ↑'}[data-iseo-data] .iseo-grid th[aria-sort=descending] button::after{content:' ↓'}
+[data-iseo-data] .iseo-grid-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+[data-iseo-data] .iseo-grid button:disabled{opacity:.55}
+[data-iseo-data] .iseo-task-list ul{list-style:none;padding:0;margin-block:12px}
+[data-iseo-data] .iseo-task-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding-block:12px;border-block-end:1px solid var(--iseo-border,#d8ded9);font-size:13px;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-task-list li p{grid-column:1/-1;margin:0}[data-iseo-data] .iseo-task-list progress{inline-size:100%;align-self:center;accent-color:var(--iseo-accent,#215a47)}
+@media (prefers-reduced-motion:reduce){[data-iseo-data] .iseo-data-bar{transition:none}}
+@media (forced-colors:active){[data-iseo-data] .iseo-data-bar{background:Highlight;forced-color-adjust:none}}
+@media (forced-colors:active) {
+  [data-iseo-data] .iseo-series-line { stroke: CanvasText; }
+  [data-iseo-data] :is(.iseo-series-point, .iseo-series-bar) { fill: Highlight; }
+}
+
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-bottom:48px}.work-grid fieldset{border:0;margin:0;padding:0;min-width:0}.work-grid fieldset[hidden]{display:none}.work-grid legend{font-size:12px;font-weight:650}.work-grid .actions{gap:8px}.work-grid .plain{font-size:13px}.work-grid .plain:disabled{opacity:.45}.work-grid output{display:block;overflow-wrap:anywhere;margin-top:16px;font-size:14px}.work-grid label{font-size:13px}.work-grid .panel{align-self:start}.work-grid .panel .fine{font-size:12px}.work-grid progress{height:9px}.work-grid .panel h2{font-size:24px}@media(max-width:750px){.work-grid{grid-template-columns:1fr;gap:16px}}
+</style><link href="../shell-foundation.css" rel="stylesheet"/><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../core/candidate/foundation.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../library/patterns/adaptive-pane.css" rel="stylesheet"/><link href="../adaptive54.css" rel="stylesheet"/><link href="../adaptive55.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/data/interaction.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../delivery-ux.css" rel="stylesheet"/><link href="../rc1-advanced.css" rel="stylesheet"/>
+<link href="../final-ux-rc1.css" rel="stylesheet"/><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">Skip to content</a><div class="site47-shell" data-iseo="" data-iseo-drawer-background=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI home" class="brand" data-brand-version="orbit-v0.1" href="../index.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="Search" class="site53-search" href="../search.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="Site navigation and preferences" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="Main navigation" class="site-nav" id="site47-nav"><a href="../index.html">Home</a><a href="../docs/index.html">Docs</a><a aria-current="page" href="../playground.html">Components</a><a href="../api-reference.html">API</a><a href="../search.html">Search the docs</a><a href="../release-status.html">Release</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="Language" class="preference-pill language-pill"><a aria-label="简体中文" data-shared-anchors="adaptive53-drawer adaptive53-title advance appearance-dark appearance-light appearance-system cancel conditional csv-options delimiter fail filename finish form form-output format grid grid-output kind main reset-tasks series series-output site47-nav site47-preferences start task-target tasks tasks-output theme" href="workbench.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-current="page" aria-label="English" data-shared-anchors="adaptive53-drawer adaptive53-title advance appearance-dark appearance-light appearance-system cancel conditional csv-options delimiter fail filename finish form form-output format grid grid-output kind main reset-tasks series series-output site47-nav site47-preferences start task-target tasks tasks-output theme" href="workbench.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="Appearance" class="preference-pill appearance-pill"><input aria-label="Light" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="Light"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="Dark" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="Dark"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="System" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="System"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame" data-iseo-drawer-background=""><details class="site53-secondary" data-iseo-disclosure-motion="" open=""><summary>About this demo</summary><p class="site40-demo-note">Live demo · Explore the settings. The preview has its own theme.</p><header class="mast wrap site40-old-mast"><nav aria-label="Main"><a href="../index.html#components">Components</a><a href="index.html">Data lab</a></nav><button aria-pressed="false" class="plain" data-site40-redundant="true" id="theme">Dark</button></header><p class="site575-demo-version">Data lab.2 · Experimental.</p></details><main class="wrap" data-iseo-data="" id="main" tabindex="-1"><header class="data-head"><h1>Make data easier to work with</h1><p class="lede">Explore trends, sort a table, adapt a form to user choices, and make task progress easy to follow.</p></header><button aria-controls="adaptive53-drawer" aria-expanded="false" class="iseo-adaptive-trigger" data-adaptive53-trigger="" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M3 6h3m4 0h11M3 12h10m4 0h4M3 18h6m4 0h8"></path><circle cx="8" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="11" cy="18" r="2"></circle></svg>Export preferences</button><div class="work-grid" data-adaptive53-workspace=""><section class="panel" id="series"><h2>Data trends</h2><p>Illustrative monthly net change, not market or measured performance data.</p><div class="field"><label for="kind">Chart type</label><select data-iseo-boundary-field="" id="kind"><option value="line">Line</option><option value="bar">Bar</option></select></div><div id="series-output"></div></section><section class="panel" id="grid"><h2>Data table</h2><p>Filter and sort example component inventory, using native table semantics.</p><div data-iseo-grid-layout="stable" id="grid-output"></div></section><section class="panel" data-adaptive53-panel="" id="conditional"><h2>Conditional form</h2><p>Local export preferences. Nothing is sent or saved.</p><form id="form"><div class="field"><label for="format">Format</label><select data-iseo-boundary-field="" id="format" name="format"><option value="json">JSON</option><option value="csv">CSV</option></select></div><fieldset id="csv-options"><legend>CSV options</legend><div class="field"><label for="delimiter">Delimiter</label><input data-iseo-boundary-field="" id="delimiter" maxlength="1" name="delimiter" required="" value=","/></div></fieldset><div class="field"><label for="filename">File name</label><input data-iseo-boundary-field="" id="filename" maxlength="80" name="filename" required="" value="workspace"/></div><div class="actions"><button class="plain" type="submit">Preview settings</button><button class="plain" type="reset">Reset</button></div></form><output id="form-output" role="status">No settings submitted.</output></section><section class="panel" id="tasks"><h2>Task progress</h2><p>Manual local simulation. The buttons explicitly change task state; no background process.</p><div id="tasks-output"></div><div class="field"><label for="task-target">Target task</label><select data-iseo-boundary-field="" id="task-target"><option value="prepare">Prepare preview</option><option value="verify">Verify preview</option></select></div><div class="actions"><button class="plain" id="start">Start</button><button class="plain" id="advance">Advance</button><button class="plain" id="finish">Finish</button><button class="plain" id="fail">Fail</button><button class="plain" id="cancel">Cancel</button><button class="plain" id="reset-tasks">Reset</button></div></section></div></main><footer class="wrap foot site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · Private preview<a href="../release-status.html">Release information</a><a href="../index.html">Back to catalog</a></footer></div><script>(()=>{const b=document.querySelector('#theme');b.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';b.setAttribute('aria-pressed',String(dark));b.textContent=dark?'Light':'Dark'})})();
+</script><script>const series=(()=>{
+const { createSeries, mountSeriesChart } = (() => {
+const { appendValues, chinese, element, nativeTable } = (() => {
+function element(doc, tag, text, attributes = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function nativeTable(doc, caption, headings) {
+  const table = element(doc, 'table', undefined, { class: 'iseo-data-table' });
+  const header = table.createTHead().insertRow();
+  table.createCaption().textContent = caption;
+  for (const text of headings) header.append(element(doc, 'th', text, { scope: 'col' }));
+  return table;
+}
+
+function appendValues(doc, body, records, rowHeading = false) {
+  const content = doc.createDocumentFragment();
+  for (const values of records) {
+    const row = element(doc, 'tr');
+    values.forEach((text, index) => {
+      row.append(rowHeading && index === 0 ? element(doc, 'th', text, { scope: 'row' }) : element(doc, 'td', text));
+    });
+    content.append(row);
+  }
+  body.replaceChildren(content);
+}
+
+function chinese(locale = 'en-US') {
+  return new Intl.NumberFormat(locale).resolvedOptions().locale.toLowerCase().split('-')[0] === 'zh';
+}
+
+return { element, nativeTable, appendValues, chinese };
+})();
+
+const chartOwners = new WeakSet();
+const svgNamespace = 'http://www.w3.org/2000/svg';
+const bounds = { left: 58, width: 278, upper: 12, lower: 154 };
+const svgNode = (doc, tag, attributes, text) => {
+  const node = doc.createElementNS(svgNamespace, tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+};
+
+function createSeries(data) {
+  if (!data || typeof data.label !== 'string' || !data.label.trim() ||
+      (data.unit !== undefined && typeof data.unit !== 'string') ||
+      !Array.isArray(data.points) || data.points.length < 1 || data.points.length > 100) {
+    throw new RangeError('Invalid series');
+  }
+  let min = 0;
+  let max = 0;
+  const points = Array.from(data.points, point => {
+    if (typeof point?.label !== 'string' || !point.label.trim() || !Number.isFinite(point.value) ||
+        Math.abs(point.value) > 1e12) throw new RangeError('Invalid point');
+    min = Math.min(min, point.value);
+    max = Math.max(max, point.value);
+    return Object.freeze({ label: point.label, value: point.value });
+  });
+  return Object.freeze({ label: data.label, unit: data.unit ?? '', points: Object.freeze(points), min, max: min === 0 && max === 0 ? 1 : max });
+}
+
+function graphics(doc, model, kind, format) {
+  const graphic = svgNode(doc, 'svg', { viewBox: '0 0 360 180', 'aria-hidden': true, focusable: false });
+  const { min, max, points } = model;
+  const step = bounds.width / points.length;
+  const x = index => bounds.left + (index + 0.5) * bounds.width / points.length;
+  const y = value => bounds.lower - (value - min) * (bounds.lower - bounds.upper) / (max - min);
+  const label = (text, px, py, anchor) => svgNode(doc, 'text',
+    { x: px, y: py, 'text-anchor': anchor, class: 'iseo-series-label' }, text);
+  const ticks = min < 0 && max > 0 ? [min, 0, max] : [min, max];
+  for (const tick of ticks) {
+    const py = y(tick);
+    graphic.append(svgNode(doc, 'line',
+      { x1: bounds.left, x2: bounds.left + bounds.width, y1: py, y2: py, class: 'iseo-series-axis' }),
+    label(format.format(tick), 53, py + 3, 'end'));
+  }
+
+  if (kind === 'line') {
+    const positions = points.map((point, index) => [x(index), y(point.value)]);
+    graphic.append(svgNode(doc, 'polyline', {
+      points: positions.map(pair => pair.join(',')).join(' '), class: 'iseo-series-line',
+    }));
+    for (const [cx, cy] of positions) graphic.append(svgNode(doc, 'circle', { cx, cy, r: 3, class: 'iseo-series-point' }));
+  } else {
+    const width = Math.min(32, step * 0.68);
+    const baseline = y(0);
+    points.forEach((point, index) => {
+      const end = y(point.value);
+      graphic.append(svgNode(doc, 'rect', {
+        x: x(index) - width / 2, y: Math.min(baseline, end), width, height: Math.abs(baseline - end),
+        rx: 1, class: 'iseo-series-bar',
+      }));
+    });
+  }
+
+  const last = points.length - 1;
+  const indexes = [...new Set([0, Math.floor(last / 2), last])];
+  for (const index of indexes) {
+    const name = points[index].label;
+    graphic.append(label(name.length > 7 ? name.slice(0, 6) + '…' : name, x(index), 171, 'middle'));
+  }
+  return graphic;
+}
+
+function kindValue(value) {
+  if (!['bar', 'line'].includes(value)) throw new TypeError('Invalid chart kind');
+  return value;
+}
+
+function mountSeriesChart(output, data, { kind: initialKind = 'line', locale = 'en-US' } = {}) {
+  const doc = output?.ownerDocument;
+  if (!doc || chartOwners.has(output)) throw new TypeError('Invalid chart host');
+  let model = createSeries(data);
+  let kind = kindValue(initialKind);
+  const zh = chinese(locale);
+  const format = new Intl.NumberFormat(locale, { maximumFractionDigits: 6 });
+  const figure = element(doc, 'figure', undefined, { class: 'iseo-series' });
+  const caption = element(doc, 'figcaption');
+  const details = element(doc, 'details');
+  details.append(element(doc, 'summary', zh ? '查看数据表' : 'View data table'));
+  let chart;
+  let dataTable;
+  let disposed = false;
+  figure.append(caption, details);
+
+  function draw() {
+    const { label, min, max, points, unit } = model;
+    const start = points[0].label;
+    const end = points.at(-1).label;
+    const unitText = unit ? (zh ? '（' + unit + '）' : ' (' + unit + ')') : '';
+    caption.textContent = zh
+      ? label + unitText + '：纵轴范围 ' + format.format(min) + ' 至 ' + format.format(max) + '；' + start + '至' + end + '，各类别等距排列。'
+      : label + unitText + ' — scale ' + format.format(min) + ' to ' + format.format(max) + '; ' + start + ' to ' + end + '. Equal category spacing.';
+    const next = graphics(doc, model, kind, format);
+    if (chart) chart.replaceWith(next);
+    else figure.insertBefore(next, details);
+    chart = next;
+    const table = nativeTable(doc, label, [zh ? '类别' : 'Category', (zh ? '数值' : 'Value') + unitText]);
+    appendValues(doc, table.createTBody(), points.map(point => [point.label, format.format(point.value)]), true);
+    if (dataTable) dataTable.replaceWith(table);
+    else details.append(table);
+    dataTable = table;
+  }
+
+  const active = () => { if (disposed) throw new Error('Series disposed'); };
+  draw();
+  output.replaceChildren(figure);
+  chartOwners.add(output);
+  return {
+    get kind() { return kind; },
+    setKind(next) { active(); kind = kindValue(next); draw(); },
+    update(next) { active(); model = createSeries(next); draw(); },
+    dispose() { if (!disposed) { disposed = true; figure.remove(); chartOwners.delete(output); } },
+  };
+}
+
+return { createSeries, mountSeriesChart };
+})();
+
+return {createSeries,mountSeriesChart};})();
+const grid=(()=>{
+const { createGrid, mountGrid } = (() => {
+
+const { appendValues, chinese, element, nativeTable } = (() => {
+function element(doc, tag, text, attributes = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function nativeTable(doc, caption, headings) {
+  const table = element(doc, 'table', undefined, { class: 'iseo-data-table' });
+  const header = table.createTHead().insertRow();
+  table.createCaption().textContent = caption;
+  for (const text of headings) header.append(element(doc, 'th', text, { scope: 'col' }));
+  return table;
+}
+
+function appendValues(doc, body, records, rowHeading = false) {
+  const content = doc.createDocumentFragment();
+  for (const values of records) {
+    const row = element(doc, 'tr');
+    values.forEach((text, index) => {
+      row.append(rowHeading && index === 0 ? element(doc, 'th', text, { scope: 'row' }) : element(doc, 'td', text));
+    });
+    content.append(row);
+  }
+  body.replaceChildren(content);
+}
+
+function chinese(locale = 'en-US') {
+  return new Intl.NumberFormat(locale).resolvedOptions().locale.toLowerCase().split('-')[0] === 'zh';
+}
+
+return { element, nativeTable, appendValues, chinese };
+})();
+
+function createGrid(config) {
+  const { columns: definitions, rows: inputs, pageSize = 25 } = config ?? {};
+  if (!Array.isArray(definitions) || definitions.length < 1 || definitions.length > 12 ||
+      !Array.isArray(inputs) || inputs.length > 10000) throw new TypeError('Invalid grid');
+  if (!Number.isInteger(pageSize) || pageSize < 1 || pageSize > 100) throw new RangeError('Invalid page size');
+  const byId = new Map();
+  const columns = Object.freeze(Array.from(definitions, column => {
+    if (typeof column?.id !== 'string' || !column.id.trim() || typeof column.label !== 'string' ||
+        !column.label.trim() || !['text', 'number'].includes(column.kind)) throw new TypeError('Invalid column');
+    if (byId.has(column.id)) throw new TypeError('Duplicate column');
+    const value = Object.freeze({ id: column.id, label: column.label, kind: column.kind });
+    byId.set(value.id, value);
+    return value;
+  }));
+  const ids = new Set();
+  const rows = Array.from(inputs, row => {
+    if (typeof row?.id !== 'string' || !row.id.trim()) throw new TypeError('Invalid row');
+    if (ids.has(row.id)) throw new TypeError('Duplicate row');
+    ids.add(row.id);
+    const entries = columns.map(({ id, kind }) => {
+      const cell = row.cells?.[id];
+      if (kind === 'text' ? typeof cell !== 'string' : !Number.isFinite(cell)) throw new TypeError('Invalid cell');
+      return [id, cell];
+    });
+    return Object.freeze({ id: row.id, cells: Object.freeze(Object.fromEntries(entries)) });
+  });
+  const normalized = rows.map(row => columns.map(column => String(row.cells[column.id]).toLowerCase()));
+  let query = '', sort = null, direction = 'asc', page = 0, disposed = false;
+  const subscribers = new Set();
+  const assertActive = () => { if (disposed) throw new Error('Grid disposed'); };
+  function snapshot() {
+    const search = query.trim().toLowerCase();
+    const visible = search ? rows.filter((row, index) => normalized[index].some(value => value.includes(search))) : [...rows];
+    if (sort) {
+      const col = byId.get(sort);
+      const sign = direction === 'asc' ? 1 : -1;
+      visible.sort((left, right) => {
+        const a = left.cells[sort], b = right.cells[sort];
+        return sign * (col.kind === 'number' ? a - b : a.localeCompare(b));
+      });
+    }
+    const pages = Math.max(1, Math.ceil(visible.length / pageSize));
+    return Object.freeze({ query, sort, direction, page, pages, total: visible.length,
+      rows: Object.freeze(visible.slice(page * pageSize, (page + 1) * pageSize)) });
+  }
+  function notify() {
+    const view = snapshot();
+    for (const fn of subscribers) fn(view);
+  }
+  return {
+    columns,
+    snapshot,
+    setQuery(value) {
+      assertActive();
+      if (typeof value !== 'string' || value.length > 200) throw new TypeError('Invalid query');
+      query = value; page = 0; notify();
+    },
+    sortBy(id) {
+      assertActive();
+      if (!byId.has(id)) throw new RangeError('Unknown column');
+      direction = sort === id && direction === 'asc' ? 'desc' : 'asc';
+      sort = id; page = 0; notify();
+    },
+    setPage(value) {
+      assertActive();
+      if (!Number.isInteger(value) || value < 0 || value >= snapshot().pages) throw new RangeError('Invalid page');
+      page = value; notify();
+    },
+    subscribe(fn) {
+      assertActive();
+      if (typeof fn !== 'function') throw new TypeError('Invalid subscriber');
+      subscribers.add(fn);
+      return () => { subscribers.delete(fn); };
+    },
+    dispose() { disposed = true; subscribers.clear(); },
+  };
+}
+
+const ownedMounts = new WeakSet();
+function mountGrid(output, state, { caption, locale = 'en-US' } = {}) {
+  const doc = output?.ownerDocument;
+  if (!doc || !state?.subscribe || ownedMounts.has(output)) throw new TypeError('Invalid grid mount');
+  const localized = chinese(locale);
+  caption ??= localized ? '数据表' : 'Data table';
+  const host = element(doc, 'div', undefined, { class: 'iseo-grid' });
+  const search = element(doc, 'input', undefined, { type: 'search', maxlength: 200 });
+  const label = element(doc, 'label', localized ? '筛选数据 ' : 'Filter rows ');
+  label.append(search);
+  const view = element(doc, 'div', undefined, { class: 'iseo-grid-scroll', tabindex: 0, role: 'region', 'aria-label': caption });
+  const table = nativeTable(doc, caption, []);
+  const sortHeaders = new Map();
+  for (const column of state.columns) {
+    const col = element(doc, 'th', undefined, { scope: 'col' });
+    col.append(element(doc, 'button', column.label, { type: 'button', 'data-column': column.id }));
+    table.tHead.rows[0].append(col);
+    sortHeaders.set(column.id, col);
+  }
+  const body = table.createTBody();
+  view.append(table);
+  const footer = element(doc, 'div', undefined, { class: 'iseo-grid-footer' });
+  const previous = element(doc, 'button', localized ? '上一页' : 'Previous', { type: 'button' });
+  const next = element(doc, 'button', localized ? '下一页' : 'Next', { type: 'button' });
+  const summary = element(doc, 'span', undefined, { role: 'status' });
+  footer.append(previous, summary, next);
+  host.append(label, view, footer);
+  const numbers = new Intl.NumberFormat(locale, { maximumFractionDigits: 20 });
+  function draw(snapshot) {
+    const { page, pages, total, sort, direction, rows, query } = snapshot;
+    if (search.value !== query) search.value = query;
+    for (const [id, column] of sortHeaders) {
+      if (id === sort) column.setAttribute('aria-sort', direction === 'asc' ? 'ascending' : 'descending');
+      else column.removeAttribute('aria-sort');
+    }
+    if (rows.length) {
+      appendValues(doc, body, rows.map(row => state.columns.map(column => {
+        const value = row.cells[column.id];
+        return column.kind === 'number' ? numbers.format(value) : value;
+      })));
+    } else {
+      const empty = element(doc, 'tr');
+      empty.append(element(doc, 'td', localized ? '没有匹配的数据' : 'No matching rows', { colspan: state.columns.length }));
+      body.replaceChildren(empty);
+    }
+    previous.disabled = page === 0;
+    next.disabled = page + 1 >= pages;
+    summary.textContent = localized ? '共 ' + total + ' 条 · 第 ' + (page + 1) + '/' + pages + ' 页'
+      : total + ' rows · Page ' + (page + 1) + ' of ' + pages;
+  }
+  function onClick(event) {
+    if (event.target === previous) state.setPage(state.snapshot().page - 1);
+    else if (event.target === next) state.setPage(state.snapshot().page + 1);
+    else if (event.target.dataset?.column) state.sortBy(event.target.dataset.column);
+  }
+  const onInput = () => state.setQuery(search.value);
+  draw(state.snapshot());
+  output.replaceChildren(host);
+  search.addEventListener('input', onInput);
+  host.addEventListener('click', onClick);
+  ownedMounts.add(output);
+  const stop = state.subscribe(draw);
+  return {
+    dispose() {
+      if (!ownedMounts.has(output)) return;
+      stop();
+      search.removeEventListener('input', onInput);
+      host.removeEventListener('click', onClick);
+      host.remove();
+      ownedMounts.delete(output);
+    },
+  };
+}
+
+return { createGrid, mountGrid };
+})();
+
+return {createGrid,mountGrid};})();
+const form=(()=>{
+const { mountConditionalForm } = (() => {
+const controllers = new WeakSet();
+
+function mountConditionalForm(form, { rules = [], onSubmit } = {}) {
+  const doc = form?.ownerDocument;
+  const view = doc?.defaultView;
+  if (!view || form.tagName !== 'FORM' || controllers.has(form) ||
+      typeof onSubmit !== 'function' || !Array.isArray(rules)) throw new TypeError('Invalid conditional form');
+  const groups = new Set();
+  const bindings = rules.map(rule => {
+    const controller = typeof rule?.controller === 'string' ? form.elements.namedItem(rule.controller) : null;
+    const { group, equals } = rule ?? {};
+    if (!controller || !['INPUT', 'SELECT'].includes(controller.tagName) || controller.form !== form ||
+        (controller.tagName === 'INPUT' && ['radio', 'checkbox'].includes(controller.type)) ||
+        group?.tagName !== 'FIELDSET' || !form.contains(group) || group.form !== form || typeof equals !== 'string' ||
+        groups.has(group) || group.querySelector('legend input, legend select, legend textarea, legend button')) {
+      throw new TypeError('Invalid conditional rule');
+    }
+    groups.add(group);
+    return { controller, group, equals, hidden: group.hidden, disabled: group.disabled };
+  });
+  for (const { controller, group } of bindings) {
+    if ([...groups].some(other => other.contains(controller) || (other !== group && other.contains(group)))) {
+      throw new TypeError('Invalid nested rule');
+    }
+  }
+  let disposed = false;
+  let reset = null;
+  function refresh() {
+    if (disposed) return;
+    for (const { controller, group, equals, disabled } of bindings) {
+      const active = controller.value === equals;
+      group.hidden = !active;
+      group.disabled = disabled || !active;
+    }
+  }
+  function onReset() {
+    if (reset !== null) view.clearTimeout(reset);
+    reset = view.setTimeout(() => { reset = null; refresh(); }, 0);
+  }
+  function receive(event) {
+    event.preventDefault();
+    if (form.checkValidity()) onSubmit(new view.FormData(form), event.submitter ?? null);
+  }
+  form.addEventListener('input', refresh);
+  form.addEventListener('change', refresh);
+  form.addEventListener('reset', onReset);
+  form.addEventListener('submit', receive);
+  controllers.add(form);
+  refresh();
+  return {
+    refresh,
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      if (reset !== null) view.clearTimeout(reset);
+      for (const [event, listener] of [['input', refresh], ['change', refresh], ['reset', onReset], ['submit', receive]]) {
+        form.removeEventListener(event, listener);
+      }
+      controllers.delete(form);
+      for (const { group, hidden, disabled } of bindings) {
+        group.hidden = hidden;
+        group.disabled = disabled;
+      }
+    },
+  };
+}
+
+return { mountConditionalForm };
+})();
+
+return {mountConditionalForm};})();
+const tasks=(()=>{
+const { createTaskState, mountTaskList } = (() => {
+
+const { chinese, element } = (() => {
+function element(doc, tag, text, attributes = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function nativeTable(doc, caption, headings) {
+  const table = element(doc, 'table', undefined, { class: 'iseo-data-table' });
+  const header = table.createTHead().insertRow();
+  table.createCaption().textContent = caption;
+  for (const text of headings) header.append(element(doc, 'th', text, { scope: 'col' }));
+  return table;
+}
+
+function appendValues(doc, body, records, rowHeading = false) {
+  const content = doc.createDocumentFragment();
+  for (const values of records) {
+    const row = element(doc, 'tr');
+    values.forEach((text, index) => {
+      row.append(rowHeading && index === 0 ? element(doc, 'th', text, { scope: 'row' }) : element(doc, 'td', text));
+    });
+    content.append(row);
+  }
+  body.replaceChildren(content);
+}
+
+function chinese(locale = 'en-US') {
+  return new Intl.NumberFormat(locale).resolvedOptions().locale.toLowerCase().split('-')[0] === 'zh';
+}
+
+return { element, nativeTable, appendValues, chinese };
+})();
+
+const allowed = {
+  queued: new Set(['running', 'cancelled']),
+  running: new Set(['succeeded', 'failed', 'cancelled']),
+  succeeded: new Set(),
+  failed: new Set(),
+  cancelled: new Set(),
+};
+
+function createTaskState(tasks) {
+  if (!Array.isArray(tasks) || !tasks.length || tasks.length > 100) throw new RangeError('Invalid tasks');
+  const model = new Map();
+  for (const task of tasks) {
+    if (typeof task?.id !== 'string' || !task.id.trim() || typeof task.label !== 'string' || !task.label.trim()) {
+      throw new TypeError('Invalid text');
+    }
+    if (model.has(task.id)) throw new TypeError('Duplicate task');
+    model.set(task.id, { id: task.id, label: task.label, status: 'queued', progress: 0, message: '' });
+  }
+  const subscribers = new Set();
+  let disposed = false;
+  const snapshot = () => Object.freeze(Array.from(model.values(), item => Object.freeze({ ...item })));
+  function current(id) {
+    if (disposed) throw new Error('Task state disposed');
+    const value = model.get(id);
+    if (!value) throw new RangeError('Unknown task');
+    return value;
+  }
+  function notify() {
+    const view = snapshot();
+    for (const fn of subscribers) fn(view);
+  }
+  return {
+    snapshot,
+    transition(id, status, message = '') {
+      const task = current(id);
+      if (!allowed[task.status].has(status)) throw new RangeError('Invalid transition');
+      if (typeof message !== 'string' || message.length > 500) throw new TypeError('Invalid message');
+      task.status = status;
+      task.message = message;
+      if (status === 'succeeded') task.progress = 100;
+      notify();
+    },
+    setProgress(id, progress) {
+      const task = current(id);
+      if (task.status !== 'running' || !Number.isInteger(progress) || progress < task.progress || progress > 100) {
+        throw new RangeError('Progress unavailable');
+      }
+      task.progress = progress;
+      notify();
+    },
+    subscribe(fn) {
+      if (disposed) throw new Error('Task state disposed');
+      if (typeof fn !== 'function') throw new TypeError('Invalid subscriber');
+      subscribers.add(fn);
+      return () => { subscribers.delete(fn); };
+    },
+    dispose() { disposed = true; subscribers.clear(); },
+  };
+}
+
+const ownedOutputs = new WeakSet();
+const statusNames = {
+  en: ['queued', 'running', 'succeeded', 'failed', 'cancelled'],
+  zh: ['等待中', '进行中', '已完成', '失败', '已取消'],
+};
+function mountTaskList(output, state, { locale } = {}) {
+  const doc = output?.ownerDocument;
+  if (!doc || !state?.subscribe || ownedOutputs.has(output)) throw new TypeError('Invalid task mount');
+  const zh = chinese(locale);
+  const statuses = Object.keys(allowed);
+  const labels = statusNames[zh ? 'zh' : 'en'];
+  const host = element(doc, 'div', undefined, { class: 'iseo-task-list' });
+  const list = element(doc, 'ul');
+  const summary = element(doc, 'p', undefined, { role: 'status' });
+  host.append(list, summary);
+  function draw(tasks) {
+    const totals = statuses.map(() => 0);
+    const rows = [];
+    for (const task of tasks) {
+      const index = statuses.indexOf(task.status);
+      totals[index] += 1;
+      const li = element(doc, 'li');
+      const progressLabel = zh ? task.label + '进度' : task.label + ' progress';
+      li.append(element(doc, 'strong', task.label), element(doc, 'span', labels[index]),
+        element(doc, 'progress', undefined, { max: 100, value: task.progress, 'aria-label': progressLabel }),
+        element(doc, 'span', task.progress + '%'));
+      if (task.message) li.append(element(doc, 'p', task.message));
+      rows.push(li);
+    }
+    list.replaceChildren(...rows);
+    summary.textContent = totals.map((count, index) => count + ' ' + labels[index]).join(' · ');
+  }
+  draw(state.snapshot());
+  output.replaceChildren(host);
+  ownedOutputs.add(output);
+  const stop = state.subscribe(draw);
+  return {
+    dispose() {
+      if (!ownedOutputs.has(output)) return;
+      stop();
+      host.remove();
+      ownedOutputs.delete(output);
+    },
+  };
+}
+
+return { createTaskState, mountTaskList };
+})();
+
+return {createTaskState,mountTaskList};})();
+
+const q=id=>document.getElementById(id);
+const seriesData={label:'Monthly net change',unit:'units',points:[{label:'Jan',value:4},{label:'Feb',value:-2},{label:'Mar',value:5},{label:'Apr',value:8},{label:'May',value:3},{label:'Jun',value:6}]};
+const seriesHandle=series.mountSeriesChart(q('series-output'),seriesData);q('kind').addEventListener('change',()=>seriesHandle.setKind(q('kind').value));
+const gridState=grid.createGrid({columns:[{id:'name',label:'Component',kind:'text'},{id:'family',label:'Family',kind:'text'},{id:'order',label:'Order',kind:'number'}],rows:[['Dialog','Core',10],['Safe Triangle','Patterns',2],['Dock','Motion',30],['Tabs','Navigation',4],['Number Flow','Motion',12],['Approval','Intelligent',6]].map((r,i)=>({id:String(i),cells:{name:r[0],family:r[1],order:r[2]}})),pageSize:3});const gridHandle=grid.mountGrid(q('grid-output'),gridState,{caption:'Example component inventory'});
+const formHandle=form.mountConditionalForm(q('form'),{rules:[{controller:'format',equals:'csv',group:q('csv-options')}],onSubmit:data=>q('form-output').textContent=JSON.stringify(Object.fromEntries(data))});
+const formOutput=q('form-output'),initialOutput=formOutput.textContent;const stale=()=>{formOutput.textContent="Settings changed. Preview again."};q('form').addEventListener('input',stale);q('form').addEventListener('change',stale);q('form').addEventListener('reset',()=>{formOutput.textContent=initialOutput});let taskState,taskHandle,unsub;const target=()=>q('task-target').value;function current(){return taskState.snapshot().find(t=>t.id===target())}function controls(){const s=current(),focused=document.activeElement;q('start').disabled=s.status!=='queued';for(const id of ['advance','finish','fail'])q(id).disabled=s.status!=='running';q('advance').disabled||=s.progress===100;q('cancel').disabled=!['queued','running'].includes(s.status);if(focused?.disabled&&['start','advance','finish','fail','cancel'].includes(focused.id)){const next=['start','advance','finish','fail','cancel','reset-tasks'].map(q).find(b=>!b.disabled);next?.focus()}}
+function reset(){q('task-target').value='prepare';if(taskHandle){unsub();taskHandle.dispose();taskState.dispose()}taskState=tasks.createTaskState([{id:'prepare',label:'Prepare preview'},{id:'verify',label:'Verify preview'}]);taskHandle=tasks.mountTaskList(q('tasks-output'),taskState);unsub=taskState.subscribe(controls);controls()};reset();q('task-target').onchange=controls;q('start').onclick=()=>taskState.transition(target(),'running');q('advance').onclick=()=>taskState.setProgress(target(),Math.min(100,current().progress+25));q('finish').onclick=()=>taskState.transition(target(),'succeeded');q('fail').onclick=()=>taskState.transition(target(),'failed','Example validation failed.');q('cancel').onclick=()=>taskState.transition(target(),'cancelled');q('reset-tasks').onclick=reset;window.workbench={seriesHandle,gridState,gridHandle,formHandle,get taskState(){return taskState},get taskHandle(){return taskHandle}};
+</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script><div class="adaptive53-layer site55-layer" data-iseo="" data-iseo-data=""><dialog aria-labelledby="adaptive53-title" class="iseo-dialog iseo-sheet iseo-responsive-drawer" data-iseo-drawer-content-blur="" id="adaptive53-drawer"><div class="iseo-responsive-drawer-head"><h2 id="adaptive53-title">Export preferences</h2><button aria-label="Close settings" autofocus="" class="iseo-adaptive-trigger" data-iseo-close="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="iseo-responsive-drawer-scroll iseo-adaptive-slot"></div></dialog></div><script src="../adaptive55.mjs" type="module"></script></body></html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+
+<html data-adaptive53-capable="" data-iseo-ambience="neutral" data-iseo-boundaries="" data-iseo-disclosure-motion-scope="" data-rc1-advanced="" data-site40-legacy="true" data-site55-demo="data-index" data-theme="light" lang="en"><head><script src="../preferences-init.js"></script><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Iseo UI · Data lab</title><style>:root{color-scheme:light;--paper:#f6f7f3;--ink:#1b2d25;--muted:#54665d;--line:#d6ded6;--green:#215a47;--surface:#fff}
+:root[data-theme=dark]{color-scheme:dark;--paper:#151d19;--ink:#e9f0eb;--muted:#a7b9ad;--line:#35453b;--green:#9ad3b4;--surface:#1e2922}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--green);text-underline-offset:4px}button,input,select{font:inherit}button{cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:4px}button:disabled{cursor:not-allowed}.wrap{max-width:1100px;margin:auto;padding-inline:28px}.mast{display:flex;align-items:center;gap:20px;justify-content:space-between;min-height:72px;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-size:21px;font-weight:700;letter-spacing:-.055em;text-decoration:none}.brand svg{width:25px;height:25px;color:var(--green)}.mast nav{display:flex;gap:22px;align-items:center}.mast nav a{font-size:14px;color:var(--ink);text-decoration:none}.mast nav a:hover{text-decoration:underline}.plain{background:transparent;color:var(--ink);border:1px solid var(--line);padding:8px 12px;border-radius:7px}.hero{padding-block:64px 56px;display:grid;grid-template-columns:1.3fr 1fr;align-items:center;gap:48px}.kicker{font-size:11px;font-weight:650;letter-spacing:.15em;text-transform:uppercase;color:var(--green);margin:0 0 14px}.hero h1{font-size:clamp(42px,6vw,76px);letter-spacing:-.07em;line-height:1.04;font-weight:650;margin:0 0 20px}.lede{max-width:530px;color:var(--muted);font-size:18px;margin:0 0 25px}.actions{display:flex;flex-wrap:wrap;gap:16px;align-items:center}.primary{display:inline-block;padding:11px 17px;background:var(--green);color:var(--paper);text-decoration:none;border-radius:8px;font-weight:650;font-size:14px}.hero-art{border:1px solid var(--line);background:var(--surface);padding:24px;border-radius:14px}.art-top{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:12px}.art-big{font-size:clamp(38px,6vw,62px);line-height:1.2;letter-spacing:-.06em;font-weight:650;margin:20px 0 4px;color:var(--green)}.art-line{height:5px;background:var(--line);border-radius:3px;margin:14px 0}.art-line i{display:block;height:100%;width:66%;background:var(--green);border-radius:3px}.fine{font-size:12px;color:var(--muted)}.section{border-top:1px solid var(--line);padding-block:34px 48px}.section h2{font-size:clamp(26px,4vw,38px);font-weight:600;letter-spacing:-.045em;line-height:1.15;margin:0 0 12px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}.section-heading p{margin:0;color:var(--muted)}.filter{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:22px 0}.filter label{font-size:13px}.filter input,.filter select,.field input,.field select{min-height:40px;border:1px solid var(--line);border-radius:7px;padding:8px 10px;background:var(--surface);color:var(--ink);min-width:0}.filter input{flex:1;min-width:150px}.directory{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}.directory li{border-bottom:1px solid var(--line);min-width:0}.directory li[hidden]{display:none}.directory a{display:flex;justify-content:space-between;gap:10px;text-decoration:none;color:var(--ink);padding:13px 0;align-items:center}.directory a:hover .name{text-decoration:underline}.directory .name{font-weight:600;font-size:15px}.directory small{display:block;font-size:12px;color:var(--muted);margin-top:2px}.directory .arrow{color:var(--green)}.foot{padding-block:22px 40px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.skip{position:absolute;left:10px;top:-70px;background:var(--surface);padding:10px;z-index:10}.skip:focus{top:10px}.data-head{padding-block:42px 30px}.data-head h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.055em;line-height:1.12;margin:0 0 10px}.data-grid{display:grid;grid-template-columns:1.15fr 1fr;gap:24px;padding-bottom:48px}.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;min-width:0;--iseo-accent:var(--green);--iseo-subtle:var(--paper);--iseo-border:var(--line)}.panel h2{margin:0 0 8px;font-size:24px;letter-spacing:-.035em}.panel p{color:var(--muted)}.field{display:grid;gap:6px;margin:16px 0;font-size:14px}.field input,.field select{width:100%}.result{display:block;border-top:1px solid var(--line);margin:22px 0;padding:18px 0;font-size:18px;overflow-wrap:anywhere}.result strong{display:block;font-size:30px;letter-spacing:-.05em;color:var(--green)}.result span{font-size:13px;color:var(--muted)}.result[data-invalid]{font-size:14px;color:var(--ink)}.back{font-size:14px}.muted{color:var(--muted)}
+@media(max-width:750px){.wrap{padding-inline:18px}.mast{gap:10px;min-height:64px}.mast nav{gap:12px}.mast nav a{font-size:12px}.hero{grid-template-columns:1fr;gap:25px;padding-block:45px 35px}.hero h1{font-size:clamp(44px,10vw,64px)}.data-grid{grid-template-columns:1fr;gap:16px}.section{padding-block:26px 36px}.panel{padding:16px}.directory{grid-template-columns:1fr}.hero-art{padding:20px}}
+@media(max-width:380px){.mast nav{gap:8px}.mast nav a{font-size:11px}.brand{font-size:18px;gap:6px}.brand svg{width:20px;height:20px}.mast .plain{font-size:12px;padding:6px 8px}.panel{padding:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
+</style><style>/* Independent data presentation primitives. */
+[data-iseo-data] .iseo-data-chart{display:grid;gap:14px;margin-block:20px}
+[data-iseo-data] .iseo-data-row{display:grid;grid-template-columns:minmax(64px,1fr) minmax(40px,2fr) minmax(62px,auto);gap:10px;align-items:center;font-size:14px}
+[data-iseo-data] .iseo-data-track{block-size:12px;overflow:hidden;border:1px solid var(--iseo-border,#d8ded9);border-radius:3px;background:var(--iseo-subtle,#eceeea)}
+[data-iseo-data] .iseo-data-bar{block-size:100%;background:var(--iseo-accent,#215a47);transition:width 160ms ease-out}
+[data-iseo-data] .iseo-data-number,[data-iseo-data] output{font-variant-numeric:tabular-nums}
+[data-iseo-data] .iseo-data-table{inline-size:100%;border-collapse:collapse;font-size:13px;text-align:start}
+[data-iseo-data] .iseo-data-table caption{text-align:start;font-weight:600;padding-block:12px}
+[data-iseo-data] .iseo-data-table :is(th,td){padding:9px 6px;border-block-end:1px solid var(--iseo-border,#d8ded9);text-align:start;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-data-table :is(th:last-child,td:last-child){text-align:end}
+[data-iseo-data] .iseo-series{min-inline-size:0;margin-block:16px;margin-inline:0}
+[data-iseo-data] .iseo-series svg{display:block;inline-size:100%;block-size:auto;max-block-size:240px}
+[data-iseo-data] .iseo-series figcaption{font-size:13px;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-series summary{font-size:13px;padding-block:8px;cursor:pointer}
+[data-iseo-data] .iseo-series-label{font:9px system-ui,sans-serif;fill:currentColor}
+[data-iseo-data] .iseo-series-axis{stroke:currentColor;stroke-opacity:.35;stroke-width:1}
+[data-iseo-data] .iseo-series-line{fill:none;stroke:var(--iseo-accent,#215a47);stroke-width:2;stroke-linejoin:round}
+[data-iseo-data] :is(.iseo-series-point,.iseo-series-bar){fill:var(--iseo-accent,#215a47)}
+[data-iseo-data] .iseo-grid label{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:14px}
+[data-iseo-data] .iseo-grid input{flex:1;min-inline-size:0;max-inline-size:100%;padding:8px;border:1px solid var(--iseo-border,#d8ded9);border-radius:6px;background:transparent;color:inherit;font:inherit}
+[data-iseo-data] .iseo-grid-scroll{max-inline-size:100%;overflow:auto;margin-block:12px}
+[data-iseo-data] .iseo-grid button{padding:6px 9px;border:1px solid var(--iseo-border,#d8ded9);border-radius:5px;background:transparent;color:inherit;font:inherit}
+[data-iseo-data] .iseo-grid th[aria-sort=ascending] button::after{content:' ↑'}[data-iseo-data] .iseo-grid th[aria-sort=descending] button::after{content:' ↓'}
+[data-iseo-data] .iseo-grid-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+[data-iseo-data] .iseo-grid button:disabled{opacity:.55}
+[data-iseo-data] .iseo-task-list ul{list-style:none;padding:0;margin-block:12px}
+[data-iseo-data] .iseo-task-list li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;padding-block:12px;border-block-end:1px solid var(--iseo-border,#d8ded9);font-size:13px;overflow-wrap:anywhere}
+[data-iseo-data] .iseo-task-list li p{grid-column:1/-1;margin:0}[data-iseo-data] .iseo-task-list progress{inline-size:100%;align-self:center;accent-color:var(--iseo-accent,#215a47)}
+@media (prefers-reduced-motion:reduce){[data-iseo-data] .iseo-data-bar{transition:none}}
+@media (forced-colors:active){[data-iseo-data] .iseo-data-bar{background:Highlight;forced-color-adjust:none}}
+@media (forced-colors:active) {
+  [data-iseo-data] .iseo-series-line { stroke: CanvasText; }
+  [data-iseo-data] :is(.iseo-series-point, .iseo-series-bar) { fill: Highlight; }
+}
+</style><link href="../shell-foundation.css" rel="stylesheet"/><link href="../favicon.ico" rel="icon" sizes="any"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><link href="../apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/><link href="../brand/brand.css" rel="stylesheet"/><link href="../shell-brand.css" rel="stylesheet"/><link href="../navigation47.css" rel="stylesheet"/><link href="../adaptive53.css" rel="stylesheet"/><link href="../core/candidate/foundation.css" rel="stylesheet"/><link href="../library/patterns/responsive-drawer.css" rel="stylesheet"/><link href="../library/patterns/adaptive-pane.css" rel="stylesheet"/><link href="../adaptive54.css" rel="stylesheet"/><link href="../adaptive55.css" rel="stylesheet"/><link href="../polish551.css" rel="stylesheet"/><link href="../library/data/interaction.css" rel="stylesheet"/><link href="../library/patterns/boundaries.css" rel="stylesheet"/><link href="../shell-controls.css" rel="stylesheet"/><meta content="R6-rights-phase-IV-private" name="iseo-preview-build"/><link href="../delivery-ux.css" rel="stylesheet"/><link href="../rc1-advanced.css" rel="stylesheet"/>
+<link href="../final-ux-rc1.css" rel="stylesheet"/><link href="../visual-finish.css" rel="stylesheet"/></head><body><a class="site40-skip skip35" href="#main">Skip to content</a><div class="site47-shell" data-iseo="" data-iseo-drawer-background=""><div class="site47-glass iseo-material" data-iseo-material="frosted"><div class="mast wrap site40-mast" role="banner"><a aria-label="Iseo UI home" class="brand" data-brand-version="orbit-v0.1" href="../index.html"><span aria-hidden="true" class="site43-logo"><img alt="" class="site43-logo-light" decoding="sync" height="128" src="../brand/logo-light.svg" width="452"/><img alt="" class="site43-logo-dark" decoding="sync" height="128" src="../brand/logo-dark.svg" width="452"/></span></a><a aria-label="Search" class="site53-search" href="../search.html"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></a><button aria-controls="site47-nav site47-preferences" aria-expanded="false" aria-label="Site navigation and preferences" class="site47-menu" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button><nav aria-label="Main navigation" class="site-nav" id="site47-nav"><a href="../index.html">Home</a><a href="../docs/index.html">Docs</a><a aria-current="page" href="../playground.html">Components</a><a href="../api-reference.html">API</a><a href="../search.html">Search the docs</a><a href="../release-status.html">Release</a></nav><div class="site-preferences" id="site47-preferences"><nav aria-label="Language" class="preference-pill language-pill"><a aria-label="简体中文" data-shared-anchors="adaptive53-drawer adaptive53-title appearance-dark appearance-light appearance-system bytes calculator chart comparison estimate estimate-result main metric rate requests site47-nav site47-preferences theme" href="index.zh-CN.html" hreflang="zh-CN" lang="zh-CN">中文</a><a aria-current="page" aria-label="English" data-shared-anchors="adaptive53-drawer adaptive53-title appearance-dark appearance-light appearance-system bytes calculator chart comparison estimate estimate-result main metric rate requests site47-nav site47-preferences theme" href="index.html" hreflang="en" lang="en">EN</a></nav><fieldset aria-label="Appearance" class="preference-pill appearance-pill"><input aria-label="Light" id="appearance-light" name="site-appearance" type="radio" value="light"/><label for="appearance-light" title="Light"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg></label><input aria-label="Dark" id="appearance-dark" name="site-appearance" type="radio" value="dark"/><label for="appearance-dark" title="Dark"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg></label><input aria-label="System" checked="" id="appearance-system" name="site-appearance" type="radio" value="system"/><label for="appearance-system" title="System"><svg aria-hidden="true" fill="none" focusable="false" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="18"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg></label></fieldset></div></div></div></div><div class="site40-frame" data-iseo-drawer-background=""><details class="site53-secondary" data-iseo-disclosure-motion="" open=""><summary>About this demo</summary><p class="site40-demo-note">Live demo · Explore the settings. The preview has its own theme.</p><header class="mast wrap site40-old-mast"><nav aria-label="Main"><a href="../index.html#components">Components</a><a href="../studio/index.html">Studio</a></nav><button aria-pressed="false" class="plain" data-site40-redundant="true" id="theme">Dark</button></header><p class="site575-demo-version">Data lab.2 · Experimental, no production compatibility claim.</p></details><main class="wrap" data-iseo-data="" id="main" tabindex="-1"><header class="data-head"><p class="kicker">Data &amp; interaction</p><h1>Make information actionable</h1><p class="lede">Compare sample values and estimate transfer time with a local tool. No AI service or network requests.</p></header><button aria-controls="adaptive53-drawer" aria-expanded="false" class="iseo-adaptive-trigger" data-adaptive53-trigger="" hidden="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M3 6h3m4 0h11M3 12h10m4 0h4M3 18h6m4 0h8"></path><circle cx="8" cy="6" r="2"></circle><circle cx="15" cy="12" r="2"></circle><circle cx="11" cy="18" r="2"></circle></svg>Transfer estimator</button><div class="data-grid" data-adaptive53-workspace=""><section class="panel" id="comparison"><h2>Metric comparison</h2><p>Comparison demo: illustrative theme-switch metrics, not measured performance.</p><div class="field"><label for="metric">Metric</label><select data-iseo-boundary-field="" id="metric"></select></div><div id="chart"></div><p class="fine">All values are illustrative, not measured CPU, GPU or memory usage.</p></section><section class="panel" data-adaptive53-panel="" id="calculator"><h2>Transfer time estimator</h2><p>Estimate ideal transfer time. Values are adjustable; this does not measure a network.</p><form id="estimate"><div class="field"><label for="bytes">Payload per request (bytes)</label><input data-iseo-boundary-field="" id="bytes" max="1000000000" min="0" name="bytes" required="" step="1" type="number" value="3584"/></div><div class="field"><label for="requests">Number of requests</label><input data-iseo-boundary-field="" id="requests" max="1000000" min="0" name="requests" required="" step="1" type="number" value="100"/></div><div class="field"><label for="rate">Transfer rate (Mbit/s)</label><input data-iseo-boundary-field="" id="rate" max="1000000" min="0.000001" name="rateMbps" required="" step="any" type="number" value="10"/></div><button class="plain" type="submit">Calculate</button><button class="plain" type="reset">Reset</button></form><output aria-live="polite" class="result" for="bytes requests rate" id="estimate-result" role="status"></output><p class="fine">Default payload is the current foundation CSS gzip size. Estimate excludes latency, protocol overhead, caching and processing.</p></section></div></main><footer class="wrap foot site575-current-footer" data-site575-footer="">Iseo UI · RC1 · Studio Closure / Polished · Private preview<a href="../release-status.html">Release information</a><a href="../index.html">Back to catalog</a><a href="workbench.html">Charts, tables &amp; workflows</a></footer></div><script>(()=>{const b=document.querySelector('#theme');b.addEventListener('click',()=>{const dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';b.setAttribute('aria-pressed',String(dark));b.textContent=dark?'Light':'Dark'})})();
+</script><script>const comparison=(()=>{
+const { createComparison, mountComparison } = (() => {
+
+const { appendValues, element, nativeTable } = (() => {
+function element(doc, tag, text, attributes = {}) {
+  const node = doc.createElement(tag);
+  for (const [name, value] of Object.entries(attributes)) node.setAttribute(name, String(value));
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+
+function nativeTable(doc, caption, headings) {
+  const table = element(doc, 'table', undefined, { class: 'iseo-data-table' });
+  const header = table.createTHead().insertRow();
+  table.createCaption().textContent = caption;
+  for (const text of headings) header.append(element(doc, 'th', text, { scope: 'col' }));
+  return table;
+}
+
+function appendValues(doc, body, records, rowHeading = false) {
+  const content = doc.createDocumentFragment();
+  for (const values of records) {
+    const row = element(doc, 'tr');
+    values.forEach((text, index) => {
+      row.append(rowHeading && index === 0 ? element(doc, 'th', text, { scope: 'row' }) : element(doc, 'td', text));
+    });
+    content.append(row);
+  }
+  body.replaceChildren(content);
+}
+
+function chinese(locale = 'en-US') {
+  return new Intl.NumberFormat(locale).resolvedOptions().locale.toLowerCase().split('-')[0] === 'zh';
+}
+
+return { element, nativeTable, appendValues, chinese };
+})();
+
+function text(value, name, { empty = false } = {}) {
+  if (typeof value !== 'string' || (!empty && !value.trim())) throw new TypeError('Invalid ' + name);
+  return value;
+}
+
+function createComparison(options) {
+  const { metrics: inputMetrics, rows: inputRows, initial } = options ?? {};
+  if (!Array.isArray(inputMetrics) || inputMetrics.length < 1 || inputMetrics.length > 24 ||
+      !Array.isArray(inputRows) || inputRows.length < 1 || inputRows.length > 100) throw new RangeError('Invalid comparison dimensions');
+  const byId = new Map();
+  const metrics = Object.freeze(Array.from(inputMetrics, metric => {
+    const id = text(metric?.id, 'metric');
+    if (byId.has(id)) throw new TypeError('Duplicate metric');
+    const label = text(metric.label, 'label');
+    const unit = text(metric.unit, 'unit', { empty: true });
+    if (!Number.isInteger(metric.digits) || metric.digits < 0 || metric.digits > 6) throw new RangeError('Invalid precision');
+    const item = Object.freeze({ id, label, unit, digits: metric.digits });
+    byId.set(id, item);
+    return item;
+  }));
+  const seen = new Set();
+  const rows = Array.from(inputRows, row => {
+    const id = text(row?.id, 'row');
+    if (seen.has(id)) throw new TypeError('Duplicate row');
+    seen.add(id);
+    const values = Object.create(null);
+    for (const { id: metric } of metrics) {
+      const value = row.values?.[metric];
+      if (!Number.isFinite(value) || value < 0 || value > 1e12) throw new RangeError('Expected finite non-negative value');
+      values[metric] = value;
+    }
+    return { id, label: text(row.label, 'label'), values };
+  });
+  let current = initial ?? metrics[0].id;
+  if (!byId.has(current)) throw new RangeError('Unknown metric');
+  const subscribers = new Set();
+  let disposed = false;
+  function snapshot() {
+    const maximum = Math.max(...rows.map(row => row.values[current]));
+    const visible = rows.map(row => {
+      const value = row.values[current];
+      return Object.freeze({ id: row.id, label: row.label, value, ratio: maximum ? value / maximum : 0 });
+    });
+    return Object.freeze({ metric: byId.get(current), maximum, rows: Object.freeze(visible) });
+  }
+  function active() { if (disposed) throw new Error('Comparison unavailable'); }
+  return {
+    metrics,
+    get current() { return current; },
+    snapshot,
+    select(id) {
+      active();
+      if (!byId.has(id)) throw new RangeError('Unknown metric');
+      if (id === current) return;
+      current = id;
+      const value = snapshot();
+      for (const fn of subscribers) fn(value);
+    },
+    subscribe(fn) {
+      active();
+      if (typeof fn !== 'function') throw new TypeError('Invalid subscriber');
+      subscribers.add(fn);
+      return () => { subscribers.delete(fn); };
+    },
+    dispose() { disposed = true; subscribers.clear(); },
+  };
+}
+
+const ownedSelects = new WeakSet();
+function mountComparison(select, output, state, { locale = 'en-US' } = {}) {
+  const doc = select?.ownerDocument;
+  if (!doc || select.tagName !== 'SELECT' || output?.ownerDocument !== doc ||
+      !state?.subscribe || ownedSelects.has(select)) throw new TypeError('Invalid comparison mount');
+
+  function draw({ metric, rows }) {
+    const format = new Intl.NumberFormat(locale, {
+      minimumFractionDigits: metric.digits,
+      maximumFractionDigits: metric.digits,
+    });
+    const chart = element(doc, 'div', undefined, { class: 'iseo-data-chart', 'aria-hidden': true });
+    const values = [];
+    for (const row of rows) {
+      const formatted = format.format(row.value);
+      const item = element(doc, 'div', undefined, { class: 'iseo-data-row' });
+      const track = element(doc, 'div', undefined, { class: 'iseo-data-track' });
+      const bar = element(doc, 'div', undefined, { class: 'iseo-data-bar' });
+      bar.style.width = row.ratio * 100 + '%';
+      track.append(bar);
+      const label = metric.unit ? formatted + ' ' + metric.unit : formatted;
+      item.append(element(doc, 'span', row.label), track, element(doc, 'span', label, { class: 'iseo-data-number' }));
+      chart.append(item);
+      values.push([row.label, formatted]);
+    }
+    const title = metric.unit ? metric.label + ' (' + metric.unit + ')' : metric.label;
+    const table = nativeTable(doc, metric.label, ['Item', title]);
+    appendValues(doc, table.createTBody(), values, true);
+    select.value = metric.id;
+    output.replaceChildren(chart, table);
+  }
+
+  const choices = state.metrics.map(metric => element(doc, 'option', metric.label, { value: metric.id }));
+  select.replaceChildren(...choices);
+  draw(state.snapshot());
+  const undo = state.subscribe(draw);
+  const onChange = () => state.select(select.value);
+  select.addEventListener('change', onChange);
+  ownedSelects.add(select);
+  return {
+    dispose() {
+      if (!ownedSelects.has(select)) return;
+      select.removeEventListener('change', onChange);
+      undo();
+      ownedSelects.delete(select);
+    },
+  };
+}
+
+return { createComparison, mountComparison };
+})();
+
+return {createComparison,mountComparison};})();
+const estimate=(()=>{
+const { estimatePayload, mountPayloadEstimator } = (() => {
+const maxBytes = 1_000_000_000;
+const maxRequests = 1_000_000;
+const bitsInMegabit = 1_000_000;
+const inputNames = ['bytes', 'requests', 'rateMbps'];
+
+function boundedInteger(value, maximum) {
+  return Number.isSafeInteger(value) && value >= 0 && value <= maximum;
+}
+
+function estimatePayload({ bytes, requests, rateMbps } = {}) {
+  if (!boundedInteger(bytes, maxBytes) || !boundedInteger(requests, maxRequests) ||
+      !Number.isFinite(rateMbps) || rateMbps <= 0 || rateMbps > bitsInMegabit) {
+    throw new RangeError('Invalid payload estimate');
+  }
+  const totalBytes = bytes * requests;
+  const seconds = totalBytes * 8 / (rateMbps * bitsInMegabit);
+  if (!Number.isFinite(seconds)) throw new RangeError('Estimate overflow');
+  return Object.freeze({ totalBytes, seconds });
+}
+
+function mountPayloadEstimator(form, output, { locale } = {}) {
+  if (form?.tagName !== 'FORM' || output?.nodeType !== 1) throw new TypeError('Invalid estimator mount');
+  const fields = inputNames.map(name => form.elements.namedItem(name));
+  if (fields.some(field => field?.tagName !== 'INPUT' || field.type !== 'number')) {
+    throw new TypeError('Required numeric input is missing');
+  }
+  const bytesFormat = new Intl.NumberFormat(locale);
+  const secondsFormat = new Intl.NumberFormat(locale, { maximumFractionDigits: 3 });
+  let disposed = false;
+
+  function refresh() {
+    let result = null;
+    try {
+      const [bytes, requests, rateMbps] = fields.map(field => field.valueAsNumber);
+      result = estimatePayload({ bytes, requests, rateMbps });
+    } catch (error) {
+      if (!(error instanceof RangeError)) throw error;
+    }
+    if (disposed) return result;
+    if (!result) {
+      output.setAttribute('data-invalid', 'true');
+      output.textContent = 'Enter valid values within the stated limits.';
+      return null;
+    }
+    output.removeAttribute('data-invalid');
+    const amount = output.ownerDocument.createElement('strong');
+    amount.textContent = `${bytesFormat.format(result.totalBytes)} B`;
+    const duration = output.ownerDocument.createElement('span');
+    const time = result.seconds > 0 && result.seconds < 0.001 ? '< 0.001' : secondsFormat.format(result.seconds);
+    duration.textContent = ` · ${time} s ideal transfer`;
+    output.replaceChildren(amount, duration);
+    return result;
+  }
+
+  refresh();
+  form.addEventListener('input', refresh);
+  return {
+    refresh,
+    dispose() {
+      if (disposed) return;
+      disposed = true;
+      form.removeEventListener('input', refresh);
+    },
+  };
+}
+
+return { estimatePayload, mountPayloadEstimator };
+})();
+
+return {estimatePayload,mountPayloadEstimator};})();
+const state=comparison.createComparison({metrics:[{id:'cpu',label:'CPU mean',unit:'%',digits:3},{id:'gpu',label:'GPU peak',unit:'%',digits:3},{id:'memory',label:'Private commit median',unit:'MiB',digits:1}],rows:[{id:'reveal',label:'Reveal',values:{cpu:24,gpu:15,memory:320}},{id:'fade',label:'Fade',values:{cpu:16,gpu:8,memory:280}},{id:'instant',label:'Instant',values:{cpu:10,gpu:3,memory:260}}]});const chart=comparison.mountComparison(document.querySelector('#metric'),document.querySelector('#chart'),state);const calculator=estimate.mountPayloadEstimator(document.querySelector('#estimate'),document.querySelector('#estimate-result'));window.dataDemo={state,chart,calculator};
+;document.querySelector('#estimate').addEventListener('reset',()=>setTimeout(()=>calculator.refresh(),0));
+</script><script src="../preferences.js"></script><script src="../preview-theme-follow.js"></script><script defer="" src="../route-motion-rc1.js"></script><script defer="" src="../navigation47.js"></script><div class="adaptive53-layer site55-layer" data-iseo="" data-iseo-data=""><dialog aria-labelledby="adaptive53-title" class="iseo-dialog iseo-sheet iseo-responsive-drawer" data-iseo-drawer-content-blur="" id="adaptive53-drawer"><div class="iseo-responsive-drawer-head"><h2 id="adaptive53-title">Transfer estimator</h2><button aria-label="Close settings" autofocus="" class="iseo-adaptive-trigger" data-iseo-close="" type="button"><svg aria-hidden="true" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.75" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div class="iseo-responsive-drawer-scroll iseo-adaptive-slot"></div></dialog></div><script src="../adaptive55.mjs" type="module"></script></body></html>
