@@ -10,6 +10,8 @@
 <p align="center">一套框架无关的 UI 组件库，让产品从共同的设计基础出发，保有自己的视觉语言。</p>
 <p align="center"><a href="https://heyaaron-wu.github.io/iseo-ui/index.zh-CN.html">完整官网</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/docs/index.zh-CN.html">文档</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/studio/index.zh-CN.html">Studio</a> · <a href="README.md">English</a></p>
 
+![Iseo UI 官网首页预览](assets/showcase/website-zh.png)
+
 ## 为自己的产品设计界面
 
 从统一的设计基础出发，为产品决定自己的色彩、密度和节奏。组件可以单独使用，也能组合成工作台。
@@ -29,9 +31,18 @@
 
 ## Studio 工作台
 
+![Iseo UI Studio 暗色界面与实时组件预览](assets/showcase/studio.png)
+
 体验 [Studio 工作台](https://heyaaron-wu.github.io/iseo-ui/studio/index.zh-CN.html) 与[数据工作台](https://heyaaron-wu.github.io/iseo-ui/data/workbench.zh-CN.html)，自由调整界面配置并实时预览组件。
 
 ## 动效体验
+
+<p>
+  <img src="assets/showcase/motion-layout.png" width="340" alt="工作区卡片展开与收起">
+  <img src="assets/showcase/motion-icon.png" width="340" alt="图标切换为对勾并恢复">
+</p>
+
+*截图及动效实录来自此前的 Iseo UI 官网预览，最新体验以在线官网为准。*
 
 在官网探索[动效实验区](https://heyaaron-wu.github.io/iseo-ui/motion/index.zh-CN.html)、[缓动工具](https://heyaaron-wu.github.io/iseo-ui/easing/index.zh-CN.html)与[组件示例](https://heyaaron-wu.github.io/iseo-ui/examples/components.zh-CN.html)。
 

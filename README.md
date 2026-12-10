@@ -10,6 +10,8 @@
 <p align="center">A framework-independent UI library for building interfaces with a visual language of their own.</p>
 <p align="center"><a href="https://heyaaron-wu.github.io/iseo-ui/">Website</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/docs/index.html">Documentation</a> · <a href="https://heyaaron-wu.github.io/iseo-ui/studio/index.html">Studio</a> · <a href="README.zh-CN.md">简体中文</a></p>
 
+![Iseo UI homepage preview](assets/showcase/website-en.png)
+
 ## Design for your product
 
 Start with shared foundations and give each interface its own colour, density and rhythm. Compose what you need, from a single native control to a full workspace.
@@ -29,9 +31,18 @@ Start with shared foundations and give each interface its own colour, density an
 
 ## Inside Studio
 
+![Iseo UI Studio, with theme controls and live component previews](assets/showcase/studio.png)
+
 Explore the [live Studio](https://heyaaron-wu.github.io/iseo-ui/studio/index.html) and [data workbench](https://heyaaron-wu.github.io/iseo-ui/data/workbench.html) to customise the interface and preview components in context.
 
 ## Motion in use
+
+<p>
+  <img src="assets/showcase/motion-layout.png" width="340" alt="Workspace card expanding and collapsing">
+  <img src="assets/showcase/motion-icon.png" width="340" alt="Icon changing into a check and back">
+</p>
+
+*The screenshots and animations are recorded from an earlier Iseo UI website preview; explore the live website for the current version.*
 
 Explore the [motion lab](https://heyaaron-wu.github.io/iseo-ui/motion/index.html), [easing tools](https://heyaaron-wu.github.io/iseo-ui/easing/index.html) and [component examples](https://heyaaron-wu.github.io/iseo-ui/examples/components.html) on the live website.
 
