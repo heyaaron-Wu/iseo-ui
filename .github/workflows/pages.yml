@@ -1,7 +1,14 @@
-name: Deploy product introduction
+name: Deploy Iseo UI website
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'site/**'
+      - 'pages-files.json'
+      - 'tools/build_pages.py'
+      - '.github/workflows/pages.yml'
 
 permissions:
   contents: read

@@ -938,6 +938,9 @@ function mountTabs(root) {
   }
   let disposed = false;
   const selected = () => tabs.find(tab => tab.getAttribute('aria-selected') === 'true' && !tab.disabled) || tabs[0];
+  function setTabStop(target) {
+    for (const tab of tabs) tab.tabIndex = tab === target ? 0 : -1;
+  }
   function select(id) {
     if (disposed) return false;
     const target = tabs.find(tab => tab.id === id);
@@ -945,9 +948,9 @@ function mountTabs(root) {
     for (const tab of tabs) {
       const active = tab === target;
       tab.setAttribute('aria-selected', String(active));
-      tab.tabIndex = active ? 0 : -1;
       panels.get(tab).hidden = !active;
     }
+    setTabStop(target);
     return true;
   }
   function onClick(event) {
@@ -969,11 +972,15 @@ function mountTabs(root) {
     else if ((vertical && event.key === 'ArrowUp') || (!vertical && ((event.key === 'ArrowLeft' && !rtl) || (event.key === 'ArrowRight' && rtl)))) next = (index - 1 + enabled.length) % enabled.length;
     else return;
     event.preventDefault();
-    for (const item of tabs) item.tabIndex = item === enabled[next] ? 0 : -1;
+    setTabStop(enabled[next]);
     enabled[next].focus();
+  }
+  function onFocusOut(event) {
+    if (!list.contains(event.relatedTarget)) setTabStop(selected());
   }
   tabs.forEach(tab => tab.addEventListener('click', onClick));
   list.addEventListener('keydown', onKey);
+  list.addEventListener('focusout', onFocusOut);
   tabListOwners.add(root);
   select(selected().id);
   return {
@@ -983,6 +990,7 @@ function mountTabs(root) {
       disposed = true;
       tabs.forEach(tab => tab.removeEventListener('click', onClick));
       list.removeEventListener('keydown', onKey);
+      list.removeEventListener('focusout', onFocusOut);
       tabListOwners.delete(root);
     },
   };
