@@ -169,3 +169,12 @@ html[data-iseo-ambience] main .docs574-card-link p{color:var(--spotlight-descrip
 
 /* The bridge reference is a prose link, so give it a cue beyond accent color. */
 .fine > a[data-iseo-allow-underline] {text-decoration-line:underline;text-underline-offset:.18em}
+
+/* Website maintenance: an embedded sensory scope is not a standalone page. */
+.sensory-section[data-sensory-lab][data-iseo]{background:transparent}
+.site47-shell .site-nav .site-github-link{white-space:nowrap;gap:3px}
+.site-github-footer{white-space:nowrap;text-decoration:none}
+.site-github-footer:focus-visible{outline:2px solid var(--orbit-focus);outline-offset:2px}
+
+/* Download commands scroll inside the code block, not the page. */
+main:has(> #website51-candidate) pre{max-inline-size:100%;min-inline-size:0;overflow-x:auto;white-space:pre}

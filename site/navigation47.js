@@ -128,6 +128,28 @@ return mountSelectionIndicator;
  const button=shell.querySelector('.site47-menu'),nav=shell.querySelector('.site-nav'),prefs=shell.querySelector('.site-preferences');
  if(!button||!nav||!prefs)return;
  const mast=button.parentElement,media=w.matchMedia('(max-width:1023px)'),zh=root.lang==='zh-CN';
+
+ // Website-only external link: follow the existing nav into its mobile disclosure.
+ const githubURL='https://github.com/heyaaron-Wu/iseo-ui';
+ const githubLink=(className)=>{
+   const link=doc.createElement('a');link.href=githubURL;link.className=className;
+   link.target='_blank';link.rel='noopener noreferrer';
+   link.setAttribute('aria-label',zh?'GitHub 公开仓库（新标签页）':'GitHub public repository (new tab)');
+   link.textContent='GitHub';
+   const arrow=doc.createElement('span');arrow.setAttribute('aria-hidden','true');arrow.textContent=' ↗';link.append(arrow);
+   return link;
+ };
+ if(!nav.querySelector('a[href="'+githubURL+'"]'))nav.append(githubLink('site-github-link'));
+ for(const footer of doc.querySelectorAll('footer[data-site575-footer]')){
+   // Retain actual release links and any license/technical notes.
+   for(const node of footer.childNodes)if(node.nodeType===3){
+     node.data=node.data.replace(/Website preview\. Component packages remain private\.|Private preview/g,'Website · Partial Alpha release')
+       .replace(/官网预览版，组件包仍为私有。|私有预览版/g,'官网 · 部分模块 Alpha 发行');
+   }
+   if(!footer.querySelector('a[href="'+githubURL+'"]')){
+     footer.append(doc.createTextNode(' · '),githubLink('site-github-footer'));
+   }
+ }
  const navSlot=doc.createComment('nav'),prefsSlot=doc.createComment('preferences');nav.before(navSlot);prefs.before(prefsSlot);
  const panel=doc.createElement('div');panel.className='rc1-mobile-menu';panel.id='rc1-mobile-menu';mast.append(panel);
  const life=new w.AbortController(),on=(el,t,fn,opts={})=>el.addEventListener(t,fn,{...opts,signal:life.signal});
