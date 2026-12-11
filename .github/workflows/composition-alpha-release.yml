@@ -1,0 +1,84 @@
+name: Publish verified Composition alpha
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/composition-alpha-release.yml'
+      - 'source/iseo-ui-composition/**'
+permissions:
+  contents: write
+concurrency:
+  group: composition-alpha-1
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check exact authorized source and test
+        run: |
+          set -euo pipefail
+          test "$(git ls-files source/iseo-ui-composition | wc -l)" -eq 14
+          test "$(git hash-object 'source/iseo-ui-composition/LICENSE')" = 'd416144457b7f3400bf66e10c5a25f979f279384'
+          test "$(git hash-object 'source/iseo-ui-composition/README.md')" = 'b79994d05f1a0ea6d884ec943a37e548d4568181'
+          test "$(git hash-object 'source/iseo-ui-composition/THIRD-PARTY-NOTICES.md')" = '72aa59a162d7af8f751e85b9f3782c9e653e9806'
+          test "$(git hash-object 'source/iseo-ui-composition/package.json')" = 'ee6cbe3920b1d854f709bff2c242db37bd8b7c14'
+          test "$(git hash-object 'source/iseo-ui-composition/src/feather-geometry.mjs')" = '02d66ee3f91e4724c97d478f71bfd7f4b25352a7'
+          test "$(git hash-object 'source/iseo-ui-composition/src/icons.d.mts')" = '33709e99976e82756761e6b90467f84ab3d6a77e'
+          test "$(git hash-object 'source/iseo-ui-composition/src/icons.mjs')" = '09000cff995e4bddce5b84a346b7638804470ae1'
+          test "$(git hash-object 'source/iseo-ui-composition/src/layout.d.mts')" = '876baa74d6201cdb926e353e2f819977097eccee'
+          test "$(git hash-object 'source/iseo-ui-composition/src/layout.mjs')" = '9d61995f084c98c3eb7f51287ce7b5080c55d35b'
+          test "$(git hash-object 'source/iseo-ui-composition/src/styles.css')" = '7b5ff54014b457cd3925c2e46f33e8c7f40947b5'
+          test "$(git hash-object 'source/iseo-ui-composition/src/third-party/feather-4.29.2/LICENSE')" = '1f4f4336baff1185dc78ae9e78cac46628dcc869'
+          test "$(git hash-object 'source/iseo-ui-composition/src/third-party/feather-4.29.2/receipt.json')" = 'c7b28b93c06f694aec6efa0d1c2f5632073df35a'
+          test "$(git hash-object 'source/iseo-ui-composition/src/workspace.css')" = 'dd2b8f7507eace8fb45c24c60a2ad9cd4fed6719'
+          test "$(git hash-object 'source/iseo-ui-composition/tests/contracts.test.mjs')" = '70565ac6e3c07833025d6766a0712011d27f7aef'
+          cd source/iseo-ui-composition
+          npm test
+          npm pack --offline --ignore-scripts --json --pack-destination "$RUNNER_TEMP" > "$RUNNER_TEMP/pack.json"
+      - name: Verify package inventory and fresh offline installation
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          const [p] = JSON.parse(readFileSync('pack.json','utf8'));
+          assert.equal(p.filename,'iseo-ui-composition-0.1.0-alpha.1.tgz');
+          const files = p.files.map(x=>x.path).sort();
+          assert.deepEqual(files, ["LICENSE","README.md","THIRD-PARTY-NOTICES.md","package.json","src/feather-geometry.mjs","src/icons.d.mts","src/icons.mjs","src/layout.d.mts","src/layout.mjs","src/styles.css","src/third-party/feather-4.29.2/LICENSE","src/third-party/feather-4.29.2/receipt.json","src/workspace.css"]);
+          JS
+          mkdir consumer
+          cd consumer
+          printf '{"name":"composition-consumer","private":true,"type":"module"}\n' > package.json
+          npm install --offline --ignore-scripts --no-audit --no-fund --no-package-lock ../iseo-ui-composition-0.1.0-alpha.1.tgz
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {validateLayout,mountLayout} from 'iseo-ui-composition/layout';
+          import {iconNames,createIcon} from 'iseo-ui-composition/icons';
+          assert.equal(typeof mountLayout,'function');
+          assert.equal(typeof createIcon,'function');
+          assert.equal(iconNames.length,20);
+          assert.equal(validateLayout({schema:1,title:'Example',sections:[{title:'Section',blocks:[{type:'text',text:'Hello'}]}]}).schema,1);
+          for (const name of ['styles.css','workspace.css']) assert.ok(import.meta.resolve('iseo-ui-composition/'+name).endsWith(name));
+          console.log('Four public exports and local installation PASS');
+          JS
+          cd ..
+          sha256sum iseo-ui-composition-0.1.0-alpha.1.tgz > SHA256SUMS.txt
+      - name: Publish one immutable-version prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=composition-v0.1.0-alpha.1
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace it."
+            exit 0
+          fi
+          gh release create "$tag" "$RUNNER_TEMP/iseo-ui-composition-0.1.0-alpha.1.tgz" "$RUNNER_TEMP/SHA256SUMS.txt" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Iseo UI Composition 0.1.0-alpha.1" --notes "First bounded public alpha: Composition only, four exports, package-scoped MIT and preserved Feather notice. Download the tarball and install locally. No npm Registry publication. Other Iseo UI modules remain private."

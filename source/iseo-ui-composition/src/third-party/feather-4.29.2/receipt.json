@@ -1,0 +1,172 @@
+{
+  "repo": "feathericons/feather",
+  "ref": "v4.29.2",
+  "license": {
+    "spdx": "MIT",
+    "blob_sha1": "1f4f4336baff1185dc78ae9e78cac46628dcc869",
+    "sha256": "308028e93fcf84972523cdf6e616f73168546b4953895f516d01287f16fe7bee",
+    "url": "https://github.com/feathericons/feather/blob/v4.29.2/LICENSE"
+  },
+  "icons": [
+    {
+      "name": "search",
+      "upstream": "search",
+      "path": "icons/search.svg",
+      "blob_sha1": "97881568bf9fea85f5c46c2d9a05c24d8c5e867e",
+      "sha256": "5f27d6498c8d1746ef65458aedc42b51052a4ef1c52fb5d0cd900c19676a9db3",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/search.svg"
+    },
+    {
+      "name": "menu",
+      "upstream": "menu",
+      "path": "icons/menu.svg",
+      "blob_sha1": "f32c64bff94d1ae9098495125d4b231b061cdf6a",
+      "sha256": "896faf98953d6732f4286114a14401a0c881674d0d6f41d8253db24193ac51a5",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/menu.svg"
+    },
+    {
+      "name": "close",
+      "upstream": "x",
+      "path": "icons/x.svg",
+      "blob_sha1": "d9213159926b1696e7b1e98ceb8f940ee58a0060",
+      "sha256": "9d855cf8aab176e80a0448bee43c56338d28c59ec91637ce034cced006e282a2",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/x.svg"
+    },
+    {
+      "name": "check",
+      "upstream": "check",
+      "path": "icons/check.svg",
+      "blob_sha1": "d5a1c9259c156663b7d4f289b84566c755c47d21",
+      "sha256": "1df722c1758fb0cb4868c38eb038fecf64c3717fe09ceaeb43783b70d027a1c4",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/check.svg"
+    },
+    {
+      "name": "plus",
+      "upstream": "plus",
+      "path": "icons/plus.svg",
+      "blob_sha1": "9b0b994cc20839759322c17c44ef0157255f0105",
+      "sha256": "85779cf0106427ed7943bf3a296243b1cfa5dacc13d0f7683e96a0aa4e3176a8",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/plus.svg"
+    },
+    {
+      "name": "minus",
+      "upstream": "minus",
+      "path": "icons/minus.svg",
+      "blob_sha1": "9ffb037a4e70b70b0c1544c164d0b5e2d314db8b",
+      "sha256": "ce71ed3e13c6443c048a8d68d87e2b13228b2917b5d9ac7f8850ad09cf39997e",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/minus.svg"
+    },
+    {
+      "name": "chevron",
+      "upstream": "chevron-down",
+      "path": "icons/chevron-down.svg",
+      "blob_sha1": "ae614b7c34da9d1da03301c55a45890748ed69e6",
+      "sha256": "f87ec5c0083b3c327ea98215231e77d642976263c9f2f57f182ef87cf071588e",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/chevron-down.svg"
+    },
+    {
+      "name": "arrow",
+      "upstream": "arrow-right",
+      "path": "icons/arrow-right.svg",
+      "blob_sha1": "17f8a78c657bad54cd70bdbbf78332929f21dfbc",
+      "sha256": "f341a7b2b0f0ce280c2ff80ba7b4519323e2503d66575443ffe07c8f0a87123d",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/arrow-right.svg"
+    },
+    {
+      "name": "panel",
+      "upstream": "sidebar",
+      "path": "icons/sidebar.svg",
+      "blob_sha1": "7b51fc1b23e0a34c09b4444deebb0fbce56e0a54",
+      "sha256": "be6897d2c2af1db6286047e1f88d5162a714ac16fae9d95d98e68acaadc8b087",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/sidebar.svg"
+    },
+    {
+      "name": "grid",
+      "upstream": "grid",
+      "path": "icons/grid.svg",
+      "blob_sha1": "c83cfa524221f03cbdf8b2ae7f3af52a79b43b4a",
+      "sha256": "7730d689eb30a103d531592c9a5700ff70b09f27235df7adee7732d2ef4d6c88",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/grid.svg"
+    },
+    {
+      "name": "list",
+      "upstream": "list",
+      "path": "icons/list.svg",
+      "blob_sha1": "38b0c41289ff12fdc8196f8ba1ad36304b06dae8",
+      "sha256": "68a7c1e3da5ae2883c3d3d77514461f8c73f0c51ad6ac87beb381417e01b9cf5",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/list.svg"
+    },
+    {
+      "name": "chart",
+      "upstream": "trending-up",
+      "path": "icons/trending-up.svg",
+      "blob_sha1": "653b9c856bc48dde0a80dde88aed79ccbb8da567",
+      "sha256": "5f33acefa1f16a1b0057b4bfc88300d5717170947624edb0f17a59edd073c000",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/trending-up.svg"
+    },
+    {
+      "name": "folder",
+      "upstream": "folder",
+      "path": "icons/folder.svg",
+      "blob_sha1": "3caa5114a1f78f3f578c9b7ffe7a827ff566b59b",
+      "sha256": "d479596013ee6703bb7bb30515c5306e8624499643d947d9b9576d9003650b33",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/folder.svg"
+    },
+    {
+      "name": "document",
+      "upstream": "file-text",
+      "path": "icons/file-text.svg",
+      "blob_sha1": "8784d9f30716cfede1ff3f7879f76c5990718949",
+      "sha256": "2d2602aaaf18c691bd579bdc7fb07604cb70ff8b5b1db1e5e7997975824a9446",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/file-text.svg"
+    },
+    {
+      "name": "settings",
+      "upstream": "sliders",
+      "path": "icons/sliders.svg",
+      "blob_sha1": "cc9c1f6be3b84e58bebf7d3ed920a959d5f4ab27",
+      "sha256": "59c71dcbe60e73e453a49139cc6cfbf9df0f908227b951b1739c88133e9ecb72",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/sliders.svg"
+    },
+    {
+      "name": "info",
+      "upstream": "info",
+      "path": "icons/info.svg",
+      "blob_sha1": "4d99c59b92e4a2f16810947c7e4083d51f57a950",
+      "sha256": "75e0cc23431cd121e2e9183937c34ebd3278a4185d643187b4da532aa9714853",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/info.svg"
+    },
+    {
+      "name": "sun",
+      "upstream": "sun",
+      "path": "icons/sun.svg",
+      "blob_sha1": "3589337892c48f79d2207db224b5b3869f545759",
+      "sha256": "6c346fdb49a8af368b91a07fb43a8b8d9419af84ca005a06ac075679a9ee2380",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/sun.svg"
+    },
+    {
+      "name": "monitor",
+      "upstream": "monitor",
+      "path": "icons/monitor.svg",
+      "blob_sha1": "74d56790b199e1004937209769e790f73a5f8ea8",
+      "sha256": "090983067d10480735aff75a22dd85314ca97cc266e6ca70db6d6676863acaac",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/monitor.svg"
+    },
+    {
+      "name": "chevronRight",
+      "upstream": "chevron-right",
+      "path": "icons/chevron-right.svg",
+      "blob_sha1": "aac0b825a65f85d67594de17429a6a73b891feec",
+      "sha256": "e37a663fc7cc5d1a0540e27ecb567d70e4706eb32f07e47f212369881bd999bc",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/chevron-right.svg"
+    },
+    {
+      "name": "moon",
+      "upstream": "moon",
+      "path": "icons/moon.svg",
+      "blob_sha1": "3249152828bd4cace3ce6757d6bd5378ff87bfa2",
+      "sha256": "ff41660bed6944d45049192d789b6c453ec133bd3e3ccb232907013c1a5ac2af",
+      "source": "https://github.com/feathericons/feather/blob/v4.29.2/icons/moon.svg"
+    }
+  ]
+}

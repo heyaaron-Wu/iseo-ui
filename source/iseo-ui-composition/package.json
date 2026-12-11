@@ -1,0 +1,41 @@
+{
+  "name": "iseo-ui-composition",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "exports": {
+    "./layout": {
+      "types": "./src/layout.d.mts",
+      "import": "./src/layout.mjs"
+    },
+    "./icons": {
+      "types": "./src/icons.d.mts",
+      "import": "./src/icons.mjs"
+    },
+    "./styles.css": "./src/styles.css",
+    "./workspace.css": "./src/workspace.css"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "sideEffects": [
+    "./src/styles.css",
+    "./src/workspace.css"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heyaaron-Wu/iseo-ui.git",
+    "directory": "source/iseo-ui-composition"
+  },
+  "homepage": "https://heyaaron-wu.github.io/iseo-ui/composition/index.html",
+  "bugs": {
+    "url": "https://github.com/heyaaron-Wu/iseo-ui/issues"
+  },
+  "license": "MIT"
+}

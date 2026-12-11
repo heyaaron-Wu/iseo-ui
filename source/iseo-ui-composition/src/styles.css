@@ -1,0 +1,48 @@
+/* Sections, fields and metrics can sit in arbitrary host layouts. */
+.iseo-composition {
+  display: grid;
+  gap: 16px;
+  min-inline-size: 0;
+  min-block-size: 0;
+  color: var(--iseo-text, currentColor);
+  font-size: var(--iseo-font-size, 14px);
+}
+
+.iseo-composition :is(h2, h3, p) { margin: 0; overflow-wrap: anywhere; }
+.iseo-composition h2 { font-size: 1.5em; letter-spacing: -.035em; }
+.iseo-composition h3 { font-size: 1.05em; }
+
+.iseo-composition section {
+  display: grid;
+  gap: 12px;
+  min-inline-size: 0;
+  padding: var(--iseo-padding, 20px);
+  border: 1px solid var(--iseo-border, currentColor);
+  border-radius: var(--iseo-panel, 12px);
+  background-color: var(--iseo-surface, transparent);
+}
+
+.iseo-composition-field, .iseo-composition-metric { display: grid; min-inline-size: 0; }
+.iseo-composition-field { gap: 6px; }
+.iseo-composition-metric { gap: 4px; }
+.iseo-composition-field label { overflow-wrap: anywhere; }
+
+.iseo-composition-field :is(select, input[type="range"]) {
+  inline-size: 100%;
+  min-inline-size: 0;
+  accent-color: var(--iseo-accent, currentColor);
+}
+
+.iseo-composition-field input[type="checkbox"] {
+  inline-size: 20px;
+  block-size: 20px;
+  accent-color: var(--iseo-accent, currentColor);
+}
+
+.iseo-composition-metric span { color: var(--iseo-muted, currentColor); }
+.iseo-composition-metric strong { font-size: 1.65em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+
+.iseo-composition :is(button, input, select):focus-visible {
+  outline: 2px solid var(--iseo-focus, currentColor);
+  outline-offset: 3px;
+}

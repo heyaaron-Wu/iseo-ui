@@ -1,0 +1,16 @@
+/* CSS grid follows the writing direction of the surrounding document. */
+.iseo-workspace {
+  display: grid;
+  grid-template-columns: minmax(200px, .65fr) minmax(0, 1.65fr);
+  margin-block-end: var(--iseo-workspace-end, 32px);
+  gap: var(--iseo-workspace-gap, 24px);
+}
+
+.iseo-workspace > * { min-inline-size: 0; }
+
+@media (max-width: 750px) {
+  .iseo-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--iseo-workspace-mobile-gap, 12px);
+  }
+}
