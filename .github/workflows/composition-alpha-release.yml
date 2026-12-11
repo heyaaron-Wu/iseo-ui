@@ -24,21 +24,22 @@ jobs:
       - name: Check exact authorized source and test
         run: |
           set -euo pipefail
+          set -x
           test "$(git ls-files source/iseo-ui-composition | wc -l)" -eq 14
-          test "$(git hash-object 'source/iseo-ui-composition/LICENSE')" = 'd416144457b7f3400bf66e10c5a25f979f279384'
-          test "$(git hash-object 'source/iseo-ui-composition/README.md')" = 'b79994d05f1a0ea6d884ec943a37e548d4568181'
-          test "$(git hash-object 'source/iseo-ui-composition/THIRD-PARTY-NOTICES.md')" = '72aa59a162d7af8f751e85b9f3782c9e653e9806'
-          test "$(git hash-object 'source/iseo-ui-composition/package.json')" = 'ee6cbe3920b1d854f709bff2c242db37bd8b7c14'
-          test "$(git hash-object 'source/iseo-ui-composition/src/feather-geometry.mjs')" = '02d66ee3f91e4724c97d478f71bfd7f4b25352a7'
-          test "$(git hash-object 'source/iseo-ui-composition/src/icons.d.mts')" = '33709e99976e82756761e6b90467f84ab3d6a77e'
-          test "$(git hash-object 'source/iseo-ui-composition/src/icons.mjs')" = '09000cff995e4bddce5b84a346b7638804470ae1'
-          test "$(git hash-object 'source/iseo-ui-composition/src/layout.d.mts')" = '876baa74d6201cdb926e353e2f819977097eccee'
-          test "$(git hash-object 'source/iseo-ui-composition/src/layout.mjs')" = '9d61995f084c98c3eb7f51287ce7b5080c55d35b'
-          test "$(git hash-object 'source/iseo-ui-composition/src/styles.css')" = '7b5ff54014b457cd3925c2e46f33e8c7f40947b5'
-          test "$(git hash-object 'source/iseo-ui-composition/src/third-party/feather-4.29.2/LICENSE')" = '1f4f4336baff1185dc78ae9e78cac46628dcc869'
-          test "$(git hash-object 'source/iseo-ui-composition/src/third-party/feather-4.29.2/receipt.json')" = 'c7b28b93c06f694aec6efa0d1c2f5632073df35a'
-          test "$(git hash-object 'source/iseo-ui-composition/src/workspace.css')" = 'dd2b8f7507eace8fb45c24c60a2ad9cd4fed6719'
-          test "$(git hash-object 'source/iseo-ui-composition/tests/contracts.test.mjs')" = '70565ac6e3c07833025d6766a0712011d27f7aef'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/LICENSE')" = 'd416144457b7f3400bf66e10c5a25f979f279384'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/README.md')" = 'b79994d05f1a0ea6d884ec943a37e548d4568181'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/THIRD-PARTY-NOTICES.md')" = '72aa59a162d7af8f751e85b9f3782c9e653e9806'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/package.json')" = 'ee6cbe3920b1d854f709bff2c242db37bd8b7c14'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/feather-geometry.mjs')" = '02d66ee3f91e4724c97d478f71bfd7f4b25352a7'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/icons.d.mts')" = '33709e99976e82756761e6b90467f84ab3d6a77e'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/icons.mjs')" = '09000cff995e4bddce5b84a346b7638804470ae1'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/layout.d.mts')" = '876baa74d6201cdb926e353e2f819977097eccee'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/layout.mjs')" = '9d61995f084c98c3eb7f51287ce7b5080c55d35b'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/styles.css')" = '7b5ff54014b457cd3925c2e46f33e8c7f40947b5'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/third-party/feather-4.29.2/LICENSE')" = '1f4f4336baff1185dc78ae9e78cac46628dcc869'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/third-party/feather-4.29.2/receipt.json')" = 'c7b28b93c06f694aec6efa0d1c2f5632073df35a'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/src/workspace.css')" = 'dd2b8f7507eace8fb45c24c60a2ad9cd4fed6719'
+          test "$(git hash-object --no-filters 'source/iseo-ui-composition/tests/contracts.test.mjs')" = '70565ac6e3c07833025d6766a0712011d27f7aef'
           cd source/iseo-ui-composition
           npm test
           npm pack --offline --ignore-scripts --json --pack-destination "$RUNNER_TEMP" > "$RUNNER_TEMP/pack.json"
