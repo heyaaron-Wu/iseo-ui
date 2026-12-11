@@ -59,9 +59,9 @@ Open http://127.0.0.1:8000/iseo-ui/.
 
 ## Project status
 
-The full bilingual website is live. Composition 0.1.0-alpha.1 is the first public package under a package-scoped MIT license. The other five modules remain private candidates. Distributed through GitHub, not the npm Registry.
+The full bilingual website is live. Composition and Data 0.1.0-alpha.1 are public packages under their respective package-scoped MIT licenses. The other four modules remain private candidates. Distributed through GitHub, not the npm Registry.
 
-[Downloads and installation](https://heyaaron-wu.github.io/iseo-ui/release-status.html) · [GitHub Release](https://github.com/heyaaron-Wu/iseo-ui/releases/tag/composition-v0.1.0-alpha.1)
+[Downloads and installation](https://heyaaron-wu.github.io/iseo-ui/release-status.html) · [Composition Release](https://github.com/heyaaron-Wu/iseo-ui/releases/tag/composition-v0.1.0-alpha.1) · [Data Release](https://github.com/heyaaron-Wu/iseo-ui/releases/tag/data-v0.1.0-alpha.1)
 
 After downloading the tarball, run locally:
 

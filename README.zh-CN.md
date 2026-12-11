@@ -59,9 +59,9 @@ python -m http.server --bind 127.0.0.1 --directory _pages 8000
 
 ## 当前状态
 
-完整双语官网已上线。Composition 0.1.0-alpha.1 是首个公开组件包，采用包级 MIT 许可。其余五包仍为私有候选。通过 GitHub 发行，不发布至 npm 注册表。
+完整双语官网已上线。Composition 与 Data 0.1.0-alpha.1 已公开发行，采用各自包级 MIT 许可。其余四包仍为私有候选。通过 GitHub 发行，不发布至 npm 注册表。
 
-[下载与安装](https://heyaaron-wu.github.io/iseo-ui/release-status.zh-CN.html) · [GitHub Release](https://github.com/heyaaron-Wu/iseo-ui/releases/tag/composition-v0.1.0-alpha.1)
+[下载与安装](https://heyaaron-wu.github.io/iseo-ui/release-status.zh-CN.html) · [Composition Release](https://github.com/heyaaron-Wu/iseo-ui/releases/tag/composition-v0.1.0-alpha.1) · [Data Release](https://github.com/heyaaron-Wu/iseo-ui/releases/tag/data-v0.1.0-alpha.1)
 
 下载后在本地项目运行：
 
