@@ -1,0 +1,90 @@
+name: Publish verified Data alpha
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/data-alpha-release.yml'
+      - 'source/iseo-ui-data/**'
+permissions:
+  contents: read
+concurrency:
+  group: data-alpha-1
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check exact authorized source and test
+        run: |
+          set -euo pipefail
+          test "$(git ls-files source/iseo-ui-data | wc -l)" -eq 19
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/LICENSE')" = 'd416144457b7f3400bf66e10c5a25f979f279384'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/README.md')" = '1d56e5d3db6797a8f38c886abea769ad5977475c'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/package.json')" = '0ac57713b30c8a93e42bb8d469e6036e76fd8751'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/comparison.d.mts')" = '59fb3d82a1f04ddeb18df3cfecbad96452af0b9a'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/comparison.mjs')" = '2d82a4c9b5f15c793e075366f58c542a8d6fdd1a'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/data-dom.mjs')" = 'b0ba68c9abf41917a4560ac5bc63da71b55613ed'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/estimate.d.mts')" = '58dd822096e5a856951f92b383649141834d5971'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/estimate.mjs')" = 'df341268985283d8d58a40b82d042860d6897606'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/form.d.mts')" = 'cfb1ed6a05ce272cc9d7851ec56415bb167ae37b'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/form.mjs')" = '9fa10bddf464d991bda73398065d4ed8dedbbcbe'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/grid.d.mts')" = 'f44a8ae15eb0f5cc052362f434642ee85500629e'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/grid.mjs')" = '0de60305e63fdec2feaf558ce25ea2c989d523e7'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/interaction.css')" = '55b30889a291d97d7e4e62de5670fbbec160e9c4'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/series.d.mts')" = 'ced99d312e78b6efbf2d64bc595628b55f4b87c2'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/series.mjs')" = '15905617b3bdc46c9f97c06a61cbfda27861f4db'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/styles.css')" = '241506f7af4e7d567faeb1408f255e732457247f'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/tasks.d.mts')" = '4fb6468f6ac97d2f21aae5241d6d2b1728953055'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/src/tasks.mjs')" = '182a00bdbd1f4a4b8f7c815a569512b721ccfabe'
+          test "$(git hash-object --no-filters 'source/iseo-ui-data/tests/contracts.test.mjs')" = 'c00aa04da71eabf34dc9ba701f13bde5a8ea418e'
+          cd source/iseo-ui-data
+          npm test
+          npm pack --offline --ignore-scripts --json --pack-destination "$RUNNER_TEMP" > "$RUNNER_TEMP/pack.json"
+      - name: Verify package inventory and fresh offline installation
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP"
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          const [p] = JSON.parse(readFileSync('pack.json','utf8'));
+          assert.equal(p.filename,'iseo-ui-data-0.1.0-alpha.1.tgz');
+          assert.deepEqual(p.files.map(x=>x.path).sort(),["LICENSE","README.md","package.json","src/comparison.d.mts","src/comparison.mjs","src/data-dom.mjs","src/estimate.d.mts","src/estimate.mjs","src/form.d.mts","src/form.mjs","src/grid.d.mts","src/grid.mjs","src/interaction.css","src/series.d.mts","src/series.mjs","src/styles.css","src/tasks.d.mts","src/tasks.mjs"]);
+          JS
+          mkdir consumer
+          cd consumer
+          printf '{"name":"data-consumer","private":true,"type":"module"}\n' > package.json
+          npm install --offline --ignore-scripts --no-audit --no-fund --no-package-lock ../iseo-ui-data-0.1.0-alpha.1.tgz
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          const exports = {comparison:['createComparison','mountComparison'],estimate:['estimatePayload','mountPayloadEstimator'],series:['createSeries','mountSeriesChart'],grid:['createGrid','mountGrid'],form:['mountConditionalForm'],tasks:['createTaskState','mountTaskList']};
+          for (const [name,symbols] of Object.entries(exports)) {
+            const m = await import('iseo-ui-data/'+name);
+            assert.deepEqual(Object.keys(m).sort(),symbols.sort());
+            for(const symbol of symbols) assert.equal(typeof m[symbol],'function');
+          }
+          for (const name of ['styles.css','interaction.css']) assert.ok(import.meta.resolve('iseo-ui-data/'+name).endsWith(name));
+          console.log('Eight public exports and local installation PASS');
+          JS
+          cd ..
+          sha256sum iseo-ui-data-0.1.0-alpha.1.tgz > SHA256SUMS.txt
+      - name: Publish one immutable-version prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=data-v0.1.0-alpha.1
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release already exists; refusing to replace it."
+            exit 0
+          fi
+          gh release create "$tag" "$RUNNER_TEMP/iseo-ui-data-0.1.0-alpha.1.tgz" "$RUNNER_TEMP/SHA256SUMS.txt" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "Iseo UI Data 0.1.0-alpha.1" --notes "Dependency-free native data models and DOM helpers. Eight exports, package-scoped MIT, no npm Registry publication."

@@ -1,0 +1,57 @@
+{
+  "name": "iseo-ui-data",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Native, dependency-free data display and interaction primitives",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    "./comparison": {
+      "types": "./src/comparison.d.mts",
+      "import": "./src/comparison.mjs"
+    },
+    "./estimate": {
+      "types": "./src/estimate.d.mts",
+      "import": "./src/estimate.mjs"
+    },
+    "./styles.css": "./src/styles.css",
+    "./series": {
+      "types": "./src/series.d.mts",
+      "import": "./src/series.mjs"
+    },
+    "./grid": {
+      "types": "./src/grid.d.mts",
+      "import": "./src/grid.mjs"
+    },
+    "./form": {
+      "types": "./src/form.d.mts",
+      "import": "./src/form.mjs"
+    },
+    "./tasks": {
+      "types": "./src/tasks.d.mts",
+      "import": "./src/tasks.mjs"
+    },
+    "./interaction.css": "./src/interaction.css"
+  },
+  "sideEffects": [
+    "./src/styles.css",
+    "./src/interaction.css"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heyaaron-Wu/iseo-ui.git",
+    "directory": "source/iseo-ui-data"
+  },
+  "homepage": "https://heyaaron-wu.github.io/iseo-ui/data/index.html",
+  "bugs": {
+    "url": "https://github.com/heyaaron-Wu/iseo-ui/issues"
+  },
+  "license": "MIT"
+}
